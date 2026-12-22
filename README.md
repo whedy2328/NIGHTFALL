@@ -8,7 +8,9 @@ An offline ASCII-style survival roguelite inspired by Vampire Survivors. Built w
 
 ## Play
 
-[Download the game](https://raw.githubusercontent.com/whedy2328/NIGHTFALL/main/index.html) (save as `index.html`) and open it in a modern browser. No installation or external runtime dependencies.
+**[Play NIGHTFALL online](https://whedy2328.github.io/NIGHTFALL/)**
+
+The browser version updates through GitHub Pages. No installation required.
 
 ## Features
 
@@ -24,7 +26,7 @@ Move with WASD or arrow keys. Weapons attack automatically. See the in-game cont
 
 ## Development
 
-Current build: **10.3 — Code Cleanup**.
+Current build: **10.4 — Mobile Controls**.
 
 Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
