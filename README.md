@@ -27,7 +27,7 @@ Move with WASD or arrow keys. Weapons attack automatically. See the in-game cont
 
 ## Development
 
-Current build: **10.14 — Performance Update**.
+Current build: **11.0 — Rebirth**.
 
 Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
