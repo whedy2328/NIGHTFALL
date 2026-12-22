@@ -2,35 +2,32 @@
 
 **Survive the night. Build your power. Face the darkness.**
 
-An offline ASCII-style survival roguelite inspired by Vampire Survivors, built with HTML, CSS and JavaScript.
+![Code quality](https://github.com/whedy2328/NIGHTFALL/actions/workflows/quality.yml/badge.svg)
+
+An offline ASCII-style survival roguelite inspired by Vampire Survivors. Built with HTML, CSS and JavaScript in a single file.
 
 ## Play
 
-Open `index.html` in a modern browser once the game file has been uploaded. No installation or external runtime dependencies.
+[Download the game](https://raw.githubusercontent.com/whedy2328/NIGHTFALL/main/index.html) (save as `index.html`) and open it in a modern browser. No installation or external runtime dependencies.
 
 ## Features
 
-- Procedural world with eight biomes and dynamic events
+- Procedural world, eight biomes and dynamic events
 - Weapon evolutions, synergies, bosses and permanent progression
-- Adaptive enemy waves and tactical enemy AI
-- Desktop, touch and standard gamepad controls
-- Local saves, export/import and backup options
+- Tactical enemy AI
+- Desktop, touch and gamepad controls
+- Local saves and save export/import
 
 ## Controls
 
-| Action | Keyboard |
-|---|---|
-| Move | WASD / arrows |
-| Dash | Space / Shift |
-| Ability | Q |
-| Interact | E |
-| Build | I |
-| Map | J |
-| Pause | Esc |
-
-Touch controls and gamepad support are available in the game. Physical-device compatibility remains under testing.
+Move with WASD or arrow keys. Weapons attack automatically. See the in-game control guide and settings for other actions and bindings.
 
 ## Development
 
-Current game build: **10.3 — Code Cleanup**. See [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md). Report bugs through GitHub Issues, including browser, device and reproduction steps.
+Current build: **10.3 — Code Cleanup**.
 
+Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
+
+- [Changelog](CHANGELOG.md)
+- [Roadmap](ROADMAP.md)
+- [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
