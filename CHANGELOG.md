@@ -1,5 +1,15 @@
 # Changelog
 
+## 10.5 — Input & HUD Cleanup
+
+- Use continuous joystick direction instead of eight digital directions.
+- Align touch dash with current joystick direction.
+- Release pointer capture on input reset.
+- Remove redundant touch input and HUD wrappers.
+- Skip unchanged meter width writes.
+
+Browser and physical-device regression testing pending.
+
 ## 10.4 — Mobile Controls
 
 - Trigger touch actions on pointer down, independently of joystick input.
