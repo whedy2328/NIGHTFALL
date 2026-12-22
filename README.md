@@ -31,6 +31,4 @@ Current build: **10.14 — Performance Update**.
 
 Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
-- [Changelog](CHANGELOG.md)
-- [Roadmap](ROADMAP.md)
 - [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
