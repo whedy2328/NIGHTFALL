@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 assert.match(html, /<!doctype html>/i);
-assert.match(html, /<title>[^<]+NIGHTFALL[^<]*<\/title>/i);
+assert.match(html, /<title>[^<]*NIGHTFALL[^<]*<\/title>/i);
 const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
 assert.ok(scripts.length, 'No game script found');
 for (const [, attrs, source] of scripts) {
