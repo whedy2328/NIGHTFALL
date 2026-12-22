@@ -124,7 +124,7 @@ function atmosphere113(ox,oy){
  g.save();g.globalCompositeOperation='screen';
  glow113(W/2,H/2,Math.max(100,Math.min(W,H)*.48),col,.13+.02*Math.sin(t*1.5));
  let budget=12;
- for(const a of landmarks83){if(budget<=0)break;if(!Number.isFinite(a.x)||!Number.isFinite(a.y))continue;const x=a.x*40+ox,y=a.y*40+oy;if(x<-70||y<-70||x>W+70||y>H+70)continue;glow113(x,y,55,'#c7a6ee',.15);budget--}
+ for(const a of landmarks83){if(budget<=0)break;if(!Number.isFinite(a.x)||!Number.isFinite(a.y))continue;const x=a.x+ox,y=a.y+oy;if(x<-70||y<-70||x>W+70||y>H+70)continue;glow113(x,y,55,'#c7a6ee',.15);budget--}
  for(const a of G){if(budget<=0)break;const x=a.x+ox,y=a.y+oy;if(x<0||y<0||x>W||y>H)continue;glow113(x,y,20,'#8bdcbd',.13);budget--}
  g.restore();
 }
