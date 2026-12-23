@@ -126,11 +126,43 @@ export function checkGameplay(source) {
     assert.equal(E.filter(e=>e.boss).length,0);
     t+=9;update(.02);assert.equal(E.filter(e=>e.boss).length,1);
   `);
+  run(`
+    start(0);
+    const targetTest=(x,y)=>({x:p.x+x,y:p.y+y,hp:500,max:500,kind:0,cd:5,flash:0});
+    for(const rank of [0,1,5]){
+      camera117(rank);
+      const above=targetTest(0,-H/2-1),below=targetTest(0,H/2+1);
+      const right=targetTest(W/2+1,0),left=targetTest(-W/2-1,0);
+      E=[above,below,left,right];
+      assert.equal(nearest(p.x,p.y),null);
+      p.w.fill(1);p.cd.fill(0);autoFire121(.02);
+      assert.equal(B.length+fields.length+mines.length+extraZones.length,0);
+      assert(p.cd.every((v,i)=>i===5||v===0));
+      const edge=targetTest(W/2-1,H/2-1);
+      E.push(edge);
+      assert.equal(nearest(p.x,p.y),edge);
+      assert.equal(nearestWithin53({x:above.x,y:above.y+4},190,new Set()),null);
+      p.w.fill(0);p.w[0]=1;autoFire121(.02);
+      assert.equal(B.length,1);assert(B[0].vx>0&&B[0].vy>0);
+      B=[];
+    }
+    camera117(0);
+    const far=targetTest(0,390),inside=targetTest(480,0);
+    E=[far,inside];p.w.fill(0);p.w[14]=p.w[16]=1;p.cd.fill(0);
+    autoFire121(.02);assert.equal(B.length,1);assert.equal(fields.length,1);
+    near(B[0].vy,0);assert.equal(fields[0].x,inside.x);
+    camera117(2);
+    assert.equal(nearest(p.x,p.y),far);
+    camera117(0);
+    E=[targetTest(0,350),far];p.w.fill(0);p.w[3]=1;p.cd.fill(0);
+    autoFire121(.02);assert(E[0].hp<500);assert.equal(far.hp,500);
+    menu();
+  `);
   game(source,true)(`
     assert(sandbox119);
     start(0);assert.equal(p.w.filter(n=>n===5).length,20);
     assert.equal(relics.length,relicNames.length);
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
-  console.log('Movement, combat, progression and sandbox tests passed.');
+  console.log('Movement, targeting, combat, progression and sandbox tests passed.');
 }

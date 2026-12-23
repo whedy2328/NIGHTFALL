@@ -23,7 +23,7 @@ The browser version updates through GitHub Pages. No installation required.
 
 ## Controls
 
-Move with WASD or the arrow keys. Combine two directions to move diagonally. Touch and gamepad sticks use the same eight facing directions. Weapons aim independently of movement.
+Move with WASD or the arrow keys. Combine two directions to move diagonally. Touch and gamepad sticks use the same eight facing directions. Weapons aim independently of movement and wait until a target is inside the camera view.
 
 | Action | Default key |
 | --- | --- |
@@ -39,7 +39,7 @@ Remap keys in Settings. **Ctrl + Shift + F8** toggles the temporary sandbox in t
 
 ## Development
 
-Current build: **12.0 — Восемь направлений**.
+Current build: **12.1 — В поле зрения**.
 
 Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
