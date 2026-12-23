@@ -158,11 +158,77 @@ export function checkGameplay(source) {
     autoFire121(.02);assert(E[0].hp<500);assert.equal(far.hp,500);
     menu();
   `);
+  run(`
+    start(0);
+    E=[targetTest(72,0)];p.w[0]=1;attack(0);
+    assert.equal(B[0].col,'#ffdc42');
+    coins=100;equip33(0,0,0);buildMenu();
+    assert(!p.smith122);assert(!box.innerHTML.includes('onclick="workshop122()'));
+    order122(null,0,0);assert.equal(coins,100);assert.equal(enchant33[0],0);
+    resume();
+    const findTrader122=rare=>{
+      for(let x=9;x<1609;x+=16)for(let y=7;y<1607;y+=16){
+        if(!merchantTile(x,y)||blocked(x*40,y*40)||(hash(x+137,y-81)<.25)!==rare)continue;
+        p.x=x*40;p.y=y*40;return x+','+y;
+      }
+      throw Error('Missing trader');
+    };
+    const click122=prefix=>{
+      const actions=[...box.innerHTML.matchAll(/onclick="([^"]+)"/g)].map(m=>m[1]);
+      const action=actions.find(a=>a.startsWith(prefix));
+      assert(action,'Missing button '+prefix);
+      for(const code of actions)new Function(code);
+      new Function(action)();
+    };
+    const k122=findTrader122(false);
+    press('KeyE');assert(atTrader122(k122));assert(box.innerHTML.includes('Мастерская'));
+    assert.equal(wares122(stock34.get(k122)).map(q=>q[1]).join(','),'6,12,18,20,8');
+    assert(box.innerHTML.includes('20 мон.'));
+    trade34(k122,0);trade34(k122,4);assert.equal(coins,100,'Do not sell wasted heals or resets');
+    trade34(k122,1);trade34(k122,1);assert.equal(coins,88,'Buy an item once');
+    click122('workshop122(');click122('order122(');assert.equal(coins,78);assert.equal(enchant33[0],1);
+    order122(k122,0,1);assert.equal(coins,78,'Wait for confirmation');
+    click122('workshop122(');assert.equal(enchant33[0],1);assert.equal(coins,78);
+    order122(k122,0,1);
+    const confirm122=document.getElementById('accept122');
+    box.contains=el=>el===confirm122;
+    confirm122.onclick();confirm122.onclick();
+    assert.equal(coins,68);assert.equal(enchant33[0],0);assert.notEqual(aff33[0],0);
+    box.contains=()=>false;
+    stock34.get(k122).used=[0,1,2,3,4];aff33[0]=5;
+    trader34(k122);order122(k122,0,1);
+    assert.equal(coins,55);assert(aff33[0]>=0&&aff33[0]<4);
+    resume();order122(k122,0,0);assert.equal(coins,55);
+    const rare122=findTrader122(true);trader34(rare122);
+    assert.equal(wares122(stock34.get(rare122))[3][1],28);
+    coins=27;click122('inspect122(');assert(box.innerHTML.includes('Не хватает 1 мон.'));
+    assert.equal(coins,27);trade34(rare122,3);assert.equal(coins,27);assert(!stock34.get(rare122).used.length);
+    coins=28;click122('trader34(');click122('inspect122(');assert.equal(coins,28);
+    assert(box.innerHTML.includes('Купить за 28 мон.'));
+    click122('trade34(');assert.equal(coins,0);assert.equal(state,'gear');
+    resume();coins=35;occultMenu39('17,19');occultBuy39('17,19');assert.equal(coins,35);
+    coins=36;click122('occultBuy39(');assert.equal(coins,0);assert.equal(state,'gear');
+    start(0);coins=20;equip33(0,0,0);
+    let drops122=0;
+    for(seed=1;seed<=100000;seed++)if(smithRoll122(2))drops122++;
+    assert(drops122>800&&drops122<1200,'Legendary offer probability');
+    p.xp=p.need;
+    while(smithRoll122(2))seed++;
+    level();choose(-2,3);assert(!p.smith122);assert.equal(p.level,1);
+    while(!smithRoll122(2))seed++;
+    level();assert.equal(p.smithOffer122,2);level();assert.equal(p.smithOffer122,2);
+    choose(-2,3);assert(p.smith122);assert.equal(p.level,2);assert.equal(p.xp,0);
+    buildMenu();assert(box.innerHTML.includes('onclick="workshop122()'));
+    click122('workshop122(');click122('order122(');assert.equal(coins,12);assert.equal(enchant33[0],1);
+    order122(null,0,0);assert.equal(coins,12,'Do not overspend');
+    p.xp=p.need;level();assert(!p.smithOffer122);
+    start(0);assert(!p.smith122,'No persistent crafting unlock');
+  `);
   game(source,true)(`
     assert(sandbox119);
-    start(0);assert.equal(p.w.filter(n=>n===5).length,20);
+    start(0);assert(p.smith122);assert.equal(p.w.filter(n=>n===5).length,20);
     assert.equal(relics.length,relicNames.length);
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
-  console.log('Movement, targeting, combat, progression and sandbox tests passed.');
+  console.log('Movement, targeting, combat, progression, merchant, crafting and sandbox tests passed.');
 }

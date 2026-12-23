@@ -37,10 +37,16 @@ Move with WASD or the arrow keys. Combine two directions to move diagonally. Tou
 
 Remap keys in Settings. **Ctrl + Shift + F8** toggles the temporary sandbox in this tab. Changing profiles reloads the game and ends the current run. Sandbox unlocks are separate from regular progress.
 
+## Blacksmithing
+
+Find a merchant marked **T** and press **E** to open the workshop. You can enchant worn gear, reforge a property or remove a curse even after all items have sold out. Reforging resets enchantments, including awakening.
+
+Each level-up has a 1% chance to offer **Мастер кузни**. Choose this legendary card to use the workshop from Equipment (**I**) for the rest of the run and pay two fewer coins per service. Rerolling the same level gives no extra chance.
+
 ## Development
 
-Current build: **12.1 — В поле зрения**.
+Current build: **12.2 — Мастерская**.
 
-Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
+Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
 - [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
