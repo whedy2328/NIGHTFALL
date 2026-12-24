@@ -338,6 +338,14 @@ export function checkGameplay(source) {
     assert(sandbox119);
     start(0);assert(p.smith122);assert.equal(p.w.filter(n=>n===5).length,20);
     assert.equal(relics.length,relicNames.length);
+    assert(!aff33.some(cursed123));
+    buildMenu();order122(null,0,1);
+    const reforgeMythic=document.getElementById('accept122');
+    box.contains=el=>el===reforgeMythic;
+    reforgeMythic.onclick();assert(!mythic69(0));assert.equal(enchant33[0],0);
+    for(let i=0;i<3;i++)order122(null,0,0);
+    forge66();assert(box.innerHTML.includes('awaken67(0)'));
+    awaken67(0);awaken67(0);assert(mythic69(0));
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
   console.log('Movement, targeting, combat, progression, merchant, crafting, class gear, hooks, landmarks, quests and sandbox tests passed.');

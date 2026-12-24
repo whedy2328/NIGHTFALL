@@ -152,7 +152,7 @@ body #hud #abilities81 .ready81 .label81{color:#aef2ca}
 #box .work122 article button:enabled:is(:hover,:focus-visible){background:#294556;border-color:#84bcbc}
 #box :is(.wares122,.work122) button:disabled{opacity:.59;cursor:default}
 
-#box .doll123{display:grid;grid-template-columns:1fr minmax(110px,1fr) 1fr;grid-template-areas:"weapon model head" "left model armor" "left model neck";gap:7px;align-items:stretch;margin:15px auto 10px}
+#box .doll123{display:grid;grid-template-columns:1fr minmax(110px,1fr) 1fr;grid-template-areas:"weapon model head" "weapon model head" "weapon model armor" "left model armor" "left model neck" "left model neck";grid-template-rows:repeat(6,1fr);gap:7px;align-items:stretch;margin:15px auto 10px}
 #box .part123{display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:left;background:#121e27;margin:0;padding:10px 12px;border:1px solid #354751;border-left:3px solid var(--ink);border-radius:5px;min-width:0}
 #box .part123:is(:hover,:focus-visible),#box .part123[aria-pressed=true]{background:#243743;border-color:var(--ink)}
 #box .part123 small,#box .part123 span{font-size:12px;line-height:1.15;color:#a6bbc5}
@@ -1323,7 +1323,7 @@ function tacticalMove(e,a,d,v,dt){
 
 
 
-const paths29=[['Арканист','Искра и молния: +25% урона','Магический взрыв: перезарядка −25%',[0,3]],['Паладин','Рассечение и щит: +25% урона','Защита: перезарядка −25%',[1,15]],['Палач','Коса и кинжал: +25% урона','Жатва: перезарядка −25%',[2,11]],['Повелитель мёртвых','Некромантия и бездна: +25% урона','Воскрешение: перезарядка −25%',[5,6]],['Криомант','Лёд и часы: +25% урона','Заморозка: перезарядка −25%',[7,17]],['Сапёр','Мины и молот: +25% урона','Минное поле: перезарядка −25%',[8,12]],['Чумной доктор','Яд и кинжал: +25% урона','Облака: перезарядка −25%',[10,11]],['Следопыт духов','Лук и ветер: +25% урона','Залп: перезарядка −25%',[14,9]],['Хрономант','Часы и крюк: +25% урона','Остановка: перезарядка −25%',[17,18]],['Отражатель','Зеркало и диск: +25% урона','Отражение: перезарядка −25%',[19,13]]];
+const paths29=[['Арканист','Искра и молния: +25% урона','Магический взрыв: перезарядка −25%',[0,3]],['Паладин','Рассечение и щит: +25% урона','Щит бастиона · перезарядка −25%',[1,15]],['Палач','Коса и кинжал: +25% урона','Жатва: перезарядка −25%',[2,11]],['Повелитель мёртвых','Некромантия и бездна: +25% урона','Воскрешение: перезарядка −25%',[5,6]],['Криомант','Лёд и часы: +25% урона','Заморозка: перезарядка −25%',[7,17]],['Сапёр','Мины и молот: +25% урона','Минное поле: перезарядка −25%',[8,12]],['Чумной доктор','Яд и кинжал: +25% урона','Облака: перезарядка −25%',[10,11]],['Следопыт духов','Лук и ветер: +25% урона','Залп: перезарядка −25%',[14,9]],['Хрономант','Часы и крюк: +25% урона','Остановка: перезарядка −25%',[17,18]],['Отражатель','Зеркало и диск: +25% урона','Отражение: перезарядка −25%',[19,13]]];
 let specs29;try{specs29=JSON.parse(profile119.nightSpecs29)||{}}catch{specs29={}}if(!specs29||typeof specs29!=='object')specs29={};
 const nodes29=[['Стойкость', ' +20 HP',0,55],['Мастер оружия',' +10% урона',1,60],['Манёвренность',' −15% перезарядки рывка',2,80],['Концентрация',' −15% перезарядки Q',3,90],['Ветеран',' +1 уровень стартового оружия',5,120],['Возрождение',' Один раз за забег спасает от смерти (кроме стеклянного героя)',4,140]];
 const oldTalent29=talentMenu;talentMenu=function(){oldTalent29();box.insertAdjacentHTML('beforeend','<h2>Продвинутые таланты</h2>'+nodes29.map(([n,d,req,c],j)=>`<button onclick="buyNode29(${j})" ${talents[j+4]||!talents[req]||bank<c?'disabled':''}>${talents[j+4]?'[X]':'[ ]'} ${n} · ${c} осколков<br><small>${d}${!talents[req]?' · требуется предыдущий талант':''}</small></button>`).join(''));};
@@ -1704,7 +1704,7 @@ function order122(k,j,kind){
  const key=k===null?'null':"'"+k+"'";
  // A separate confirmation protects enchantments and awakened relics from accidental loss.
  if(kind===1&&(n||grade123(old)>=2)){
-  showPanel117('<h1>'+op.title.toUpperCase()+'</h1><h2>'+gearName123(id)+(n?' +'+n:'')+'</h2><p>Свойство «'+affNames33[old]+'» сменится на случайное.'+(n?' Все уровни зачарования будут потеряны.':'')+(n>=5?' Пробуждение перестанет действовать.':'')+'</p>'+
+  showPanel117('<h1>'+op.title.toUpperCase()+'</h1><h2>'+gearName123(id)+(n?' +'+n:'')+'</h2><p>Свойство «'+affNames33[old]+'» сменится на случайное.'+(n?' Все уровни зачарования будут потеряны.':'')+(n>=5?' Для повторного пробуждения зачаруй до +3, затем открой кузницу.':'')+'</p>'+
    '<button data-back113 onclick="workshop122('+key+')">Отмена</button><button id="accept122">'+op.title+' · '+op.cost+' мон.</button>');
   const button=document.getElementById('accept122');
   button.onclick=()=>{
@@ -2519,7 +2519,7 @@ function grant119(){
 function wear119(i){
  if(!sandbox119||!Number.isInteger(i)||!gear30[i])return;
  const j=slot31(i);
- if(gearSlots30[j]!==i)equip33(i,4,j);
+ if(gearSlots30[j]!==i)equip33(i,j<3?4:3,[0,1,2,7,10][j]);
  ranks31[j]=j<3?4:3;enchant33[j]=j<3?5:3
 }
 function arsenal119(){
@@ -2796,10 +2796,10 @@ function forge66(){
  if(state!=='pause')return;
  const button=(action,label,locked)=>'<button onclick="'+action+'" '+(locked?'disabled':'')+'>'+label+'</button>';
  const worn=gearSlots30.map((i,j)=>{
- if(i<18||i>=30||ranks31[j]===4)return '';
+ if(i<18||i>=30||ranks31[j]===4&&enchant33[j]===5)return '';
  const n=enchant33[j],name=gearName123(i)+' · ';
- if(n<3)return '<small>'+name+'для пробуждения зачаруй до +3 в мастерской.</small>';
- if(n<5)return button('awaken67('+j+')',name+'+'+(n+1)+' за 8 эссенции и '+(n-2)+' ядра',dust66<8||cores67<n-2);
+ if(n<3)return '<small>'+name+'для пробуждения зачаруй до +3 в мастерской.</small><br>';
+ if(n<5)return button('awaken67('+j+')',name+'+'+(n+1)+' за 8 эссенции и '+(n===3?'1 ядро':'2 ядра'),dust66<8||cores67<n-2);
  return button('ascend69('+j+')',name+'вознести за 15 эссенции, 3 ядра и 20 монет',cores67<3||coins<20||dust66<15);
  }).join('');
  const plans=gear30.map((a,i)=>i>=18&&i<30&&lore111['g'+i]?button('craft66('+i+')',gearName123(i),dust66<12||coins<10):'').join('');
