@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NIGHTFALL 12.3 — Сталь и печати</title><style>*{box-sizing:border-box}body{margin:0;background:#090910;color:#ddd;font:16px monospace;overflow:hidden}canvas{display:block}#hud{position:absolute;top:15px;left:20px;right:20px;pointer-events:none;text-shadow:0 2px #000}#bar{height:5px;background:#28213a;margin-top:8px}#xp{height:100%;background:#a18aff}#panel{position:absolute;inset:0;display:grid;place-items:center;background:#080812cc}#box{max-height:92vh;overflow:auto;width:min(650px,94vw);padding:30px;border:1px solid #625477;background:#14121e;box-shadow:0 0 80px #000}h1{color:#e5c27b;letter-spacing:5px}button{display:block;width:100%;text-align:left;background:#211c30;color:#eee;border:1px solid #66567d;padding:15px;margin:9px 0;font:inherit;cursor:pointer}button:hover{background:#403253}small{color:#a99bbd}#hint{position:absolute;bottom:12px;left:20px;color:#a99bbd}#box{border-radius:8px;background:linear-gradient(145deg,#211b2c,#101019);padding:24px}button{border-radius:4px;transition:background .12s}button:focus-visible{outline:2px solid #e5c27b}#hud{background:#100e1ddd;padding:10px 14px;border:1px solid #393047;border-radius:5px;font-size:13px;line-height:1.6}#bar{height:7px}#hint{font-size:12px;background:#100e1dbb;padding:6px;max-width:75vw}#box{width:min(820px,94vw);scrollbar-color:#66567d #14121e}#box h1{font-size:clamp(22px,4vw,36px);margin:0 0 16px}button:disabled{opacity:.4;cursor:not-allowed}#hp50{height:5px;background:#39212b;margin-top:5px}#hp50 b{display:block;height:100%;background:#df687c}#hint{pointer-events:none} .menu50{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px}.menu50 button{margin:0;padding:12px} #combat54{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}#combat54 span{padding:3px 8px;background:#272137;border-radius:4px}#combat54 .ready54{color:#a5e8b6}#combat54 .danger54{color:#ff8794}#stats{white-space:normal;overflow-wrap:anywhere}.weapon54{display:grid;grid-template-columns:minmax(100px,1fr) 2fr 85px;gap:8px;align-items:center;margin:7px 0;font-size:13px}.weapon54 meter{width:100%;accent-color:#bca2ff}.weapon54 b{text-align:right}#hp50{height:8px}#bar{height:6px}#box.home80{width:min(1050px,96vw)!important;border-color:#85704c;background:linear-gradient(145deg,#211c2b,#101019 65%);padding:clamp(16px,3vw,32px)}.home80 h1{letter-spacing:.18em;text-shadow:0 0 24px #b58b4655}.home80 h2{font-size:1em;color:#d9bd87;margin:20px 0 8px;letter-spacing:.09em}.home80 .menu50{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.home80 button{min-height:48px}.home80 .heroes80 button{border-color:#9b8052;background:#302637}.home80 .heroes80 button:hover{background:#49374a}.guide80{line-height:1.6}.guide80 strong{color:#e5c27b}.guide80 kbd{border:1px solid #85704c;padding:2px 5px;border-radius:4px}#hud{max-width:760px;right:auto;width:calc(100% - 40px);background:#100e1ded;border-color:#554764}#combat54 span{border:1px solid #393047}#hp50,#bar,.meter81{height:16px;position:relative;overflow:hidden;border-radius:3px;background:#28213a}#hp50 b,#xp,.meter81 b{display:block;height:100%;transition:width .12s linear}#hp50 b{background:#a94359}#xp{background:#6650a8}#hud .label81{position:absolute;inset:0;text-align:center;font-size:11px;line-height:16px;color:#fff;text-shadow:0 1px 2px #000}#abilities81{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.meter81 b{background:#367f79}.meter81.ready81 b{background:#467b4d}#boss81{position:fixed;bottom:54px;left:50%;transform:translateX(-50%);width:min(440px,90vw);padding:8px;background:#16101bea;border:1px solid #92566b;text-align:center;font-size:12px}#boss81 .meter81{margin-top:5px}#boss81 b{background:#a74365}#hud.low81{border-color:#e66a7e}@media(max-width:600px){#hud{left:8px;top:8px;width:calc(100% - 16px);padding:7px}#combat54{gap:3px}#combat54 span{padding:1px 4px}#boss81{bottom:75px}}
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NIGHTFALL 12.4 — Зов странников</title><style>*{box-sizing:border-box}body{margin:0;background:#090910;color:#ddd;font:16px monospace;overflow:hidden}canvas{display:block}#hud{position:absolute;top:15px;left:20px;right:20px;pointer-events:none;text-shadow:0 2px #000}#bar{height:5px;background:#28213a;margin-top:8px}#xp{height:100%;background:#a18aff}#panel{position:absolute;inset:0;display:grid;place-items:center;background:#080812cc}#box{max-height:92vh;overflow:auto;width:min(650px,94vw);padding:30px;border:1px solid #625477;background:#14121e;box-shadow:0 0 80px #000}h1{color:#e5c27b;letter-spacing:5px}button{display:block;width:100%;text-align:left;background:#211c30;color:#eee;border:1px solid #66567d;padding:15px;margin:9px 0;font:inherit;cursor:pointer}button:hover{background:#403253}small{color:#a99bbd}#hint{position:absolute;bottom:12px;left:20px;color:#a99bbd}#box{border-radius:8px;background:linear-gradient(145deg,#211b2c,#101019);padding:24px}button{border-radius:4px;transition:background .12s}button:focus-visible{outline:2px solid #e5c27b}#hud{background:#100e1ddd;padding:10px 14px;border:1px solid #393047;border-radius:5px;font-size:13px;line-height:1.6}#bar{height:7px}#hint{font-size:12px;background:#100e1dbb;padding:6px;max-width:75vw}#box{width:min(820px,94vw);scrollbar-color:#66567d #14121e}#box h1{font-size:clamp(22px,4vw,36px);margin:0 0 16px}button:disabled{opacity:.4;cursor:not-allowed}#hp50{height:5px;background:#39212b;margin-top:5px}#hp50 b{display:block;height:100%;background:#df687c}#hint{pointer-events:none} .menu50{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px}.menu50 button{margin:0;padding:12px} #combat54{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}#combat54 span{padding:3px 8px;background:#272137;border-radius:4px}#combat54 .ready54{color:#a5e8b6}#combat54 .danger54{color:#ff8794}#stats{white-space:normal;overflow-wrap:anywhere}.weapon54{display:grid;grid-template-columns:minmax(100px,1fr) 2fr 85px;gap:8px;align-items:center;margin:7px 0;font-size:13px}.weapon54 meter{width:100%;accent-color:#bca2ff}.weapon54 b{text-align:right}#hp50{height:8px}#bar{height:6px}#box.home80{width:min(1050px,96vw)!important;border-color:#85704c;background:linear-gradient(145deg,#211c2b,#101019 65%);padding:clamp(16px,3vw,32px)}.home80 h1{letter-spacing:.18em;text-shadow:0 0 24px #b58b4655}.home80 h2{font-size:1em;color:#d9bd87;margin:20px 0 8px;letter-spacing:.09em}.home80 .menu50{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.home80 button{min-height:48px}.home80 .heroes80 button{border-color:#9b8052;background:#302637}.home80 .heroes80 button:hover{background:#49374a}.guide80{line-height:1.6}.guide80 strong{color:#e5c27b}.guide80 kbd{border:1px solid #85704c;padding:2px 5px;border-radius:4px}#hud{max-width:760px;right:auto;width:calc(100% - 40px);background:#100e1ded;border-color:#554764}#combat54 span{border:1px solid #393047}#hp50,#bar,.meter81{height:16px;position:relative;overflow:hidden;border-radius:3px;background:#28213a}#hp50 b,#xp,.meter81 b{display:block;height:100%;transition:width .12s linear}#hp50 b{background:#a94359}#xp{background:#6650a8}#hud .label81{position:absolute;inset:0;text-align:center;font-size:11px;line-height:16px;color:#fff;text-shadow:0 1px 2px #000}#abilities81{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.meter81 b{background:#367f79}.meter81.ready81 b{background:#467b4d}#boss81{position:fixed;bottom:54px;left:50%;transform:translateX(-50%);width:min(440px,90vw);padding:8px;background:#16101bea;border:1px solid #92566b;text-align:center;font-size:12px}#boss81 .meter81{margin-top:5px}#boss81 b{background:#a74365}#hud.low81{border-color:#e66a7e}@media(max-width:600px){#hud{left:8px;top:8px;width:calc(100% - 16px);padding:7px}#combat54{gap:3px}#combat54 span{padding:1px 4px}#boss81{bottom:75px}}
 #box{max-height:calc(100dvh - 24px);overscroll-behavior:contain;touch-action:pan-y}#box button{overflow-wrap:anywhere;min-height:44px}#box.home80{max-width:760px}.nav91{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.nav91 button{margin:0;text-align:center}.nav91 button[aria-pressed=true]{border-color:#e5c27b;background:#403253}.section91[hidden],#controls91[hidden]{display:none!important}.section91 h2{margin-top:12px}.intro91{color:#c9bfd5;line-height:1.5}.home80 .menu50{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}#controls91{position:fixed;inset:0;pointer-events:none;z-index:2}#controls91 button,#stick91{pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none}#stick91{position:absolute;left:max(12px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));width:108px;height:108px;border:2px solid #b5a2ce88;border-radius:50%;background:#17132299}#knob91{position:absolute;left:50%;top:50%;width:40px;height:40px;border-radius:50%;background:#b5a2ceaa;transform:translate(-50%,-50%);pointer-events:none}.actions91{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(2,70px);gap:5px}.actions91 button{margin:0;padding:8px 3px;text-align:center;font-size:12px;min-height:44px;background:#211c30dd}.pause91{position:absolute;right:10px;top:10px;width:44px;margin:0;padding:8px;text-align:center}body.touch91 #hint{display:none}body.touch91 #hud{width:calc(100% - 70px);max-width:520px;left:8px;top:8px}body.touch91 #stats{display:none}body.touch91 #boss81{bottom:132px;width:min(340px,85vw)}@media(max-width:600px){#box{padding:14px;width:96vw;font-size:14px}#box h1{letter-spacing:.08em}#box button{padding:10px}#box .menu50{grid-template-columns:1fr}#combat54{font-size:11px}}@media(max-height:450px){#stick91{width:90px;height:90px}.actions91{grid-template-columns:repeat(3,62px)}body.touch91 #boss81{bottom:100px}}
 .tabs92{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:16px}.tabs92 button[aria-pressed=true]{border-color:#b9a2ff;background:#392c54;color:white}.settings92{display:grid;gap:6px;margin-bottom:16px}.settings92 button,.tabs92 button{min-height:44px;margin:0;white-space:normal}.settings92 label{display:grid;gap:8px;padding:12px}.settings92 input[type=range]{width:100%} .guide94{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.guide94 div{padding:10px;background:#171421;border-radius:6px}.guide94 strong{display:block;color:#e3d6ff;margin-bottom:4px}.guide94 label{display:block}#box .guide94actions button{min-height:44px}@media(max-width:480px){.guide94{grid-template-columns:1fr;gap:4px}.guide94 div{padding:7px}} 
 #hud{max-width:390px;padding:8px 10px}#combat54{display:flex;justify-content:space-between;margin:0 0 5px}#combat54 span{background:none;border:0;padding:0}#stats{font-size:11px;color:#c4b8d5;line-height:1.35;margin-top:5px}#stats:empty{display:none}#hud .label81{font-size:11px}#abilities81{gap:5px}#pause95{position:fixed;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));width:44px;height:44px;padding:0;margin:0;text-align:center;pointer-events:auto;z-index:3}#pause95[hidden]{display:none}#box.pause95{max-width:440px}#box.pause95 button{min-height:44px}#box.pause95 .secondary95{background:transparent;color:#c4b8d5}#box.pause95 .primary95{background:#39304e;border-color:#ad96d3}@media(max-width:600px){#hud{width:calc(100% - 68px);max-width:360px;left:8px;top:max(8px,env(safe-area-inset-top));padding:6px}#combat54{font-size:11px}#hp50,#bar,.meter81{height:14px}#hud .label81{line-height:14px;font-size:10px}}@media(max-height:480px){#hud{max-width:290px}#box{max-height:90dvh;padding:14px}#boss81{bottom:8px;width:min(300px,40vw)}}
@@ -169,6 +169,13 @@ body #hud #abilities81 .ready81 .label81{color:#aef2ca}
 #box .move123 small{margin-left:9px;color:#c0ccd4}
 #box .move123 p,#box .odds123 p{margin:2px 0;font-size:14px;color:#c9d6d9}
 @media(max-width:580px){#box .doll123{grid-template-columns:1fr 25% 1fr;gap:4px}#box .part123{padding:7px 5px}#box .part123 strong{font-size:12px}}
+.contract124{display:block;width:100%;padding:.68em .94em;text-align:left;white-space:normal;line-height:1.35}.contract124 small{display:block;color:#ffdb91;font-size:.88em;margin-top:.32em}.contract124:hover small,.contract124:focus small{color:inherit}
+#box .heading124{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+#box .lang124{display:inline-flex;align-items:stretch;gap:2px;letter-spacing:normal;padding:3px;border:1px solid #49505c;border-radius:8px;margin-left:auto;background:#0d1017}
+#box .lang124 button{display:inline-grid;place-items:center;min-height:30px;width:auto;min-width:42px;padding:4px 10px;border:1px solid transparent;border-radius:5px;margin:0;font:700 13px monospace;letter-spacing:.07em;color:#a8b6c6;background:transparent}
+#box .lang124 button[aria-pressed=true]{color:#ffe0a2;background:#352d1d;border-color:#805f32}
+#box .lang124 button:is(:hover,:focus-visible){border-color:#9cddca;color:#c2f4e1}
+#box .contract124{max-width:100%;text-align:left;overflow-wrap:anywhere}
 </style><canvas id="c"></canvas><div id="hud"><div id="combat54"></div><div id="stats"></div><div id="hp50"><b></b><span class="label81" id="hpLabel81"></span></div><div id="bar"><div id="xp"></div><span class="label81" id="xpLabel81"></span></div><div id="abilities81"><div class="meter81" id="dash81"><b></b><span class="label81"></span></div><div class="meter81" id="skill81"><b></b><span class="label81"></span></div></div><div id="boss81" hidden><span></span><div class="meter81"><b></b><span class="label81"></span></div></div><div id="route115"></div><div id="task115"></div></div><div id="panel"><div id="box"></div></div><script>
 const sandbox119=(()=>{try{return sessionStorage.getItem('nightSandbox119')==='1'}catch{return false}})();
 const profile119=(()=>{
@@ -184,9 +191,9 @@ const profile119=(()=>{
  return ram
 })();
 function toggle119(){
- if(state!=='menu'&&state!=='end'&&!confirm('Переключение профиля завершит текущий забег. Продолжить?'))return;
+ if(state!=='menu'&&state!=='end'&&!ask124('Переключение профиля завершит текущий забег. Продолжить?'))return;
  try{if(sandbox119)sessionStorage.removeItem('nightSandbox119');else sessionStorage.setItem('nightSandbox119','1');location.reload()}
- catch{alert('Для тестового режима нужен доступ к хранилищу вкладки.')}
+ catch{tell124('Для тестового режима нужен доступ к хранилищу вкладки.')}
 }
 
 // 7.8: validated local snapshots, independent of the export format.
@@ -284,7 +291,7 @@ function hash(x,y){let n=Math.imul(x,374761393)+Math.imul(y,668265263)+seed;n=Ma
 }
 function tile(x,y){let key=x+","+y;if(caches.has(key))return caches.get(key);let h=hash(x,y),r=region(x,y),u=((x%16)+16)%16,v=((y%16)+16)%16;let safe=Math.abs(x)+Math.abs(y)<4;const plan=r===2||r===3?plan116(x,y,u,v,r):null;
 let wall=!safe&&!!plan?.wall;const patch=hash(Math.floor(x/9)+508,Math.floor(y/9)-393);
-let tree=!safe&&((r===0&&h<.055+.135*patch)||(r===4&&h<.035+.11*patch)||(r===5&&h<.05+.09*patch)||(r===6&&h<.07)||(r===7&&h<.07+.14*patch));let result={plan,ch:wall?'##':tree?(['Y','Y','Y','Y','Y','^','^','o'][r]):r===1&&h<.04+.16*patch?'+':h<.12?['"','+',';',':','~','*',':','.'][r]:'.',solid:wall||tree,r,loot:!safe&&!wall&&!tree&&u===8&&v===8&&hash(x+312,y)<.32, shrine:!safe&&!wall&&!tree&&u===4+Math.floor(hash(x-u+81,y-v)*8)&&v===4+Math.floor(hash(x-u,y-v+93)*8)&&!(u===8&&v===8)&&!(u===9&&v===7)&&hash(x+991,y)<.075};caches.set(key,result);return result}function blocked(x,y){return tile(Math.round(x/40),Math.round(y/40)).solid}function freePoint(x,y){if(!blocked(x,y))return {x,y};let tx=Math.round(x/40),ty=Math.round(y/40);for(let r=1;r<12;r++)for(let i=-r;i<=r;i++)for(let j=-r;j<=r;j++){if(Math.max(Math.abs(i),Math.abs(j))!==r)continue;let a=(tx+i)*40,b=(ty+j)*40;if(!blocked(a,b))return {x:a,y:b}}return {x:0,y:0}}function move(a,x,y){const x0=a.x,y0=a.y;let dx=x-a.x,dy=y-a.y,n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(dy))/16));for(let i=0;i<n;i++){if(!blocked(a.x+dx/n,a.y))a.x+=dx/n;if(!blocked(a.x,a.y+dy/n))a.y+=dy/n}if(a===p&&(x0!==a.x||y0!==a.y)){p.step112=t+.09;p.gait112=(p.gait112||0)+Math.hypot(a.x-x0,a.y-y0);}}const beasts=[['Паук',45,112,'#91ba68','/o\\','/|\\'],['Щитоносец',100,42,'#b7b9cb','[O]','[H]'],['Лучник',48,65,'#d7c58c','o )','/|>'],['Ледяной дух',60,75,'#9de9ff','<*>','~ ~'],['Чумной носитель',72,58,'#9fc54e','(%)','/|\\'],['Берсерк',85,95,'#ff7465','>O<','/V\\'],['Лекарь',65,55,'#8effb2','+o+','/|\\'],['Призыватель',95,48,'#d39bff','{o}','/M\\'],['Мимик',115,80,'#e5ad65','[^^]','[__]'],['Кристальный стрелок',90,45,'#a8a4ff','<o>','/V\\'],['Тень',55,145,'#b0a1df','.:.','~|~'],['Осадный голем',220,30,'#d0a28c','[##]','/HH\\']];
+let tree=!safe&&((r===0&&h<.055+.135*patch)||(r===4&&h<.035+.11*patch)||(r===5&&h<.05+.09*patch)||(r===6&&h<.07)||(r===7&&h<.07+.14*patch));let result={plan,ch:wall?'##':tree?(['Y','Y','Y','Y','Y','^','^','o'][r]):r===1&&h<.04+.16*patch?'+':h<.12?['"','+',';',':','~','*',':','.'][r]:'.',solid:wall||tree,r,loot:!safe&&!wall&&!tree&&u===8&&v===8&&hash(x+312,y)<.32, shrine:!safe&&!wall&&!tree&&u===4+Math.floor(hash(x-u+81,y-v)*8)&&v===4+Math.floor(hash(x-u,y-v+93)*8)&&!(u===8&&v===8)&&!(u===9&&v===7)&&hash(x+991,y)<(r===1||r===6?.019:.011)};caches.set(key,result);return result}function blocked(x,y){return tile(Math.round(x/40),Math.round(y/40)).solid}function freePoint(x,y){if(!blocked(x,y))return {x,y};let tx=Math.round(x/40),ty=Math.round(y/40);for(let r=1;r<12;r++)for(let i=-r;i<=r;i++)for(let j=-r;j<=r;j++){if(Math.max(Math.abs(i),Math.abs(j))!==r)continue;let a=(tx+i)*40,b=(ty+j)*40;if(!blocked(a,b))return {x:a,y:b}}return {x:0,y:0}}function move(a,x,y){const x0=a.x,y0=a.y;let dx=x-a.x,dy=y-a.y,n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(dy))/16));for(let i=0;i<n;i++){if(!blocked(a.x+dx/n,a.y))a.x+=dx/n;if(!blocked(a.x,a.y+dy/n))a.y+=dy/n}if(a===p&&(x0!==a.x||y0!==a.y)){p.step112=t+.09;p.gait112=(p.gait112||0)+Math.hypot(a.x-x0,a.y-y0);}}const beasts=[['Паук',45,112,'#91ba68','/o\\','/|\\'],['Щитоносец',100,42,'#b7b9cb','[O]','[H]'],['Лучник',48,65,'#d7c58c','o )','/|>'],['Ледяной дух',60,75,'#9de9ff','<*>','~ ~'],['Чумной носитель',72,58,'#9fc54e','(%)','/|\\'],['Берсерк',85,95,'#ff7465','>O<','/V\\'],['Лекарь',65,55,'#8effb2','+o+','/|\\'],['Призыватель',95,48,'#d39bff','{o}','/M\\'],['Мимик',115,80,'#e5ad65','[^^]','[__]'],['Кристальный стрелок',90,45,'#a8a4ff','<o>','/V\\'],['Тень',55,145,'#b0a1df','.:.','~|~'],['Осадный голем',220,30,'#d0a28c','[##]','/HH\\']];
 const bossOrder=[1,5,2,6,3,7,8,4];
 const newBoss={5:['МАТКА ПАУКОВ','#b6df75',[' /oOo\\ ','<<###>>',' /| |\\ ']],6:['МОРОЗНЫЙ КОРОЛЬ','#8deaff',['  ^*^  ','[=ICE=]',' /|||\\ ']],7:['ЧУМНОЙ ПРОРОК','#a6c85b',['  /?\\  ','< {P} >',' ~~~~ ']],8:['КУЗНЕЦ БЕЗДНЫ','#ff9955',['  [H]  ','<<###>>',' /===\\ ']]};
 function newBossAttack(e,a){let phase=e.hp/e.max<.5?2:1,col=newBoss[e.boss][1];if(e.boss===5){for(let j=0;j<phase*3&&E.length<430;j++){let q=freePoint(e.x+Math.cos(j*2.4)*90,e.y+Math.sin(j*2.4)*90);E.push({...q,hp:35+t*.04,max:35+t*.04,kind:8,boss:0,speed:115,cd:2,flash:0});}e.rush=t+.7;}if(e.boss===6){for(let j=0;j<phase*10;j++)shoot(e.x,e.y,j*6.283/(phase*10)+t,220,15,col,true);for(let j=0;j<phase*3;j++)warnings.push({x:p.x+Math.cos(j*2.1)*90,y:p.y+Math.sin(j*2.1)*90,r:60,life:1.3});}if(e.boss===7){for(let j=0;j<phase*4;j++){let ang=j*6.283/(phase*4);warnings.push({x:p.x+Math.cos(ang)*110,y:p.y+Math.sin(ang)*110,r:95,life:1.5});}for(let j=-2;j<=2;j++)shoot(e.x,e.y,a+j*.25,170,18,col,true);}if(e.boss===8){for(let j=0;j<phase*5;j++)warnings.push({x:p.x+Math.cos(a)*j*75,y:p.y+Math.sin(a)*j*75,r:65,life:.85+j*.18});e.rush=t+1;} }
@@ -299,6 +306,9 @@ function hit(e,d){if(e.hp<=0)return;d*=(source>=0&&source<20?1+.10*p.pass[0]:1)*
 let crit=R()<.10+.04*affPower33(10)+p.pass[0]*.025+(relics.includes(9)?.15:0);d*= (crit?1.8:1)*(relics.includes(0)?1.25:1);d*= (relics.includes(10)&&e.boss?1.35:1)*(relics.includes(11)&&p.hp<p.max*.35?1.5:1);let hpBefore74=e.hp;e.hp-=d*(e.elite?.65:1)*(e.guard>t?.35:1);let dealt74=Math.max(0,hpBefore74-Math.max(0,e.hp));damageTotal+=dealt74;if(source>=0&&source<weaponDamage.length)weaponDamage[source]+=dealt74;damagePeak=Math.max(damagePeak,dealt74);e.flash=.12;if(options50.numbers54!==2&&(options50.numbers54!==1||crit)&&damage.length<250)damage.push({x:e.x,y:e.y,d:Math.round(dealt74),life:.55,crit});if(!e.boss){let a=Math.atan2(e.y-p.y,e.x-p.x);move(e,e.x+Math.cos(a)*12,e.y+Math.sin(a)*12);}if(e.hp<=0){kills++;if(!crypt&&dist(p,e)<=80)p.near115=(p.near115||0)+1;if(phenomenon86&&e.enc123===phenomenon86&&phenomenon86.job===2)phenomenon86.count++;
 if(!crypt){
  if(dist(p,e)>120)p.far123=(p.far123||0)+1;
+ if(p.step112>t)p.mobileKills124=(p.mobileKills124||0)+1;
+ else if(t>=(p.step112||0)+1)p.staticKills124=(p.staticKills124||0)+1;
+ if(t-p.single124<=1){p.pairs124=(p.pairs124||0)+1;p.single124=-2}else p.single124=t;
  if(crit)p.crits123=(p.crits123||0)+1;
  if(t-p.dashed123<=3)p.afterDash123=(p.afterDash123||0)+1;
  if(t-p.cast123<=6)p.afterCast123=(p.afterCast123||0)+1
@@ -364,8 +374,16 @@ function choose(i,r=0){if(i>=0&&i<20&&!allowed116(i))return;p.xp-=p.need;p.level
 function ability(){if(skill>0||state!=="play")return;if(hero>=6){skill=relics.includes(5)?15:22;let a=nearest(p.x,p.y);if(hero===6){for(let j=0;j<6;j++){let q=j*Math.PI/3;extraZones.push({ability:true,x:p.x+Math.cos(q)*100,y:p.y+Math.sin(q)*100,r:100,life:5,d:65})}}if(hero===7){for(let j=0;j<16;j++)shoot(p.x,p.y,j*Math.PI/8,550,100,colors[14],false,4)}if(hero===8){for(let e of E)if(e.hp>0&&dist(e,p)<500){e.slow=t+8;e.stasis120=t+(e.boss?.45:2.2);hit(e,42)}dash=0;fx(p.x,p.y,500,colors[17],.8)}if(hero===9){for(let b of B)if(b.hostile&&dist(b,p)<400){b.hostile=false;b.source=19;b.vx*=-1;b.vy*=-1;b.d*=4;b.pierce=3;}for(let j=0;j<10;j++)shoot(p.x,p.y,t+j*Math.PI/5,370,52,colors[19],false,2);p.hurt=3;fx(p.x,p.y,400,colors[19],.8)}return;}if(hero>=4){skill=relics.includes(5)?15:22;if(hero===4){for(let e of E)if(dist(e,p)<350){e.slow=t+5;hit(e,80)}fx(p.x,p.y,350,colors[7],.8)}else{for(let j=0;j<8;j++){let a=j*Math.PI/4;mines.push({...freePoint(p.x+Math.cos(a)*110,p.y+Math.sin(a)*110),life:5,r:110,d:90,ev:true})}}return;}skill=relics.includes(5)?15:22;if(hero===0){for(let e of E)if(dist(p,e)<330)hit(e,95);fx(p.x,p.y,330,"#8deaff",.7)}else if(hero===1){p.hurt=5;p.hp=Math.min(p.max,p.hp+20);fx(p.x,p.y,90,"#ffdb79",.8)}else if(hero===2){for(let e of E)if(dist(p,e)<190){hit(e,130);p.hp=Math.min(p.max,p.hp+2)}fx(p.x,p.y,190,"#eee",.6)}else{fx(p.x,p.y,84,colors[5],.65);p.hp=Math.min(p.max,p.hp+30);for(let j=0;j<3&&allies.length<10;j++)allies.push({x:p.x,y:p.y,cd:0,phase:R()*6.28})}tone(440,.4,.07)}
 function merchantTile(x,y){
  if(((x%16)+16)%16!==9||((y%16)+16)%16!==7)return false;
- const n=hash(Math.floor(x/16)+713,Math.floor(y/16));if(n>=.11)return false;
- const r=region(x,y);return n<(r===3?.11:r===2?.085:.018)&&clearSite123(x,y)
+ const n=hash(Math.floor(x/16)+713,Math.floor(y/16));if(n>=.038)return false;
+ const r=region(x,y);
+ if(n>=(r===3?.038:r===2?.033:.018)||!clearSite123(x,y))return false;
+ // Keep the better roll when two adjacent market plots compete.
+ for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){
+  if(!i&&!j)continue;
+  const m=hash(Math.floor(x/16)+713+i,Math.floor(y/16)+j);
+  if(m<n&&clearSite123(x+16*i,y+16*j))return false
+ }
+ return true
 }
 function shop(){if(!enterCrypt())enterSanctuary()}
 const jobs115=[
@@ -380,10 +398,15 @@ const jobs115=[
  ['Точный удар','Добей врагов критическим ударом',3,()=>p.crits123||0],
  ['Без царапин','Проведи 12 секунд подряд без урона',12,()=>t],
  ['Контратака','Уничтожь врагов в течение 3 с после рывка',6,()=>p.afterDash123||0],
- ['Натиск','Одержи победы в течение 6 с после активного умения',6,()=>p.afterCast123||0]
+ ['Натиск','Одержи победы в течение 6 с после активного умения',6,()=>p.afterCast123||0],
+ ['На ходу','Уничтожь врагов во время движения',10,()=>p.mobileKills124||0],
+ ['Засада','Убей врагов, стоя на месте не менее секунды',6,()=>p.staticKills124||0],
+ ['Двойной удар','Убей двух врагов за одну секунду трижды',3,()=>p.pairs124||0],
+ ['По следу','Подбери кристаллы опыта в течение 3 с после рывка',8,()=>p.fastGems124||0]
 ];
 function makeQuest114(){
  const kind=pick115(jobs115.map((_,i)=>i).filter(i=>(i!==2||t>=180)&&(i!==9||p.w.some((v,j)=>v&&[0,3,5,7,9,10,11,12,13,14,16,18,19].includes(j)))&&!p.recent115?.includes(i)));
+ p.single124=-2;
  p.recent115=[kind,...(p.recent115||[]).slice(0,2)];
  const [label,desc,goal,count]=jobs115[kind];
  return {kind,label,desc,goal:goal+(kind===0?Math.floor(t/90)*5:0),base:count(),until:t+60}
@@ -393,8 +416,7 @@ function jobText115(q){return (q.kind===3?'Новые клетки':q.kind===4?'
 function jobsMenu115(){
  showPanel117('<h1>ЗАДАНИЯ</h1>'+(quest?'<h2>'+jobText115(quest)+'</h2><p>'+quest.desc+(quest.kind===1?' в течение 30 секунд':'')+'</p><p>Награда · 2 монеты, 20 HP и 20% опыта уровня</p>':'<p>Следующее задание через '+Math.max(0,Math.ceil(questNext-t))+' с</p>')+
  (hunt35?'<p>'+scribeText123()+'</p>':'<p>Найди Хрониста в первом биоме. Его книга спасает от гибели.</p>')+
- (rescue36?'<p>Пилигрим · '+pilgrimText123(rescue36)+'</p>':'')+
- (encounter37?'<p>Хранитель · '+(encounter37.path?'Не покидай круг':'Охота '+Math.min(25,kills-encounter37.base)+'/25')+'</p>':'')+
+ (rescue36||encounter37?contractLog124(rescue36||encounter37):'')+
  (p.log115||[]).map(s=>'<p style="color:#9493a1">'+s+'</p>').join('')+'<button data-back113 onclick="pause94()">Назад к паузе</button>')
 }
 // Read one direction for walking and dashing, including the frame a key is pressed.
@@ -419,6 +441,7 @@ function collect120(dt,speed){
    if(d*(1-fraction)>18)continue
   }
   if(R()<.15)tone(520,.045,.02);
+  if(!crypt&&t-p.dashed123<=3)p.fastGems124=(p.fastGems124||0)+1;
   if(!crypt)p.gems115=(p.gems115||0)+1;
   p.xp+=gem.v*(relics.includes(16)?1.25:1)*(1+Math.min(.36,.04*affPower33(8)));
   gem.got=true
@@ -830,8 +853,8 @@ function prompt112(){
  if(merchantTile(i,j))return prefix+'Торговец · мастерская';
  if(!expedition&&sanctuaryTile(i,j)&&!sanctuaries.has(k))return prefix+'Святилище';
  if(npc35(i,j)&&!huntDone35)return prefix+'Хронист · Последняя страница';
- if(npc36(i,j)&&!done36.has(k))return prefix+'Пилигрим';
- if(npc37(i,j)&&!cleared37.has(k))return prefix+'Хранитель звёзд';
+ if(npc36(i,j)&&!done36.has(k))return prefix+contact124(i,j,36)[0];
+ if(npc37(i,j)&&!cleared37.has(k))return prefix+contact124(i,j,37)[0];
  if(npc39(i,j)&&!occult39.has(k))return prefix+'Торговец теней';
  if(!cryptRunActive41()&&vaults43.has(k)&&!cleared43.has(k))return prefix+'Хранилище';
  if(landmark40(i,j)>=0&&!discovered40.has(k))return prefix+'Экспедиция';
@@ -891,6 +914,9 @@ function glyphSheet120(){
 const glyph120=glyphSheet120();
 // ASCII silhouettes share the same world pass as terrain, underneath combatants.
 const art123={
+herbal:["#90de9b","#ffd1a0","   *._  "," ;/^^^\\ "," |(o.o)*","o/|,|\\| ","Y |+| Y ","|/___\\| "," '   ' "],
+beacon:["#95d4ef","#ffcb61","  _^_  . "," (_=_) * "," (o-o)[#]"," /|=|\\_| ","|/|O|  | ","  /|\\  | ","_/  \\_ | "],
+ranger:["#9dd2af","#ffad78","   _/\\  ","  /___\\(","  (.. ) \\"," /|x|---)","o/|_|  /"," /| |\\( ","/_| |_\\ "],
 market:["#65d6bf","#ffc16d","   /\\    ","__/==\\__ ","/VvVvVvV\\","| (o.o) |","|_/|_|\\_|","[o:===:o]","|_/   \\_|"],
 shade:["#bd86ea","#fd8ba1","  .--.  "," /./\\.\\ ","| |..| |","*-/\\/\\-*","/=={}==\\","\\\\_||_//","_/ \\/ \\_"],
 scribe:["#c6a9ec","#ffe3aa","   _   /","  /_\\ / "," (o=o)/ ","_ /V\\|  ","\\_\\|/_/ "," /|#|\\  ","/_/ \\_\\ "],
@@ -909,7 +935,7 @@ ruin:["#cb9981","#ffe094","  _*__  "," /|  |\\ ","|==++==|"," ||  || ","/==--==\
 };
 function drawSite123(print,key,x,y,grey=false){
  const rows=art123[key],c=grey?'#727481':rows[0],gold=grey?'#9998a3':rows[1],u=t*3+x*.03;
- const folk=['scribe','pilgrim','star','shade'].includes(key);
+ const folk=['scribe','pilgrim','star','shade','herbal','beacon','ranger'].includes(key);
  const base=y+14-(rows.length-3)*6;
  for(let j=2;j<rows.length;j++){
   const row=rows[j],dy=folk&&j<6?Math.sin(u)*1.3:0;
@@ -931,8 +957,8 @@ function drawPlaces123(print,i,j,a){
  if(a.solid)return;
  if(merchantTile(i,j)){drawSite123(print,'market',x,y);return}
  if(npc35(i,j)){drawSite123(print,'scribe',x,y,huntDone35);return}
- if(npc36(i,j)){drawSite123(print,'pilgrim',x,y,done36.has(k));return}
- if(npc37(i,j)){drawSite123(print,'star',x,y,cleared37.has(k));return}
+ if(npc36(i,j)){drawSite123(print,contact124(i,j,36)[1],x,y,done36.has(k));return}
+ if(npc37(i,j)){drawSite123(print,contact124(i,j,37)[1],x,y,cleared37.has(k));return}
  if(npc39(i,j)&&!occult39.has(k)){drawSite123(print,'shade',x,y);return}
  if(obeliskAt(i,j)&&(!obelisks.has(k)||abyss123?.x===x&&abyss123.y===y)){drawSite123(print,'abyss',x,y);return}
  if(sanctuaryTile(i,j)&&(!sanctuaries.has(k)||expedition?.x===x&&expedition.y===y)){drawSite123(print,'holy',x,y);return}
@@ -1562,53 +1588,168 @@ gear30.push(['Громовержец','Оружие','Каждое 12-е уби�
 const slot36=slot31;slot31=i=>i>=18?i-18:slot36(i);
 let rescue36=null,done36=new Set(),chain36=false;
 const start36=start;start=function(i){rescue36=null;done36=new Set();chain36=false;start36(i)};
+function access124(x,y){
+ return [[1,0],[-1,0],[0,1],[0,-1]].filter(([a,b])=>!tile(x+a,y+b).solid&&!tile(x+2*a,y+2*b).solid).length>=2
+}
 function npc36(x,y){
  if(((x%29)+29)%29!==9||((y%29)+29)%29!==17)return false;
  const q=hash(x+36,y-1);
- return q<.14&&q<(town123(region(x,y))?.14:.036)&&clearSite123(x,y)&&!merchantTile(x,y)&&!obeliskAt(x,y)&&!sanctuaryTile(x,y)
+ return q<.31&&q<(town123(region(x,y))?.31:.15)&&clearSite123(x,y)&&access124(x,y)&&!merchantTile(x,y)&&!obeliskAt(x,y)&&!sanctuaryTile(x,y)
 }
-function pilgrimText123(q){
- return (q.supplies?'Припасы '+q.found+'/3':'Удерживай лагерь')+' · '+Math.ceil(q.end-t)+' с'
+// 12.4. Every request has one definition for the offer, HUD and payout.
+// id, objective, time limit, coins, equipment grade (-1 for none), XP fraction, radius
+const contacts124=[
+ ['Пилигрим','pilgrim','За перевалом ещё остались люди. Поможешь им пережить ночь?',[
+  ['camp','Защити лагерь от четырёх волн',18,8,1,.30,205],
+  ['bags','Собери три свёртка и вернись ко мне',26,3,-1,.15,235]]],
+ ['Травница','herbal','Скверна добралась до корней. Я могу спасти этот сад.',[
+  ['roots','Очисти три корня по порядку под обстрелом',28,6,0,.25,235],
+  ['bloom','Проведи в саду 10 секунд подряд без урона',30,4,-1,.25,155]]],
+ ['Маячник','beacon','Мой свет ведёт караваны через туман.',[
+  ['relay','Разожги три маяка. После каждого возвращайся за огнём',32,7,0,.35,235],
+  ['ward','Сдержи осаду. В конце останутся двое стражей',22,9,1,.35,170]]],
+ ['Хранитель звёзд','star','Звёзды покажут, чего стоит твоя сталь.',[
+  ['hunt','Убей 20 врагов до конца испытания',36,5,0,.2,0],
+  ['orbit','Удерживай звёздный круг. Берегись падающих звёзд',20,8,1,.35,190]]],
+ ['Следопыт','ranger','Чудовища загнали мой отряд в ущелье.',[
+  ['marks','Уничтожь трёх отмеченных вожаков',35,8,1,.25,255],
+  ['rush','Убей 6 врагов в течение 3 с после рывка. Рывки можно повторять',35,5,0,.25,260]]]
+];
+function contact124(x,y,group){
+ const v=hash(x+1783,y-684);
+ return contacts124[group===36?(v<.4?0:v<.7?1:2):(v<.5?3:4)]
 }
-function rescueMenu36(k){
+function payText124(job){
+ return job[3]+' мон. · '+Math.round(job[5]*100)+'% опыта'+(job[4]===1?' · редкая вещь':job[4]===0?' · обычная вещь':'')
+}
+function offer124(k,group){
+ const [x,y]=k.split(',').map(Number),[name,,story,jobs]=contact124(x,y,group);
+ const active=rescue36||encounter37;
  state='shop';keys={};clear91();
- showPanel117('<h1>ЗАБЛУДШИЙ ПИЛИГРИМ</h1><p>Далеко от лагеря идти нельзя. За помощь дам 7 монет и вещь этого биома.</p>'+
- (rescue36?'<p>'+pilgrimText123(rescue36)+'</p>':
- '<button onclick="begin36(\''+k+'\');resume()">Защищать лагерь · 25 с</button><button onclick="begin36(\''+k+'\',true);resume()">Собрать три свёртка под обстрелом · 22 с</button>')+
+ const choices=jobs.map((job,i)=>'<button class="contract124" onclick="begin'+group+'(\''+k+'\','+i+');resume()"><strong>'+job[1]+' · '+job[2]+' с</strong><small>'+(job[6]?'Оставайся в круге · ':'')+(['bags','relay','roots'].includes(job[0])?'Задержись у каждой цели · ':'')+payText124(job)+'</small></button>').join('');
+ showPanel117('<h1>'+name.toUpperCase()+'</h1><p>'+story+'</p>'+
+ (active?'<p>'+requestText124(active)+'</p>':busy112()?'<p>Сначала заверши текущее испытание или бой с боссом</p>':choices)+
  '<button data-back113 onclick="resume()">Уйти</button>')
 }
-function begin36(k,supplies=false){
- if(rescue36||done36.has(k)||state!=='shop')return;
+function rescueMenu36(k){offer124(k,36)}
+function begin36(k,path=0){beginRequest124(k,36,+path)}
+function beginRequest124(k,group,index){
  const [x,y]=k.split(',').map(Number);
- if(!npc36(x,y)||Math.hypot(p.x-x*40,p.y-y*40)>65)return;
- rescue36={k,x:x*40,y:y*40,end:t+(supplies?22:25),next:t,found:0,supplies};
- if(supplies)rescue36.bags=[0,1,2].map(j=>{
-  const a=j*2.0944+t;
-  for(let d=155;d>=35;d-=20){
-   const q={x:x*40+d*Math.cos(a),y:y*40+d*Math.sin(a)};
-   if(clearChain123(rescue36,q))return q
-  }
-  return freePoint(x*40,y*40)
- })
+ if(state!=='shop'||busy112()||Math.hypot(p.x-x*40,p.y-y*40)>65||
+    (group===36?!npc36(x,y)||done36.has(k):!npc37(x,y)||cleared37.has(k)))return;
+ const [name,,,jobs]=contact124(x,y,group),job=jobs[index];if(!job)return;
+ const q={k,name,job,id:job[0],x:x*40,y:y*40,end:t+job[2],next:t,impact:t+1.6,
+  radius:job[6],base:kills,burst:p.afterDash123||0,found:0,charge:0,waves:0,marks:[]};
+ if(['bags','relay','roots'].includes(q.id))q.bags=route124(q);
+ if(q.id==='marks')q.spots=route124(q);
+ if(group===36)rescue36=q;else encounter37=q
 }
-const shop36=shop;shop=function(){let x=Math.round(p.x/40),y=Math.round(p.y/40);for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++)if(npc36(i,j)&&!done36.has(i+','+j)&&Math.hypot(p.x-i*40,p.y-j*40)<65){rescueMenu36(i+','+j);return}shop36()};
-const update36=update;update=function(dt){update36(dt);if(state!=='play'||!rescue36)return;let q=rescue36;
- if(q.supplies)for(const bag of q.bags)if(!bag.done&&dist(p,bag)<30){bag.done=true;q.found++}
- if(dist(p,q)>220||q.supplies&&t>=q.end&&q.found<3){
-  rescue36=null;notice112('Пилигрим остался без помощи');return
+// Flood only walkable cells inside the circle. Prefer three separated approaches.
+function route124(q){
+ const open=[{x:q.x,y:q.y}],seen=new Set([q.x+','+q.y]),out=[];
+ for(const a of open){
+  for(const [dx,dy] of [[40,0],[0,40],[-40,0],[0,-40]]){
+   const b={x:a.x+dx,y:a.y+dy},key=b.x+','+b.y;
+   if(seen.has(key)||dist(q,b)>q.radius-28||blocked(b.x,b.y))continue;
+   seen.add(key);open.push(b)
+  }
  }
- if(q.supplies?q.found>=3:t>=q.end){
-  done36.add(q.k);coins+=7;gearDrops30.push({...freePoint(p.x,p.y),...reward111(18+Math.floor(R()*6),.05)});
-  journal123('Пилигрим спасён · +7 мон. и снаряжение');rescue36=null;return
+ const angle=hash(q.x,q.y)*Math.PI*2;
+ for(let i=0;i<3;i++){
+  const theta=angle+i*2.0944,want={x:q.x+172*Math.cos(theta),y:q.y+172*Math.sin(theta)};
+  const score=b=>Math.min(dist(q,b),145)+Math.min(145,...out.map(o=>dist(b,o)))-.45*dist(b,want);
+  const spread=open.filter(b=>dist(q,b)>=65);
+  const a=(spread.length?spread:open).reduce((b,c)=>score(c)>score(b)?c:b);
+  out.push({...a});open.splice(open.indexOf(a),1)
  }
- if(q.supplies){
-  if(t>=q.next){q.next=t+2.6;warnings.push({x:p.x,y:p.y,r:60,life:1.2,damage:16})}
+ return out
+}
+function requestText124(q){
+ const id=q.id;
+ const goal=q.back?'Вернись к костру':q.bags?(id==='bags'?'Припасы':id==='roots'?'Корни':'Маяки')+' '+q.found+'/3 · '+Math.floor(q.charge*100)+'%':
+  id==='marks'?'Вожаки '+q.found+'/3':id==='rush'?'После рывка '+q.found+'/6':
+  id==='bloom'?'Без урона '+Math.floor(q.charge)+'/10':
+  id==='hunt'?'Охота '+q.found+'/20':id==='camp'?'Защита лагеря · '+q.waves+'/4':'Держись в круге';
+ return goal+' · '+Math.max(0,Math.ceil(q.end-t))+' с'
+}
+function contractLog124(q){return '<h2>'+q.name+' · '+requestText124(q)+'</h2><p>'+q.job[1]+'</p><p>'+payText124(q.job)+'</p>'}
+function finishRequest124(q,won){
+ if(q!==rescue36&&q!==encounter37)return;
+ const done=q===rescue36?done36:cleared37;
+ if(q===rescue36)rescue36=null;else encounter37=null;
+ closeFight123(q);
+ if(!won){journal123(q.name+' · задание сорвано');return}
+ done.add(q.k);runMetrics.contracts++;if(target42?.name&&target42.x===q.x&&target42.y===q.y)target42=null;
+ coins+=q.job[3];p.xp+=Math.ceil(p.need*q.job[5]);
+ if(q.job[4]>=0)localReward123(q,q.job[4]);
+ journal123(q.name+' · +'+payText124(q.job))
+}
+function requestTick124(q,dt){
+ const id=q.id,remain=q.end-t;
+ if(q.radius&&dist(p,q)>q.radius){finishRequest124(q,false);return}
+ const hold=id==='camp'||id==='ward'||id==='orbit';
+ if(hold&&remain<=0){finishRequest124(q,true);return}
+ if(remain<0){finishRequest124(q,false);return}
+ if(q.bags){
+  const pos=q.back?q:q.bags[q.found];
+  if(q.back){
+   if(dist(p,q)<32){if(q.found===3){finishRequest124(q,true);return}q.back=false}
+  }else{
+   q.charge=dist(p,pos)<32?q.charge+dt/(id==='roots'?1.8:1.15):0;
+   if(q.charge>=1-1e-8){
+    q.charge=0;q.found++;q.back=id==='relay'||q.found===3&&id==='bags';
+    fx(pos.x,pos.y,38,'#ffde81',.4);
+    if(q.found===3&&!q.back){finishRequest124(q,true);return}
+   }
+  }
+ }else if(id==='bloom'){
+  q.charge=p.damage120>t?0:q.charge+dt;
+  if(q.charge>=10){finishRequest124(q,true);return}
+ }else if(id==='hunt'||id==='rush'){
+  q.found=id==='rush'?(p.afterDash123||0)-q.burst:kills-q.base;
+  if(q.found>=(id==='rush'?6:20)){finishRequest124(q,true);return}
+ }else if(id==='marks'){
+  q.found=q.marks.filter(e=>e.hp<=0).length;
+  if(q.found>=3){finishRequest124(q,true);return}
+ }
+ if(t>=q.impact&&['bags','roots','orbit','bloom'].includes(id)){
+  q.impact=t+(id==='bags'?3.4:2.6);
+  warnings.push({x:p.x,y:p.y,r:id==='orbit'?76:51,life:1.35,damage:14,enc123:q})
+ }
+ if(t<q.next||E.length>=420||id==='bags'||id==='roots')return;
+ q.next=t+(id==='camp'?4.5:id==='hunt'?3:id==='ward'&&remain<=6?8:4);
+ const off=R()*Math.PI*2;
+ if(id==='marks'){
+  if(q.marks.length<3){
+   const b=q.spots[q.marks.length];
+   q.marks.push(Object.assign(callGuard123(q,[8,9,13][q.marks.length],95,off,165,true),b))
+  }
   return
  }
- if(t>=q.next){q.next=t+4;for(let j=0;j<3;j++){let a=R()*Math.PI*2,pt=freePoint(q.x+Math.cos(a)*190,q.y+Math.sin(a)*190),hp=45+t*.08;E.push({...pt,hp,max:hp,kind:8,boss:0,speed:105,cd:1,flash:0})}}};
+ const n=id==='hunt'?4:id==='relay'||id==='bloom'?2:id==='ward'&&remain<=6?2:3;
+ q.waves++;
+ for(let i=0;i<n;i++){
+  const heavy=id==='ward'&&remain<=6;
+  callGuard123(q,heavy?9:(q.waves+i)%3===0?13:8,heavy?95:38,off+i*6.283/n,185,heavy)
+ }
+}
+function drawRequest124(q,ox,oy,color,slot){
+ if(q.radius)ring111(q.x+ox,q.y+oy,q.radius,color);
+ g.fillStyle=color;g.font='bold 14px monospace';caption115(requestText124(q),slot);
+ if(q.bags){
+  const a=q.back?q:q.bags[q.found],x=a.x+ox,y=a.y+oy;
+  const art=q.back?[' v ','[!]']:q.id==='roots'?['\\|/','(Y)']:q.id==='relay'?[' * ','/|\\']:['><','(_)'];
+  ring111(x,y,31,color,'.');g.fillText(art[0],x,y-8);g.fillText(art[1],x,y+5);
+  if(!q.back)g.fillText('='.repeat(Math.floor(6*q.charge)),x,y+19);
+  else g.fillText('[!]',x,y-27)
+ }
+ for(const e of q.marks)if(e.hp>0)g.fillText('[!]',e.x+ox,e.y+oy-23)
+}
+const shop36=shop;shop=function(){let x=Math.round(p.x/40),y=Math.round(p.y/40);for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++)if(npc36(i,j)&&!done36.has(i+','+j)&&Math.hypot(p.x-i*40,p.y-j*40)<65){rescueMenu36(i+','+j);return}shop36()};
+const update36=update;update=function(dt){update36(dt);if(state==='play'&&rescue36)requestTick124(rescue36,dt)};
 const hit36=hit;hit=function(e,d){let alive=e.hp>0,out=hit36(e,d);if(alive&&e.hp<=0&&!chain36){if(gearSlots30[2]===20&&e.killOrdinal74%8===0)skill=Math.max(0,skill-2);if(gearSlots30[0]===18&&e.killOrdinal74%12===0){chain36=true;try{fx(e.x,e.y,160,'#a8eaff',.5);for(let q of E.filter(q=>q.hp>0&&dist(q,e)<160).slice(0,6))hit(q,65*mult31(ranks31[0]))}finally{chain36=false}}}return out};
 const ability36=ability;ability=function(){let before=skill;ability36();if(before<=0&&skill>0&&gearSlots30[1]===19){p.hp=Math.min(p.max,p.hp+12);fx(p.x,p.y,150,'#ff9944',.6);for(let e of E.filter(e=>e.hp>0&&dist(e,p)<150))hit(e,80*mult31(ranks31[1]))}};
-const draw36=draw;draw=function(){draw36();if(!p||state!=='play')return;let ox=W/2-p.x,oy=H/2-p.y;g.save();g.font='bold 20px monospace';g.textAlign='center';g.fillStyle='#ffdc8c';if(rescue36){g.strokeStyle='#ffdc8c';ring111(rescue36.x+ox,rescue36.y+oy,220,g.strokeStyle);g.font='14px monospace';caption115(pilgrimText123(rescue36),75);if(rescue36.supplies)for(const bag of rescue36.bags)if(!bag.done){g.fillText('><',bag.x+ox,bag.y+oy-8);g.fillText('(_)',bag.x+ox,bag.y+oy+2)}}g.restore()};
+const draw36=draw;draw=function(){draw36();if(!p||state!=='play')return;let ox=W/2-p.x,oy=H/2-p.y;g.save();g.font='bold 20px monospace';g.textAlign='center';g.fillStyle='#ffdc8c';if(rescue36)drawRequest124(rescue36,ox,oy,'#ffdc8c',75);g.restore()};
 
 
 // 3.7: relic hunts and branching encounters.
@@ -1619,14 +1760,14 @@ const start37=start;start=function(i){encounter37=null;cleared37=new Set();proc3
 function npc37(x,y){
  if(((x%31)+31)%31!==13||((y%31)+31)%31!==7)return false;
  const q=hash(x+37,y-1);
- return q<.13&&q<(town123(region(x,y))?.13:.036)&&clearSite123(x,y)&&!merchantTile(x,y)&&!obeliskAt(x,y)&&!sanctuaryTile(x,y)&&!npc36(x,y)
+ return q<.28&&q<(town123(region(x,y))?.28:.135)&&clearSite123(x,y)&&access124(x,y)&&!merchantTile(x,y)&&!obeliskAt(x,y)&&!sanctuaryTile(x,y)&&!npc36(x,y)
 }
-function encounterMenu37(k){state='shop';showPanel117(`<h1>ХРАНИТЕЛЬ ЗВЁЗД</h1><p>${cleared37.has(k)?'Звёзды уже благословили тебя.':encounter37?'Другое испытание активно.':'Выбери путь: охота или оборона.'}</p>${!encounter37&&!cleared37.has(k)?`<button onclick="begin37('${k}',0);resume()">Охота: 25 убийств за 35 секунд</button><button onclick="begin37('${k}',1);resume()">Оборона: 20 секунд в круге</button>`:''}<button onclick="resume()">Уйти</button>`)}
-function begin37(k,path){if(encounter37||cleared37.has(k))return;let [x,y]=k.split(',').map(Number);encounter37={k,path,x:x*40,y:y*40,end:t+(path?20:35),base:kills,next:t};}
+function encounterMenu37(k){offer124(k,37)}
+function begin37(k,path=0){beginRequest124(k,37,+path)}
 const shop37=shop;shop=function(){let x=Math.round(p.x/40),y=Math.round(p.y/40);for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++)if(npc37(i,j)&&!cleared37.has(i+','+j)&&Math.hypot(p.x-i*40,p.y-j*40)<65){encounterMenu37(i+','+j);return}shop37()};
-const update37=update;update=function(dt){update37(dt);if(state!=='play')return;let active=dashTime>0;if(active&&!wasDash37&&gearSlots30[1]===22){fx(p.x,p.y,130,'#b49cff',.6);for(let e of E.filter(e=>e.hp>0&&dist(e,p)<130))hit(e,90)}wasDash37=active;let q=encounter37;if(!q)return;let success=q.path?t>=q.end&&dist(p,q)<=210:kills-q.base>=25&&t<=q.end;if(success){cleared37.add(q.k);coins+=8;gearDrops30.push({...freePoint(p.x,p.y),...reward111(q.path?22:21+2*Math.floor(R()*2),.06)});encounter37=null;return}if(t>=q.end||(q.path&&dist(p,q)>210)){encounter37=null;return}if(t>=q.next&&E.length<420){q.next=t+4;for(let j=0;j<3;j++){let a=R()*6.283,pt=freePoint(q.x+Math.cos(a)*180,q.y+Math.sin(a)*180),hp=55+t*.09;E.push({...pt,hp,max:hp,kind:q.path?9:13,boss:0,speed:90,cd:1,flash:0})}}};
+const update37=update;update=function(dt){update37(dt);if(state!=='play')return;let active=dashTime>0;if(active&&!wasDash37&&gearSlots30[1]===22){fx(p.x,p.y,130,'#b49cff',.6);for(let e of E.filter(e=>e.hp>0&&dist(e,p)<130))hit(e,90)}wasDash37=active;if(encounter37)requestTick124(encounter37,dt)};
 const hit37=hit;hit=function(e,d){let alive=e.hp>0,out=hit37(e,d);if(alive&&e.hp<=0&&!proc37&&state==='play'){if(gearSlots30[2]===23&&e.killOrdinal74%20===0)p.xp+=Math.max(1,p.need*.025);if(gearSlots30[0]===21&&e.killOrdinal74%15===0){proc37=true;try{fx(e.x,e.y,150,'#ef5577',.5);for(let q of E.filter(q=>q.hp>0&&dist(q,e)<150))hit(q,75)}finally{proc37=false}}}return out};
-const draw37=draw;draw=function(){draw37();if(!p||state!=='play')return;let ox=W/2-p.x,oy=H/2-p.y;g.save();g.font='bold 20px monospace';g.textAlign='center';g.fillStyle='#b9aaff';let q=encounter37;if(q){if(q.path){g.strokeStyle='#b9aaff';ring111(q.x+ox,q.y+oy,210,g.strokeStyle)}g.font='14px monospace';caption115('Звёздное испытание: '+Math.ceil(q.end-t)+'с '+(q.path?'Оборона':Math.min(25,kills-q.base)+'/25'),95)}g.restore()};
+const draw37=draw;draw=function(){draw37();if(!p||state!=='play')return;let ox=W/2-p.x,oy=H/2-p.y;g.save();g.font='bold 20px monospace';g.textAlign='center';g.fillStyle='#b9aaff';if(encounter37)drawRequest124(encounter37,ox,oy,'#b9aaff',95);g.restore()};
 
 // 3.8: cursed relics and crypt champions.
 const affRoll38=rollAff33;rollAff33=function(){return R()<.18?4+Math.floor(R()*2):affRoll38()};
@@ -1802,10 +1943,35 @@ function revealStones123(){
   stones41.set(k,s);notice112('Открыт путевой камень · '+biomes[region(s.x/40,s.y/40)])
  }
 }
+// Search only the two quest grids. No fog-of-war unlocks or new world rolls.
+function nearestQuest124(){
+ let best=null,range=170*40;
+ for(const [x0,y0,step,spawn,done,group] of [[9,17,29,npc36,done36,36],[13,7,31,npc37,cleared37,37]]){
+  const u=x0+step*Math.round((p.x/40-x0)/step),v=y0+step*Math.round((p.y/40-y0)/step);
+  for(let i=-6;i<=6;i++)for(let j=-6;j<=6;j++){
+   const x=u+i*step,y=v+j*step,d=Math.hypot(p.x-x*40,p.y-y*40);
+   if(d>=range||done.has(x+','+y)||!spawn(x,y))continue;
+   range=d;best={x:x*40,y:y*40,name:contact124(x,y,group)[0]}
+  }
+ }
+ return best
+}
+function questButton124(){
+ if(cryptRunActive41()||active43)return '';
+ const q=nearestQuest124();if(!q)return '';
+ return '<button onclick="trackQuest124()">Ближайшее поручение · '+q.name+' · '+Math.ceil(dist(p,q)/40)+' кл.</button>'
+}
+function trackQuest124(){
+ if(state!=='pause')return;
+ const q=nearestQuest124();if(q)focusMap124(q)
+}
 function trackStone123(scribe=false){
  if(state!=='pause')return;
  const s=scribe&&scribe123?{x:scribe123.x*40,y:scribe123.y*40}:stoneWorld123.get(stoneBand123);if(!s)return;
- target42={x:s.x,y:s.y};mapX42=(p.x+s.x)/80;mapY42=(p.y+s.y)/80;
+ focusMap124(s)
+}
+function focusMap124(s){
+ target42={x:s.x,y:s.y,name:s.name};mapX42=(p.x+s.x)/80;mapY42=(p.y+s.y)/80;
  mapScale42=Math.min(10,460*40/Math.max(1,Math.abs(p.x-s.x)),240*40/Math.max(1,Math.abs(p.y-s.y)));mapRender42()
 }
 function fare123(s){return 12+Math.floor(dist(p,s)/4000)*3}
@@ -1858,10 +2024,10 @@ function mapRender42(){let cv=document.getElementById('atlas42');if(!cv)return;l
  else if(obeliskAt(x,y)&&!obelisks.has(k))pins.push([x*40,y*40,'Y','#d6a5ff']);
  else if(sanctuaryTile(x,y)&&!sanctuaries.has(k))pins.push([x*40,y*40,'S','#82ebbd']);
  else if(merchantTile(x,y))pins.push([x*40,y*40,'T','#76eeee']);else if(npc35(x,y))pins.push([x*40,y*40,huntDone35?'+':'?',huntDone35?'#777986':'#e7c8ff']);else if(npc36(x,y)||npc37(x,y))pins.push([x*40,y*40,done36.has(k)||cleared37.has(k)?'+':'?',done36.has(k)||cleared37.has(k)?'#777986':'#e7c8ff']);
- else if(aTile.shrine&&!shrines.has(k))pins.push([x*40,y*40,'A','#d88cff']);}function mark(x,y,ch,col){let [a,b]=project(x/40,y/40);ctx.fillStyle=col;ctx.font='bold 14px monospace';ctx.textAlign='center';ctx.fillText(ch,a,b+5)}for(const pin of pins)mark(...pin);for(let [k,q] of sites41)mark(q.x,q.y,discovered40.has(k)?'+':'!',discovered40.has(k)?'#777986':'#ffe19a');const local=stoneWorld123.get(stoneBand123);if(local&&!stones41.has(stoneBand123))mark(local.x,local.y,'O','#557e87');for(let q of stones41.values())mark(q.x,q.y,'O','#76eeee');if(target42)mark(target42.x,target42.y,'*','#fff');mark(p.x,p.y,'@','#fff');}
-map41=function(){state='pause';keys={};mapX42=p.x/40;mapY42=p.y/40;showPanel117(`<h1>АТЛАС МИРА</h1><canvas id="atlas42" width="560" height="320" style="width:100%;border:1px solid #625477;touch-action:none"></canvas><p>X склеп · O путевой камень · S святилище · Y обелиск · T торговец и мастерская · A алтарь · ? поручение · + завершено</p><button onclick="trackStone123()">Найти камень этого биома</button>${!hunt35&&scribe123?'<button onclick="trackStone123(true)">Где Хронист?</button>':''}<p>Перетащи карту или нажми, чтобы поставить метку</p><button onclick="mapScale42=Math.max(.5,mapScale42/1.5);mapRender42()">− Масштаб</button><button onclick="mapScale42=Math.min(16,mapScale42*1.5);mapRender42()">+ Масштаб</button><button onclick="mapX42=p.x/40;mapY42=p.y/40;mapRender42()">К игроку</button><button onclick="target42=null;mapRender42()">Убрать метку</button><p>Биомы: ${regions42.size}/8 · региональные награды: ${regional42.size}/8</p><button onclick="resume()">Продолжить</button>`);let cv=document.getElementById('atlas42'),drag=null;cv.onwheel=e=>{e.preventDefault();mapScale42=clamp(mapScale42*(e.deltaY>0?.8:1.25),.5,16);mapRender42()};cv.onpointerdown=e=>{drag={...local117(e,cv),moved:false};cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!drag)return;const r=local117(e,cv),dx=r.x-drag.x,dy=r.y-drag.y;if(Math.abs(dx)+Math.abs(dy)>2)drag.moved=true;mapX42-=dx*cv.width/r.w/mapScale42;mapY42-=dy*cv.height/r.h/mapScale42;drag.x=r.x;drag.y=r.y;mapRender42()};cv.onpointerup=e=>{if(drag&&!drag.moved){const r=local117(e,cv);target42={x:40*(mapX42+(r.x*cv.width/r.w-cv.width/2)/mapScale42),y:40*(mapY42+(r.y*cv.height/r.h-cv.height/2)/mapScale42)};mapRender42()}drag=null};cv.onpointercancel=()=>drag=null;mapRender42()};
+ else if(aTile.shrine&&!shrines.has(k))pins.push([x*40,y*40,'A','#d88cff']);}function mark(x,y,ch,col){let [a,b]=project(x/40,y/40);ctx.fillStyle=col;ctx.font='bold 14px monospace';ctx.textAlign='center';ctx.fillText(ch,a,b+5)}for(const pin of pins)mark(...pin);for(let [k,q] of sites41)mark(q.x,q.y,discovered40.has(k)?'+':'!',discovered40.has(k)?'#777986':'#ffe19a');const local=stoneWorld123.get(stoneBand123);if(local&&!stones41.has(stoneBand123))mark(local.x,local.y,'O','#557e87');for(let q of stones41.values())mark(q.x,q.y,'O','#76eeee');if(target42)mark(target42.x,target42.y,target42.name?'?':'*',target42.name?'#ffde81':'#fff');mark(p.x,p.y,'@','#fff');}
+map41=function(){state='pause';keys={};mapX42=p.x/40;mapY42=p.y/40;showPanel117(`<h1>АТЛАС МИРА</h1><canvas id="atlas42" width="560" height="320" style="width:100%;border:1px solid #625477;touch-action:none"></canvas><p>X склеп · O путевой камень · S святилище · Y обелиск · T торговец и мастерская · A алтарь · ? поручение · + завершено</p>${questButton124()}<button onclick="trackStone123()">Найти камень этого биома</button>${!hunt35&&scribe123?'<button onclick="trackStone123(true)">Где Хронист?</button>':''}<p>Перетащи карту или нажми, чтобы поставить метку</p><button onclick="mapScale42=Math.max(.5,mapScale42/1.5);mapRender42()">− Масштаб</button><button onclick="mapScale42=Math.min(16,mapScale42*1.5);mapRender42()">+ Масштаб</button><button onclick="mapX42=p.x/40;mapY42=p.y/40;mapRender42()">К игроку</button><button onclick="target42=null;mapRender42()">Убрать метку</button><p>Биомы: ${regions42.size}/8 · региональные награды: ${regional42.size}/8</p><button onclick="resume()">Продолжить</button>`);let cv=document.getElementById('atlas42'),drag=null;cv.onwheel=e=>{e.preventDefault();mapScale42=clamp(mapScale42*(e.deltaY>0?.8:1.25),.5,16);mapRender42()};cv.onpointerdown=e=>{drag={...local117(e,cv),moved:false};cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!drag)return;const r=local117(e,cv),dx=r.x-drag.x,dy=r.y-drag.y;if(Math.abs(dx)+Math.abs(dy)>2)drag.moved=true;mapX42-=dx*cv.width/r.w/mapScale42;mapY42-=dy*cv.height/r.h/mapScale42;drag.x=r.x;drag.y=r.y;mapRender42()};cv.onpointerup=e=>{if(drag&&!drag.moved){const r=local117(e,cv);target42={x:40*(mapX42+(r.x*cv.width/r.w-cv.width/2)/mapScale42),y:40*(mapY42+(r.y*cv.height/r.h-cv.height/2)/mapScale42)};mapRender42()}drag=null};cv.onpointercancel=()=>drag=null;mapRender42()};
 const update42=update;update=function(dt){update42(dt);if(state!=='play')return;let r=region(Math.round(p.x/40),Math.round(p.y/40));regions42.add(r);if(target42&&dist(p,target42)<45)target42=null;if(!regional42.has(r)&&visited.has(r)&&!E.some(e=>e.guardian===r+1&&e.hp>0)){regional42.add(r);coins+=2;G.push({...freePoint(p.x,p.y),v:Math.ceil(p.need*.15)});fx(p.x,p.y,110,palette42[r],1)}};
-const draw42=draw;draw=function(){draw42();if(!p||state!=='play'||!target42)return;let a=Math.atan2(target42.y-p.y,target42.x-p.x);g.save();g.fillStyle='#fff';g.font='14px monospace';g.textAlign='center';caption115('Метка '+['→','↘','↓','↙','←','↖','↑','↗'][(Math.round(a/(Math.PI/4))+8)%8]+' '+Math.ceil(dist(p,target42)/40)+' кл.',42);g.restore()};
+const draw42=draw;draw=function(){draw42();if(!p||state!=='play'||!target42)return;let a=Math.atan2(target42.y-p.y,target42.x-p.x);g.save();g.fillStyle='#fff';g.font='14px monospace';g.textAlign='center';caption115((target42.name||'Метка')+' '+['→','↘','↓','↙','←','↖','↑','↗'][(Math.round(a/(Math.PI/4))+8)%8]+' '+Math.ceil(dist(p,target42)/40)+' кл.',42);g.restore()};
 
 
 // 4.3: regional vaults and survey contracts.
@@ -1960,7 +2126,7 @@ let options50={fps:0,focus:true,flash:true,music:true,effects:true};try{Object.a
 function cycle118(){options50.pacing118=true;options50.fps=({0:30,30:60,60:120,120:0})[options50.fps];store50()}
 function fpsLabel118(){return options50.fps?options50.fps+' FPS':'По частоте экрана'}music=options50.music!==false;effects=options50.effects!==false;
 function store50(){profile119.nightOptions50=JSON.stringify(options50)}
-function export50(){if(sandbox119){alert('Тестовый профиль временный. Для экспорта выйди из него.');return}store50();let data={};for(let k of saveKeys50){let v=profile119.getItem(k);if(v!==null)data[k]=v}let url=URL.createObjectURL(new Blob([JSON.stringify({format:'NIGHTFALL',version:5,data},null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='Nightfall-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function export50(){if(sandbox119){tell124('Тестовый профиль временный. Для экспорта выйди из него.');return}store50();let data={};for(let k of saveKeys50){let v=profile119.getItem(k);if(v!==null)data[k]=v}let url=URL.createObjectURL(new Blob([JSON.stringify({format:'NIGHTFALL',version:5,data},null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='Nightfall-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function validate71(k,v){
  const arrays=['nightPerks','nightTalents','nightLoad48','nightJournal55','nightBestiary'];
  const objects=['nightLore111','nightAscension','nightRecords','nightSpecs29','nightOptions50','nightKeys51'];
@@ -1971,7 +2137,7 @@ function validate71(k,v){
  if(k==='nightVolume'&&(!Number.isFinite(+v)||+v<0||+v>1))throw Error('Неверная громкость');
  if(k==='nightQuality'&&!['high','low'].includes(v))throw Error('Неверная детализация');
 }
-async function import50(input){try{let f=input.files[0];if(!f)return;if(f.size>1000000)throw Error('Файл слишком большой');let q=JSON.parse(await f.text());if(q.format!=='NIGHTFALL'||q.version!==5||!q.data||typeof q.data!=='object'||Array.isArray(q.data))throw Error('Неверный формат');for(let [k,v] of Object.entries(q.data)){if(!saveKeys50.includes(k)||typeof v!=='string')throw Error('Неверные данные');validate71(k,v);if(['nightCoins','nightMeta'].includes(k)&&(!Number.isFinite(+v)||+v<0))throw Error('Неверный баланс');}if(!confirm('Заменить текущее сохранение и перезапустить игру?'))return;backup78();let old=saveKeys50.map(k=>[k,profile119.getItem(k)]);try{for(let k of saveKeys50){if(Object.hasOwn(q.data,k))profile119.setItem(k,q.data[k]);else profile119.removeItem(k)}}catch(e){for(let [k,v] of old){if(v===null)profile119.removeItem(k);else profile119.setItem(k,v)}throw e}location.reload()}catch(e){alert('Импорт не выполнен: '+e.message)}finally{input.value=''}}
+async function import50(input){try{let f=input.files[0];if(!f)return;if(f.size>1000000)throw Error('Файл слишком большой');let q=JSON.parse(await f.text());if(q.format!=='NIGHTFALL'||q.version!==5||!q.data||typeof q.data!=='object'||Array.isArray(q.data))throw Error('Неверный формат');for(let [k,v] of Object.entries(q.data)){if(!saveKeys50.includes(k)||typeof v!=='string')throw Error('Неверные данные');validate71(k,v);if(['nightCoins','nightMeta'].includes(k)&&(!Number.isFinite(+v)||+v<0))throw Error('Неверный баланс');}if(!ask124('Заменить текущее сохранение и перезапустить игру?'))return;backup78();let old=saveKeys50.map(k=>[k,profile119.getItem(k)]);try{for(let k of saveKeys50){if(Object.hasOwn(q.data,k))profile119.setItem(k,q.data[k]);else profile119.removeItem(k)}}catch(e){for(let [k,v] of old){if(v===null)profile119.removeItem(k);else profile119.setItem(k,v)}throw e}location.reload()}catch(e){tell124('Импорт не выполнен: '+e.message)}finally{input.value=''}}
 function settings50(){showPanel117(`<h1>НАСТРОЙКИ 9.5</h1><button onclick="cycle118();settings50()">Лимит отрисовки · ${fpsLabel118()}</button><button onclick="options50.focus=!options50.focus;store50();settings50()">Пауза при потере фокуса: ${options50.focus?'да':'нет'}</button><button onclick="options50.flash=!options50.flash;store50();settings50()">Боевые вспышки: ${options50.flash?'да':'нет'}</button><button onclick="options50.music=music=!music;store50();settings50()">Музыка: ${music?'да':'нет'}</button><button onclick="options50.effects=effects=!effects;store50();settings50()">Звук: ${effects?'да':'нет'}</button><button onclick="settingsMenu()">Громкость и детализация</button><button onclick="export50()">Экспорт сохранения</button><button onclick="document.getElementById('import50').click()">Импорт сохранения</button><input id="import50" type="file" accept=".json,application/json" hidden onchange="import50(this)"><button onclick="menu()">Назад</button>`)}
 const menu50=menu;menu=function(){menu50();let buttons=[...box.children].filter(e=>e.tagName==='BUTTON');let grid=document.createElement('div');grid.className='menu50';for(let b of buttons)grid.append(b);box.append(grid);let b=document.createElement('button');b.textContent='Настройки';b.onclick=settings50;grid.prepend(b);document.querySelector('#hud').style.display='none'};
 const start50=start;start=function(i){start50(i);document.querySelector('#hud').style.display=''};
@@ -2287,7 +2453,7 @@ function summary113(data){
 function details113(i){
  const key=copies113[i],data=readBackup78(key);if(!data)return null;
  const stamp=Number(JSON.parse(profile119.getItem(key)).time);
- return (Number.isFinite(stamp)?new Date(stamp).toLocaleString('ru-RU'):'Дата неизвестна')+'<br>'+summary113(data);
+ return (Number.isFinite(stamp)?new Date(stamp).toLocaleString(language124==='en'?'en-GB':'ru-RU'):'Дата неизвестна')+'<br>'+summary113(data);
 }
 function backupMenu78(){
  showPanel117('<h1>КОПИИ ПРОФИЛЯ</h1><p>Сейчас · '+summary113(snapshot78())+'</p><p>Автокопии сохраняют изменения в этом браузере. Ручная копия хранится отдельно. Незавершённый забег в копию не входит.</p><div class="grid113">'+titles113.map((name,i)=>{
@@ -2296,28 +2462,28 @@ function backupMenu78(){
  }).join('')+'</div><button onclick="settingsPage92(3)">Назад</button>');
 }
 function manualSave113(){
- if(readBackup78(manual113)&&!confirm('Заменить ручную копию текущим профилем?'))return;
- try{profile119.setItem(manual113,JSON.stringify({format:'NIGHTFALL-backup',version:1,time:Date.now(),data:check78(snapshot78())}));backupMenu78()}catch{alert('Не удалось записать копию. Проверь свободное место в браузере.')}
+ if(readBackup78(manual113)&&!ask124('Заменить ручную копию текущим профилем?'))return;
+ try{profile119.setItem(manual113,JSON.stringify({format:'NIGHTFALL-backup',version:1,time:Date.now(),data:check78(snapshot78())}));backupMenu78()}catch{tell124('Не удалось записать копию. Проверь свободное место в браузере.')}
 }
 function restore78(i){
  const data=readBackup78(copies113[i]);if(!data)return;
  const info=details113(i);
- if(!confirm(titles113[i]+' · '+info.replace('<br>',' · ')+'\nЗаменить прогресс и настройки?'))return;
- try{backup78();apply78(data);location.reload()}catch(e){alert('Восстановление не выполнено: '+e.message)}
+ if(!ask124(titles113[i]+' · '+info.replace('<br>',' · ')+'\nЗаменить прогресс и настройки?'))return;
+ try{backup78();apply78(data);location.reload()}catch(e){tell124('Восстановление не выполнено: '+e.message)}
 }
 function resetPanel113(){
  if(state!=='menu')return;
  showPanel117('<h1>СБРОС ПРОГРЕССА</h1><p>'+summary113(snapshot78())+'</p><p>Исчезнут герои, улучшения, рекорды, открытия и все три копии в этом браузере. Звук, графика и клавиши сохранятся.</p><button onclick="export50()">Скачать профиль перед сбросом</button><button onclick="settingsPage92(3)">Отмена</button><button class="danger113" onclick="reset113()">Удалить прогресс</button>');
 }
 function reset113(){
- if(state!=='menu'||!confirm('Начать с нуля и удалить локальные копии? Отменить это действие нельзя.'))return;
+ if(state!=='menu'||!ask124('Начать с нуля и удалить локальные копии? Отменить это действие нельзя.'))return;
  const keep=['nightVolume','nightOptions50','nightKeys51','nightQuality'];
  const list=[...keys78,...copies113,'nightGuide94'].filter(k=>!keep.includes(k));
  const before=list.map(k=>[k,profile119.getItem(k)]);
  resetPending113=true;
  try{for(const k of list)profile119.removeItem(k);location.reload()}catch{
  for(const [k,v] of before)if(v!==null)profile119.setItem(k,v);
- resetPending113=false;alert('Не удалось сбросить профиль.');
+ resetPending113=false;tell124('Не удалось сбросить профиль.');
  }
 }
 const settings78=settings50;settings50=function(){settings78();box.insertAdjacentHTML('beforeend','<button onclick="backupMenu78()">Резервные копии</button>')};
@@ -2347,8 +2513,8 @@ const menu80=menu;menu=function(){menu80();box.classList.add('home80');const gri
 const ui81=Object.fromEntries(['hpLabel81','xpLabel81','dash81','skill81','boss81'].map(k=>[k,document.getElementById(k)]));
 let hudTime81=-Infinity, dashMax81=0, skillMax81=0;
 const start81=start;start=function(i){hudTime81=-Infinity;dashMax81=skillMax81=0;return start81(i)};
-function meter81(el,value,label,ready=false){const bar=el.querySelector('b'),width=clamp(value,0,100)+'%';if(bar.style.width!==width)bar.style.width=width;const caption=el.querySelector('.label81');if(caption.textContent!==label)caption.textContent=label;el.classList.toggle('ready81',ready)}
-const draw81=draw;draw=function(){draw81();if(!p||state!=='play'){ui81.boss81.hidden=true;hudTime81=-1;return}dashMax81=Math.max(dashMax81,dash);skillMax81=Math.max(skillMax81,skill);if(dash<=0)dashMax81=0;if(skill<=0)skillMax81=0;if(t-hudTime81<.08)return;hudTime81=t;ui81.hpLabel81.textContent='HP';ui81.xpLabel81.textContent='XP';hud54.classList.toggle('low81',p.hp<p.max*.25);meter81(ui81.dash81,dash<=0?100:100*(1-dash/Math.max(dash,.001,dashMax81)),`РЫВОК · ${dash<=0?'ГОТОВ':dash.toFixed(1)+'с'}`,dash<=0);meter81(ui81.skill81,skill<=0?100:100*(1-skill/Math.max(skill,.001,skillMax81)),`${pad97!==null?'X':touch91?'УМЕНИЕ':guideKey94('q')+' УМЕНИЕ'} · ${skill<=0?'ГОТОВО':skill.toFixed(1)+'с'}`,skill<=0);const boss=E.find(e=>e.boss&&e.hp>0&&e.max>0);ui81.boss81.hidden=!boss;if(boss){ui81.boss81.firstElementChild.textContent=(newBoss[boss.boss]?.[0]||(boss.boss===4?'ВЕЧНАЯ НОЧЬ':'БОСС'))+' · '+Math.ceil(boss.hp)+' HP'+(boss.finalPhase?' · ФАЗА '+boss.finalPhase:'');meter81(ui81.boss81.querySelector('.meter81'),100*boss.hp/boss.max,`${Math.ceil(boss.hp)} / ${Math.round(boss.max)}`)}};
+function meter81(el,value,label,ready=false){const bar=el.querySelector('b'),width=clamp(value,0,100)+'%';if(bar.style.width!==width)bar.style.width=width;const caption=el.querySelector('.label81');label=tr124(label);if(caption.textContent!==label)caption.textContent=label;el.classList.toggle('ready81',ready)}
+const draw81=draw;draw=function(){draw81();if(!p||state!=='play'){ui81.boss81.hidden=true;hudTime81=-1;return}dashMax81=Math.max(dashMax81,dash);skillMax81=Math.max(skillMax81,skill);if(dash<=0)dashMax81=0;if(skill<=0)skillMax81=0;if(t-hudTime81<.08)return;hudTime81=t;ui81.hpLabel81.textContent='HP';ui81.xpLabel81.textContent='XP';hud54.classList.toggle('low81',p.hp<p.max*.25);meter81(ui81.dash81,dash<=0?100:100*(1-dash/Math.max(dash,.001,dashMax81)),`РЫВОК · ${dash<=0?'ГОТОВ':dash.toFixed(1)+'с'}`,dash<=0);meter81(ui81.skill81,skill<=0?100:100*(1-skill/Math.max(skill,.001,skillMax81)),`${pad97!==null?'X':touch91?'УМЕНИЕ':guideKey94('q')+' УМЕНИЕ'} · ${skill<=0?'ГОТОВО':skill.toFixed(1)+'с'}`,skill<=0);const boss=E.find(e=>e.boss&&e.hp>0&&e.max>0);ui81.boss81.hidden=!boss;if(boss){const bossLabel124=tr124((newBoss[boss.boss]?.[0]||(boss.boss===4?'ВЕЧНАЯ НОЧЬ':'БОСС'))+' · '+Math.ceil(boss.hp)+' HP'+(boss.finalPhase?' · ФАЗА '+boss.finalPhase:''));if(ui81.boss81.firstElementChild.textContent!==bossLabel124)ui81.boss81.firstElementChild.textContent=bossLabel124;meter81(ui81.boss81.querySelector('.meter81'),100*boss.hp/boss.max,`${Math.ceil(boss.hp)} / ${Math.round(boss.max)}`)}};
 
 const terrain83=['#101b16','#18131d','#171820','#201914','#172018','#142330','#291a19','#21192e'];
 const landmarks83=[];
@@ -2507,7 +2673,7 @@ const settings94=settingsPage92;settingsPage92=function(tab=settingsTab92){setti
 
 // 9.5: compact combat HUD, contextual objectives and a unified pause screen.
 const pauseButton95=document.createElement('button');pauseButton95.id='pause95';pauseButton95.textContent='Ⅱ';pauseButton95.setAttribute('aria-label','Пауза');pauseButton95.hidden=true;document.body.append(pauseButton95);pauseButton95.onclick=()=>{if(state==='play')pause94()};
-const draw95=draw;draw=function(){draw95();const hide=state!=='play'||touch91;if(pauseButton95.hidden!==hide)pauseButton95.hidden=hide;if(state!=='play'||!p)return;const summary=`<span>${sandbox119?'ТЕСТ · ':''}Ур. ${p.level}</span><span>${clock()}</span><span>${coins} мон.</span>`;if(combat54.innerHTML!==summary)combat54.innerHTML=summary;const info=crypt?cryptStatus112():trial?'Испытание · '+trial.left+' врагов · '+Math.max(0,Math.ceil(trial.until-t))+'с':eventName?eventName+' · '+Math.max(0,Math.ceil(eventUntil-t))+'с':quest?jobText115(quest):biomes[region(Math.round(p.x/40),Math.round(p.y/40))];if(stats.textContent!==info)stats.textContent=info;};
+const draw95=draw;draw=function(){draw95();const hide=state!=='play'||touch91;if(pauseButton95.hidden!==hide)pauseButton95.hidden=hide;if(state!=='play'||!p)return;const summary=tr124(`<span>${sandbox119?'ТЕСТ · ':''}Ур. ${p.level}</span><span>${clock()}</span><span>${coins} мон.</span>`);if(combat54.innerHTML!==summary)combat54.innerHTML=summary;const info=tr124(crypt?cryptStatus112():trial?'Испытание · '+trial.left+' врагов · '+Math.max(0,Math.ceil(trial.until-t))+'с':eventName?eventName+' · '+Math.max(0,Math.ceil(eventUntil-t))+'с':quest?jobText115(quest):biomes[region(Math.round(p.x/40),Math.round(p.y/40))]);if(stats.textContent!==info)stats.textContent=info;};
 function grant119(){
  coins=dust66=cores67=99999;rerolls=999;p.smith122=true;
  for(let i=0;i<relicNames.length;i++)grantRelic(i);
@@ -2558,7 +2724,7 @@ const settings97=settingsPage92;settingsPage92=function(tab=settingsTab92){setti
  const info=document.createElement('p');info.textContent='Геймпад: левый стик / крестовина — движение, A — рывок / выбор, X — способность, Y — действие, LB — снаряжение, RB — карта, Start — пауза, B — назад.';if(pad97!==null)box.querySelector('.settings92').append(info);else if(touch91)box.querySelector('.settings92').append(b)};
 function menuItems97(){return [...box.querySelectorAll('button:not(:disabled),input:not(:disabled),summary,select:not(:disabled)')].filter(e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden')}
 function focus97(dir){const items=menuItems97();if(!items.length)return;const i=items.indexOf(document.activeElement);items[i<0?0:(i+dir+items.length)%items.length].focus({preventScroll:true});document.activeElement.scrollIntoView({block:'nearest',inline:'nearest'})}
-function poll97(now){let g=null;try{g=Array.from(navigator.getGamepads?.()||[]).find(x=>x&&x.connected&&x.mapping==='standard')}catch(e){}if(!g){pad97=null;padPrev97=[];padMove97={x:0,y:0};return}const pressed=g.buttons.map(b=>b.pressed);if(pad97!==g.index){pad97=g.index;padPrev97=pressed;padDir97='';}const edge=i=>pressed[i]&&!padPrev97[i];const x=pressed[14]?-1:pressed[15]?1:g.axes[0]||0,y=pressed[12]?-1:pressed[13]?1:g.axes[1]||0;padMove97={x,y};if(state==='play'){for(const [i,k] of [[0,' '],[2,'q'],[3,'e'],[4,'i'],[5,'m'],[9,'Escape']])if(edge(i)&&state==='play')action97(k)}else{const dir=Math.abs(y)>.55?(y>0?'down':'up'):Math.abs(x)>.55?(x>0?'right':'left'):'';if(dir&&(dir!==padDir97||now>=padNext97)){const el=document.activeElement;if(el?.type==='range'&&(dir==='left'||dir==='right')){el.value=Number(el.value)+(dir==='right'?5:-5);el.dispatchEvent(new Event('input',{bubbles:true}))}else focus97(dir==='down'||dir==='right'?1:-1);padNext97=now+(dir===padDir97?130:350)}padDir97=dir;if(edge(0)){const el=document.activeElement;if(menuItems97().includes(el)){if(el.type!=='range')el.click()}else focus97(1)}if((edge(1)||edge(9))&&state==='pause')back113();else if(edge(1)&&state==='guide94'){const b=menuItems97().find(e=>e.textContent==='Назад к паузе'||e.textContent==='В главное меню');b?.click()}}padPrev97=pressed}
+function poll97(now){let g=null;try{g=Array.from(navigator.getGamepads?.()||[]).find(x=>x&&x.connected&&x.mapping==='standard')}catch(e){}if(!g){pad97=null;padPrev97=[];padMove97={x:0,y:0};return}const pressed=g.buttons.map(b=>b.pressed);if(pad97!==g.index){pad97=g.index;padPrev97=pressed;padDir97='';}const edge=i=>pressed[i]&&!padPrev97[i];const x=pressed[14]?-1:pressed[15]?1:g.axes[0]||0,y=pressed[12]?-1:pressed[13]?1:g.axes[1]||0;padMove97={x,y};if(state==='play'){for(const [i,k] of [[0,' '],[2,'q'],[3,'e'],[4,'i'],[5,'m'],[9,'Escape']])if(edge(i)&&state==='play')action97(k)}else{const dir=Math.abs(y)>.55?(y>0?'down':'up'):Math.abs(x)>.55?(x>0?'right':'left'):'';if(dir&&(dir!==padDir97||now>=padNext97)){const el=document.activeElement;if(el?.type==='range'&&(dir==='left'||dir==='right')){el.value=Number(el.value)+(dir==='right'?5:-5);el.dispatchEvent(new Event('input',{bubbles:true}))}else focus97(dir==='down'||dir==='right'?1:-1);padNext97=now+(dir===padDir97?130:350)}padDir97=dir;if(edge(0)){const el=document.activeElement;if(menuItems97().includes(el)){if(el.type!=='range')el.click()}else focus97(1)}if((edge(1)||edge(9))&&state==='pause')back113();else if(edge(1)&&state==='guide94'){const b=menuItems97().find(e=>e.textContent===tr124('Назад к паузе')||e.textContent===tr124('В главное меню'));b?.click()}}padPrev97=pressed}
 const frame97=frame77;frame77=function(now){if(!document.hidden&&document.hasFocus())poll97(now);else{padMove97={x:0,y:0};pad97=null;padPrev97=[]}return frame97(now)};
 
 
@@ -2569,11 +2735,11 @@ applyOpacity98();
 const settings98=settingsPage92;settingsPage92=function(tab=settingsTab92){settings98(tab);if(tab!==2||!touch91||pad97!==null)return;const label=document.createElement('label');label.textContent='Видимость сенсорных кнопок: ';const out=document.createElement('output');out.textContent=opacity98()+'%';const input=document.createElement('input');input.type='range';input.min='35';input.max='100';input.step='5';input.value=opacity98();input.setAttribute('aria-label','Видимость сенсорных кнопок');input.oninput=()=>{options50.touchOpacity98=Number(input.value);out.textContent=input.value+'%';applyOpacity98();store50()};label.append(out,input);box.querySelector('.settings92').append(label)};
 const guide98=guide94;guide94=function(inRun=false){guide98(inRun);if(pad97===null)return;const rows=box.querySelector('.guide94');rows.replaceChildren();for(const [a,b] of [['Движение','Левый стик / крестовина'],['Рывок','A / ×'],['Способность','X / □'],['Взаимодействие','Y / △'],['Снаряжение и карта','LB / RB'],['Пауза','Start / Options']]){const row=document.createElement('div'),title=document.createElement('strong');title.textContent=a;row.append(title,b);rows.append(row)}};
 const screen98=showPanel117;showPanel117=function(html){
- const same=touch91&&box.querySelector('h1')?.textContent===html.match(/<h1>([^<]*)<\/h1>/)?.[1];
+ const previous=box.querySelector('h1'),same=touch91&&(previous?.dataset.title124||previous?.textContent)===html.match(/<h1>([^<]*)<\/h1>/)?.[1];
  const scroll=same?box.scrollTop:0;
- screen98(html);box.scrollTop=scroll;const h=box.querySelector('h1');if(h){h.id='heading98';box.setAttribute('aria-labelledby','heading98')}if(state==='pause'&&h&&/БИЛД|КАРТА КОРОЛЕВСТВА/.test(h.textContent)){const b=document.createElement('button');b.textContent='Назад к паузе';b.onclick=()=>pause94();box.append(b)}if(pad97!==null){const first=menuItems97()[0];first?.focus({preventScroll:true})}};
+ screen98(html);box.scrollTop=scroll;const h=box.querySelector('h1');if(h){h.dataset.title124=h.textContent;h.id='heading98';box.setAttribute('aria-labelledby','heading98')}if(state==='pause'&&h&&/БИЛД|КАРТА КОРОЛЕВСТВА/.test(h.textContent)){const b=document.createElement('button');b.textContent='Назад к паузе';b.onclick=()=>pause94();box.append(b)}if(pad97!==null){const first=menuItems97()[0];first?.focus({preventScroll:true})}};
 // Back from submenus uses their existing explicit return action; never accepts a reward.
-const poll98=poll97;poll97=function(now){let g;try{g=Array.from(navigator.getGamepads?.()||[]).find(x=>x&&x.connected&&x.mapping==='standard')}catch(e){}const back=g&&pad97===g.index&&g.buttons[1]?.pressed&&!padPrev97[1];if(back&&state!=='play'&&state!=='guide94'){const b=menuItems97().find(e=>e.tagName==='BUTTON'&&/^(Назад к паузе|Назад|Вернуться к паузе)$/.test(e.textContent.trim()));if(b){padPrev97=g.buttons.map(x=>x.pressed);b.click();return}if(state==='pause'&&box.classList.contains('pause95')){padPrev97=g.buttons.map(x=>x.pressed);resume();return}}return poll98(now)};
+const poll98=poll97;poll97=function(now){let g;try{g=Array.from(navigator.getGamepads?.()||[]).find(x=>x&&x.connected&&x.mapping==='standard')}catch(e){}const back=g&&pad97===g.index&&g.buttons[1]?.pressed&&!padPrev97[1];if(back&&state!=='play'&&state!=='guide94'){const b=menuItems97().find(e=>e.tagName==='BUTTON'&&['Назад к паузе','Назад','Вернуться к паузе'].some(k=>tr124(k)===e.textContent.trim()));if(b){padPrev97=g.buttons.map(x=>x.pressed);b.click();return}if(state==='pause'&&box.classList.contains('pause95')){padPrev97=g.buttons.map(x=>x.pressed);resume();return}}return poll98(now)};
 
 // 9.9: consistent navigation and responsive menu polish.
 const screen99=showPanel117;showPanel117=function(html){capture113=null;screen99(html);const heading=box.querySelector('h1');if(!heading)box.removeAttribute('aria-labelledby');for(const b of box.querySelectorAll('button[onclick="menu()"]')){if(/^(Назад|В меню|Главное меню|В главное меню)$/.test(b.textContent.trim())){b.textContent='В главное меню';b.classList.add('return99')}}};
@@ -2895,7 +3061,7 @@ menu=function(){
  home111();
  const title=box.querySelector('h1'),row=box.querySelector('.heroes80');
  if(!row)return;
- if(title){title.textContent='NIGHTFALL';title.insertAdjacentHTML('beforeend','<small style="font-size:11px;letter-spacing:1px;color:#90bfae"> 12.3</small>')}
+ if(title){title.textContent='NIGHTFALL';title.insertAdjacentHTML('beforeend','<small style="font-size:11px;letter-spacing:1px;color:#90bfae"> 12.4</small>');languageBar124()}
  for(const el of [...box.children])if(el.tagName==='P'&&!el.classList.contains('discovery107')&&!el.classList.contains('intro91')&&!el.textContent.includes('копи'))el.remove();
  for(const b of box.querySelectorAll('button')){
  if(b.getAttribute('onclick')==='codex()')b.remove();
@@ -2989,7 +3155,7 @@ onkeydown=function(e){
 const cues115=new Map(),route115=document.getElementById('route115'),task115=document.getElementById('task115');
 function caption115(label,slot){cues115.set(slot,{label,color:g.fillStyle})}
 function cue115(el,cue){
- const value=cue?.label||'';
+ const value=tr124(cue?.label||'');
  if(el.textContent!==value)el.textContent=value;
  if(cue&&el.style.color!==cue.color)el.style.color=cue.color
 }
@@ -3010,5 +3176,1559 @@ draw=function(){
  drawTrial123();const priority=[123,65,145,120,95,75,130,64,86,106,55,90];
  cue115(task115,cues115.get(priority.find(i=>cues115.has(i))));layout118();if(mapBox118){mapDraw118();mapHint118()}
 };
+// 12.4. Keep save data, game rules and discovery IDs in one language.
+// Translate the final text only. Never feed player text back through innerHTML.
+const lexicon124={
+"зов странников":"Call of the Wanderers",
+"переключение профиля завершит текущий забег":"switching profiles will end this run",
+"продолжить":"continue",
+"для тестового режима нужен доступ к хранилищу вкладки":"test mode needs access to session storage",
+"неверная копия":"invalid backup",
+"неверный ключ":"invalid key",
+"неверный ресурс":"invalid resource",
+"ручная копия":"manual backup",
+"последняя автокопия":"latest autosave",
+"предыдущая автокопия":"previous autosave",
+"копирование недоступно":"backup unavailable",
+"повреждённое сохранение восстановлено из копии":"damaged save restored from backup",
+"сохранение повреждено":"save corrupted",
+"корректной копии нет":"no valid backup found",
+"восстановление не удалось":"restore failed",
+"искра":"Spark",
+"рассечение":"Cleave",
+"коса":"Scythe",
+"молния":"Lightning",
+"пламя":"Flame",
+"некромантия":"Necromancy",
+"бездна":"Abyss",
+"ледяное копьё":"Ice Lance",
+"руническая мина":"Rune Mine",
+"клинки ветра":"Wind Blades",
+"чумной флакон":"Plague Flask",
+"кровавый кинжал":"Blood Dagger",
+"громовой молот":"Thunder Hammer",
+"солнечный диск":"Sun Disc",
+"призрачный лук":"Phantom Bow",
+"костяной щит":"Bone Shield",
+"метеорит":"Meteor",
+"песочные часы":"Hourglass",
+"цепной крюк":"Chain Hook",
+"зеркало":"Mirror",
+"фокус":"focus",
+"магнит":"magnet",
+"броня":"armor",
+"ускорение":"haste",
+"регенерация":"regeneration",
+"темп":"tempo",
+"пробой":"piercing",
+"удача":"luck",
+"орлиный взор":"Eagle Eye",
+"осколки":"shards",
+"постоянная живучесть":"permanent vitality",
+"режим":"mode",
+"рассвет":"Dawn",
+"бесконечность":"Endless",
+"блиц":"Blitz",
+"арена боссов":"Boss Arena",
+"стеклянный герой":"Glass Hero",
+"карта":"map",
+"королевство":"Kingdom",
+"мёртвый лес":"Dead Forest",
+"некрополь":"Necropolis",
+"арсенал":"arsenal",
+"без ограничений":"unlimited",
+"видов оружия":"weapon types",
+"сложность":"difficulty",
+"древо талантов":"talent tree",
+"кузница постоянных улучшений":"permanent upgrades",
+"улучшить живучесть":"upgrade vitality",
+"осколков":"shards",
+"рекорды и достижения":"records and achievements",
+"энциклопедия оружия":"weapon codex",
+"маг":"Mage",
+"самонаводящаяся искра":"homing spark",
+"рыцарь":"Knight",
+"удар мечом":"sword slash",
+"повышенное здоровье":"extra health",
+"жнец":"Reaper",
+"повышенная скорость":"increased speed",
+"некромант":"Necromancer",
+"призыв и исцеление":"summoning and healing",
+"уничтожь":"defeat",
+"врагов за забег для открытия":"enemies in one run to unlock",
+"морозный странник":"Frost Wanderer",
+"странник открывается после победы":"win a run to unlock the Wanderer",
+"рунный инженер":"Rune Engineer",
+"двигайся":"move",
+"собирай опыт":"collect XP",
+"выбирай улучшения":"choose upgrades",
+"оружие атакует автоматически":"weapons fire automatically",
+"кузница":"forge",
+"урон":"damage",
+"скорость":"speed",
+"начальный опыт":"starting XP",
+"максимум":"max",
+"переброс":"reroll",
+"перезарядка оружия":"weapon cooldown",
+"цена":"cost",
+"назад":"back",
+"история":"Story",
+"обычная":"Normal",
+"сложно":"Hard",
+"очень сложно":"Very Hard",
+"кошмар":"Nightmare",
+"ад":"Hell",
+"одержи первую победу":"win your first run",
+"победи на":"win on",
+"здоровье врагов":"enemy health",
+"минут":"minutes",
+"восемь боссов":"eight bosses",
+"выживай как можно дольше":"survive as long as you can",
+"быстрый забег":"quick run",
+"меньше обычных врагов":"fewer regular enemies",
+"тройной урон":"triple damage",
+"готово":"done",
+"лес":"Forest",
+"кладбище":"Cemetery",
+"руины":"Ruins",
+"деревня":"Village",
+"болото":"Swamp",
+"ледник":"Glacier",
+"пепельные земли":"Ashlands",
+"кристальные пещеры":"Crystal Caves",
+"паук":"Spider",
+"щитоносец":"Shieldbearer",
+"лучник":"Archer",
+"ледяной дух":"Ice Spirit",
+"чумной носитель":"Plague Carrier",
+"берсерк":"Berserker",
+"лекарь":"Healer",
+"призыватель":"Summoner",
+"мимик":"Mimic",
+"кристальный стрелок":"Crystal Archer",
+"тень":"Shade",
+"осадный голем":"Siege Golem",
+"матка пауков":"Spider Queen",
+"морозный король":"Frost King",
+"чумной пророк":"Plague Prophet",
+"кузнец бездны":"Abyss Smith",
+"комета":"Comet",
+"серафим":"Seraph",
+"жатва душ":"Soul Harvest",
+"гроза":"Thunderstorm",
+"инферно":"Inferno",
+"легион":"Legion",
+"сингулярность":"Singularity",
+"вечная мерзлота":"Permafrost",
+"рунный каскад":"Rune Cascade",
+"ураган":"Hurricane",
+"пандемия":"Pandemic",
+"алый договор":"Crimson Pact",
+"гнев небес":"Wrath of Heaven",
+"затмение":"Eclipse",
+"охота духов":"Spirit Hunt",
+"костяная крепость":"Bone Fortress",
+"армагеддон":"Armageddon",
+"остановка времени":"Time Stop",
+"цепи бездны":"Abyssal Chains",
+"тысяча отражений":"Thousand Reflections",
+"обычное":"common",
+"редкое":"rare",
+"эпическое":"epic",
+"легендарное":"legendary",
+"уровень":"level",
+"ур":"Lv",
+"оружие":"weapons",
+"восстановить до":"restore up to",
+"вместо усиления":"instead of an upgrade",
+"исключить":"banish",
+"ты пал":"you fell",
+"первая победа":"first victory",
+"открыты режимы и сложность":"new modes and difficulty unlocked",
+"в разделе":"under",
+"прогресс":"progress",
+"доступны таланты":"talents unlocked",
+"специализации":"specializations",
+"пробуждения и стартовый арсенал":"awakenings and starting arsenal",
+"открыта сложность":"difficulty unlocked",
+"время":"time",
+"убийства":"kills",
+"элита":"elite",
+"в меню":"main menu",
+"клык ночи":"Night Fang",
+"сердце мертвеца":"Dead Man’s Heart",
+"лунный магнит":"Lunar Magnet",
+"сапоги призрака":"Ghost Boots",
+"каменное сердце":"Stone Heart",
+"золотая печать":"Golden Seal",
+"крылья":"Wings",
+"ко всему урону":"all damage",
+"в секунду":"per second",
+"к радиусу сбора опыта":"XP pickup radius",
+"перезарядка рывка":"dash cooldown",
+"вместо":"instead of",
+"секунд":"seconds",
+"максимального":"max",
+"способность заряжается быстрее":"faster skill recharge",
+"дополнительная монета за сундук":"extra coin per chest",
+"скорости":"speed",
+"сердце титана":"Titan’s Heart",
+"глаз охотника":"Hunter’s Eye",
+"печать палача":"Executioner’s Seal",
+"последний шанс":"Last Chance",
+"кости судьбы":"Dice of Fate",
+"святая чаша":"Holy Chalice",
+"кровавый обет":"Blood Oath",
+"монета харона":"Charon’s Coin",
+"книга знаний":"Book of Knowledge",
+"механизм вечности":"Eternal Mechanism",
+"панцирь":"Carapace",
+"линза":"Lens",
+"компас":"Compass",
+"перо":"Feather",
+"шпоры":"Spurs",
+"живой мох":"Living Moss",
+"корона арсенала":"Crown of Arms",
+"процентных пунктов к шансу критического удара":"percentage points to critical chance",
+"урона боссам":"boss damage",
+"урона при":"damage when",
+"ниже":"below",
+"переброса":"rerolls",
+"полное исцеление":"full heal",
+"за убийство":"per kill",
+"не чаще раза в":"at most once every",
+"с":"s",
+"монета за каждые":"coin every",
+"убийств":"kills",
+"опыта из кристаллов":"XP from crystals",
+"перезарядки оружия":"weapon cooldown",
+"уровня брони":"armor levels",
+"уровня фокуса":"focus levels",
+"уровня магнита":"magnet levels",
+"уровня ускорения":"haste levels",
+"перезарядки рывка":"dash cooldown",
+"все имеющиеся виды оружия":"all equipped weapons",
+"чумной алхимик":"Plague Alchemist",
+"ядовитые облака":"poison clouds",
+"призрачный охотник":"Phantom Hunter",
+"залп стрел":"arrow volley",
+"хранитель времени":"Timekeeper",
+"массовое замедление":"area slow",
+"зеркальный рыцарь":"Mirror Knight",
+"отражение снарядов":"reflect projectiles",
+"минут выживания":"minutes survived",
+"победы":"wins",
+"для открытия":"to unlock",
+"проклятый алтарь":"Cursed Altar",
+"цена реликвии":"relic cost",
+"выбери дар или уйди":"take a gift or leave",
+"свойство неизвестно":"unknown property",
+"уйти":"leave",
+"хроника":"chronicle",
+"забеги":"runs",
+"рекорд убийств":"most kills",
+"достижения":"achievements",
+"охота":"hunt",
+"убей врагов":"kill enemies",
+"дозор":"watch",
+"продержись в бою":"stay in combat",
+"победи элитных врагов":"defeat elite enemies",
+"картограф":"cartographer",
+"открой новые клетки":"explore new tiles",
+"ближний бой":"close combat",
+"убей врагов в радиусе двух клеток":"kill enemies within two tiles",
+"сборщик":"collector",
+"подбери кристаллы опыта":"collect XP crystals",
+"манёвр":"maneuver",
+"совершай рывки":"dash",
+"мастерство":"mastery",
+"примени умение героя":"use your hero skill",
+"марафон":"marathon",
+"пройди":"travel",
+"клеток пешком или рывками":"tiles on foot or by dashing",
+"снайпер":"sniper",
+"уничтожь врагов дальше трёх клеток от героя":"kill enemies more than three tiles away",
+"точный удар":"precise strike",
+"добей врагов критическим ударом":"finish enemies with critical hits",
+"без царапин":"untouched",
+"проведи":"survive",
+"секунд подряд без урона":"consecutive seconds without taking damage",
+"контратака":"counterattack",
+"уничтожь врагов в течение":"kill enemies within",
+"с после рывка":"s after a dash",
+"натиск":"onslaught",
+"одержи победы в течение":"score kills within",
+"с после активного умения":"s of using your skill",
+"на ходу":"on the move",
+"уничтожь врагов во время движения":"kill enemies while moving",
+"засада":"ambush",
+"стоя на месте не менее секунды":"after standing still for at least one second",
+"двойной удар":"double strike",
+"убей двух врагов за одну секунду трижды":"get two kills in a second three times",
+"по следу":"on the trail",
+"подбери кристаллы опыта в течение":"pick up XP crystals within",
+"новые клетки":"new tiles",
+"враги вблизи":"nearby enemies",
+"кристаллы":"crystals",
+"рывки":"dashes",
+"умения":"skills",
+"задания":"quests",
+"в течение":"for",
+"награда":"reward",
+"монеты":"coins",
+"и":"and",
+"опыта уровня":"of a level in XP",
+"следующее задание через":"next quest in",
+"найди хрониста в первом биоме":"find the Chronicler in the first biome",
+"его книга спасает от гибели":"his book saves you from death",
+"назад к паузе":"back to pause",
+"выполнено":"complete",
+"время истекло":"time expired",
+"нашествие":"Invasion",
+"кровавая луна":"Blood Moon",
+"действие":"action",
+"склеп":"crypt",
+"сначала заверши бой":"finish the fight first",
+"повторить испытание":"retry challenge",
+"снять печать склепа":"unseal the crypt",
+"путевой камень":"waystone",
+"карта переходов":"travel map",
+"обелиск бездны":"Obelisk of the Abyss",
+"торговец":"merchant",
+"мастерская":"workshop",
+"святилище":"sanctuary",
+"хронист":"Chronicler",
+"последняя страница":"last page",
+"торговец теней":"Shadow Merchant",
+"хранилище":"vault",
+"экспедиция":"expedition",
+"лесной зверь":"Forest Beast",
+"могильщик":"Gravedigger",
+"страж руин":"Ruins Sentinel",
+"палач":"Executioner",
+"болотный ужас":"Swamp Horror",
+"ледяной оракул":"Ice Oracle",
+"пепельный гончий":"Ash Hound",
+"кристальный голем":"Crystal Golem",
+"владыка":"Overlord",
+"паладин тьмы":"Dark Paladin",
+"магистр":"Grandmaster",
+"вечная ночь":"Eternal Night",
+"проклятый туман":"Cursed Fog",
+"пауза":"pause",
+"звездопад":"Starfall",
+"ледяная ночь":"Ice Night",
+"золотая лихорадка":"Gold Rush",
+"исцеляющий свет":"Healing Light",
+"ярость":"Fury",
+"охота элиты":"Elite Hunt",
+"истребитель":"Slayer",
+"выживший":"Survivor",
+"мин":"min",
+"побед":"wins",
+"охотник":"Hunter",
+"элит за забег":"elites in one run",
+"мастер":"Master",
+"коллекционер":"Collector",
+"реликвий за забег":"relics in one run",
+"контрактник":"Contractor",
+"контрактов":"contracts",
+"проклятый":"Cursed",
+"испытаний":"challenges",
+"победа":"victory",
+"следопыт":"Ranger",
+"воитель":"Warrior",
+"стартовый уровень силы":"starting power level",
+"провидец":"Seer",
+"два переброса":"two rerolls",
+"мистик":"Mystic",
+"стартовый пассивный бонус":"starting passive bonus",
+"требует предыдущий талант":"requires previous talent",
+"святилище рассвета":"Sanctuary of Dawn",
+"стой в круге":"stay in the circle",
+"пока его атакуют тени":"while shadows attack",
+"вне круга ритуал приостанавливается":"the ritual pauses outside the circle",
+"всего":"total",
+"полное лечение":"full heal",
+"монет":"coins",
+"редкая вещь":"rare item",
+"зажечь чашу":"light the brazier",
+"святилище погасло":"the sanctuary went dark",
+"чаша зажжена":"brazier lit",
+"мон":"coins",
+"урон по источникам":"damage by source",
+"прочий урон":"other damage",
+"синергии":"synergies",
+"способности":"abilities",
+"запечатанный склеп":"sealed crypt",
+"волны":"waves",
+"и хранитель":"and a keeper",
+"врата закроются до конца боя":"the gate will seal until the battle ends",
+"победи стражей":"defeat the guards",
+"чтобы открыть тайник":"to unlock the cache",
+"снять печать":"break the seal",
+"печать снята":"seal broken",
+"тайник справа вверху":"cache at the top right",
+"время вышло":"time is up",
+"склеп снова запечатан":"crypt sealed again",
+"хранитель":"keeper",
+"волна":"wave",
+"вход":"entrance",
+"врагов":"enemies",
+"сначала заверши текущее испытание или бой с боссом":"finish the current challenge or boss fight first",
+"две волны":"two waves",
+"три волны":"three waves",
+"разломы":"rifts",
+"убей всех стражей":"kill all guards",
+"включая смотрителя":"including the Warden",
+"не покидай круг дольше":"do not leave the circle for more than",
+"попытка одна":"one attempt only",
+"опыт полного уровня":"a full level of XP",
+"эпическая вещь с шансом":"epic item with a chance of",
+"на легендарную":"legendary",
+"сломать печать":"shatter the seal",
+"обелиск погас":"obelisk extinguished",
+"испытание провалено":"challenge failed",
+"бездна закрыта":"abyss sealed",
+"трофей":"trophy",
+"смотритель":"Warden",
+"вернись в круг":"return to the circle",
+"враг":"enemy",
+"пар":"Steam",
+"сепсис":"Sepsis",
+"раскол":"Rift",
+"арканист":"Arcanist",
+"искра и молния":"Spark and Lightning",
+"урона":"damage",
+"магический взрыв":"Arcane Blast",
+"перезарядка":"cooldown",
+"паладин":"Paladin",
+"рассечение и щит":"Cleave and Shield",
+"щит бастиона":"Bastion Shield",
+"коса и кинжал":"Scythe and Dagger",
+"жатва":"Harvest",
+"повелитель мёртвых":"Lord of the Dead",
+"некромантия и бездна":"Necromancy and Abyss",
+"воскрешение":"Resurrection",
+"криомант":"Cryomancer",
+"лёд и часы":"Ice and Hourglass",
+"заморозка":"Freeze",
+"сапёр":"Sapper",
+"мины и молот":"Mines and Hammer",
+"минное поле":"Minefield",
+"чумной доктор":"Plague Doctor",
+"яд и кинжал":"Poison and Dagger",
+"облака":"Clouds",
+"следопыт духов":"Spirit Tracker",
+"лук и ветер":"Bow and Wind",
+"залп":"Volley",
+"хрономант":"Chronomancer",
+"часы и крюк":"Hourglass and Hook",
+"остановка":"Time Stop",
+"отражатель":"Deflector",
+"зеркало и диск":"Mirror and Disc",
+"отражение":"Reflection",
+"стойкость":"resilience",
+"мастер оружия":"weapon master",
+"манёвренность":"agility",
+"концентрация":"concentration",
+"перезарядки":"cooldown",
+"ветеран":"veteran",
+"уровень стартового оружия":"starting weapon level",
+"возрождение":"rebirth",
+"один раз за забег спасает от смерти":"avert death once per run",
+"кроме стеклянного героя":"except in Glass Hero mode",
+"продвинутые таланты":"advanced talents",
+"требуется предыдущий талант":"requires previous talent",
+"выбери один путь для каждого героя":"choose one path per hero",
+"бесплатно":"free",
+"до начала забега":"before starting a run",
+"специализации героев":"hero specializations",
+"клинок сумерек":"Twilight Blade",
+"серебряный лук":"Silver Bow",
+"урона дальнего оружия":"ranged damage",
+"панцирь стража":"Guardian Shell",
+"плащ ветра":"Wind Cloak",
+"часы странника":"Wanderer’s Watch",
+"амулет":"amulet",
+"печать крови":"Blood Seal",
+"за убийство элиты":"per elite kill",
+"экипировка":"equipment",
+"текущий предмет":"current item",
+"нет":"none",
+"экипировать":"equip",
+"продать за":"sell for",
+"цепная вспышка":"Chain Flash",
+"священный круг":"Holy Circle",
+"кровавый вихрь":"Blood Vortex",
+"восстание":"Uprising",
+"ледяная буря":"Ice Storm",
+"минный пояс":"Mine Belt",
+"чумной след":"Plague Trail",
+"призрачный залп":"Phantom Volley",
+"временная петля":"Time Loop",
+"зеркальный барьер":"Mirror Barrier",
+"секунд после":"seconds after",
+"клык бездны":"Abyss Fang",
+"лечение за убийство":"healing per kill",
+"посох бури":"Storm Staff",
+"стихийного урона":"elemental damage",
+"латы бездны":"Abyss Plate",
+"мантия бури":"Storm Mantle",
+"око бездны":"Eye of the Abyss",
+"сердце бури":"Storm Heart",
+"обычный":"common",
+"редкий":"rare",
+"эпический":"epic",
+"легендарный":"legendary",
+"сила":"power",
+"текущий":"current",
+"комплект":"set",
+"бури":"Storm",
+"бездны":"Abyss",
+"урона оружия и":"weapon damage and",
+"п":"pt",
+"к шансу критического удара за уровень":"critical chance per level",
+"к радиусу сбора за уровень":"pickup radius per level",
+"снижение входящего урона":"incoming damage reduction",
+"скорость движения":"movement speed",
+"с за уровень":"s per level",
+"перезарядки оружия за уровень":"weapon cooldown per level",
+"урона элите и боссам за уровень":"damage to elites and bosses per level",
+"повышает шанс редких улучшений":"increases the chance of rare upgrades",
+"к ширине и высоте обзора за уровень":"view width and height per level",
+"звёздный дождь":"Star Shower",
+"ледяная тюрьма":"Ice Prison",
+"призрачная буря":"Phantom Storm",
+"развилка эволюции":"evolution path",
+"альтернативная форма доступна":"alternate form available",
+"выбор окончателен":"choice is final",
+"оставить основной путь":"keep original path",
+"принять новую форму":"take new form",
+"свирепость":"ferocity",
+"жизнь":"life",
+"сосредоточение":"concentration",
+"казначей":"treasurer",
+"монета за":"coin per",
+"элитных врагов":"elite enemies",
+"клинок охотника":"Hunter’s Blade",
+"урона элите":"elite damage",
+"жезл рассвета":"Wand of Dawn",
+"общего урона":"total damage",
+"куртка охотника":"Hunter’s Jacket",
+"латы рассвета":"Dawn Plate",
+"талисман охотника":"Hunter’s Talisman",
+"монеты за":"coins per",
+"светоч рассвета":"Beacon of Dawn",
+"лечение":"healing",
+"случайное оружие":"random weapon",
+"случайная реликвия":"random relic",
+"восстановить рывок и умение":"reset dash and skill",
+"сравнить":"compare",
+"куплено":"sold",
+"архивариус":"Archivist",
+"странник":"Wanderer",
+"в кошельке":"wallet",
+"зачарование и перековка":"enchanting and reforging",
+"такая вещь уже надета":"already equipped",
+"покупку можно разобрать на эссенцию":"you can salvage this item for essence",
+"при замене пропадёт зачарование":"replacing this item removes its enchantment",
+"сравнение":"comparison",
+"у торговца":"merchant’s offer",
+"надето":"equipped",
+"не хватает":"short by",
+"купить за":"buy for",
+"спасёт от гибели один раз":"prevents death once",
+"последняя страница использована":"last page used",
+"хронист хранит последнюю страницу твоей жизни":"the Chronicler holds the last page of your life",
+"победи врагов":"defeat enemies",
+"сначала победи босса":"defeat the boss first",
+"собери страницы":"collect the pages",
+"страж печати":"Seal Guardian",
+"кл":"tiles",
+"я могу переписать твою гибель":"I can rewrite your fate",
+"верни три листа из моей книги":"recover three pages from my book",
+"победи":"defeat",
+"врага":"enemies",
+"собери три страницы и одолей стража печати":"collect three pages and defeat the Seal Guardian",
+"последняя страница один раз за забег спасёт от смерти с":"once per run the Last Page revives you with",
+"и защитой на":"and protection for",
+"возвращаться ко мне не нужно":"no need to return to me",
+"начать поиски":"begin the search",
+"одна дополнительная жизнь":"one extra life",
+"громовержец":"Thunderlord",
+"каждое":"every",
+"е убийство вызывает цепную молнию":"th kill casts chain lightning",
+"панцирь феникса":"Phoenix Shell",
+"создаёт огненный взрыв и лечит":"causes a fire blast and restores",
+"маятник судьбы":"Pendulum of Fate",
+"е убийство сокращает":"th kill reduces",
+"на":"by",
+"секунды":"seconds",
+"пилигрим":"Pilgrim",
+"за перевалом ещё остались люди":"people are trapped beyond the pass",
+"поможешь им пережить ночь":"will you help them survive the night",
+"защити лагерь от четырёх волн":"defend the camp against four waves",
+"собери три свёртка и вернись ко мне":"collect three bundles and return to me",
+"травница":"Herbalist",
+"скверна добралась до корней":"the blight has reached the roots",
+"я могу спасти этот сад":"I can save this garden",
+"очисти три корня по порядку под обстрелом":"purify three roots in order under fire",
+"проведи в саду":"stay in the garden for",
+"маячник":"Lamplighter",
+"мой свет ведёт караваны через туман":"my light guides caravans through the fog",
+"разожги три маяка":"light three beacons",
+"после каждого возвращайся за огнём":"return for a flame after each one",
+"сдержи осаду":"withstand the siege",
+"в конце останутся двое стражей":"two guardians arrive at the end",
+"хранитель звёзд":"Star Keeper",
+"звёзды покажут":"the stars will reveal",
+"чего стоит твоя сталь":"the worth of your blade",
+"убей":"kill",
+"врагов до конца испытания":"enemies before time runs out",
+"удерживай звёздный круг":"hold the star circle",
+"берегись падающих звёзд":"watch for falling stars",
+"чудовища загнали мой отряд в ущелье":"monsters trapped my squad in the ravine",
+"уничтожь трёх отмеченных вожаков":"kill the three marked pack leaders",
+"врагов в течение":"enemies within",
+"рывки можно повторять":"you can dash more than once",
+"опыта":"XP",
+"обычная вещь":"common item",
+"оставайся в круге":"stay in the circle",
+"вернись к костру":"return to the fire",
+"припасы":"supplies",
+"корни":"roots",
+"маяки":"beacons",
+"вожаки":"pack leaders",
+"после рывка":"after a dash",
+"без урона":"no damage",
+"защита лагеря":"camp defense",
+"держись в круге":"hold the circle",
+"задание сорвано":"quest failed",
+"коса затмения":"Eclipse Scythe",
+"е убийство вызывает кровавую волну":"th kill unleashes a blood wave",
+"плащ пустоты":"Void Cloak",
+"рывок оставляет взрыв бездны":"dash leaves an abyssal blast",
+"песнь звёзд":"Song of Stars",
+"е убийство даёт дополнительный опыт":"th kill grants bonus XP",
+"кровавый долг":"Blood Debt",
+"хрупкая сила":"Fragile Power",
+"жрец крови":"Blood Priest",
+"ледяной титан":"Ice Titan",
+"притяжение":"attraction",
+"ученик":"apprentice",
+"меткость":"precision",
+"гроза титанов":"Titan Bane",
+"порыв":"gust",
+"быстрота":"swiftness",
+"солнечный огонь":"Solar Fire",
+"к радиусу сбора":"pickup radius",
+"скорости шага":"walking speed",
+"опыта за кристаллы":"crystal XP",
+"урона в радиусе":"damage within",
+"клеток":"tiles",
+"к шансу критического удара":"critical chance",
+"урона элите и боссам":"elite and boss damage",
+"времени восстановления рывка":"dash cooldown",
+"интервала автоатак":"auto-attack interval",
+"урона врагам с половиной здоровья или меньше":"damage against enemies at half health or less",
+"без свойства":"no modifier",
+"проклятие":"curse",
+"зачаровать":"enchant",
+"усилится и штраф":"penalty increases too",
+"снять проклятие":"remove curse",
+"перековать":"reforge",
+"попытка":"attempt",
+"следующая":"next",
+"утрата":"loss",
+"сначала перекуй вещь":"reforge first",
+"зачаровано до предела":"max enchantment",
+"полевая кузница":"field forge",
+"скидка мастера":"master discount",
+"услуги торговца":"merchant services",
+"шансы перековки":"reforge odds",
+"цена растёт у каждой вещи отдельно":"each item has its own rising cost",
+"новое свойство не повторит текущее":"the new modifier will differ from the current one",
+"зачарование усиливает только свойство":"enchanting boosts only the modifier",
+"сначала надень снаряжение":"equip gear first",
+"предмет можно купить у торговца":"visit a merchant to buy gear",
+"свойство":"modifier",
+"сменится на случайное":"will change at random",
+"все уровни зачарования будут потеряны":"all enchantment levels will be lost",
+"для повторного пробуждения зачаруй до":"to awaken again enchant to",
+"затем открой кузницу":"then open the forge",
+"отмена":"cancel",
+"зачаровано до":"enchanted to",
+"легендарный артефакт с проклятием":"cursed legendary artifact",
+"башня дозора":"Watchtower",
+"затонувший алтарь":"Sunken Altar",
+"кристальный маяк":"Crystal Beacon",
+"атлас королевства":"kingdom atlas",
+"завершено экспедиций":"expeditions completed",
+"каждые три экспедиции дают":"every three expeditions grant",
+"дополнительных осколков":"extra shards",
+"ищи золотые знаки на карте":"look for gold markers on the map",
+"врагов за":"enemies in",
+"оставайся в круге суммарно":"stay in the circle for a total of",
+"посети три светящихся точки вокруг маяка":"visit three glowing spots around the beacon",
+"начать экспедицию":"start expedition",
+"недоступно":"unavailable",
+"открыт путевой камень":"waystone discovered",
+"карта королевства":"kingdom map",
+"игрок":"player",
+"стена":"wall",
+"портал":"portal",
+"завершено":"completed",
+"исследовано клеток":"tiles explored",
+"тайников":"caches",
+"переход от":"travel from",
+"ещё":"more",
+"за каждую сотню клеток":"per hundred tiles",
+"выбери камень для просмотра на карте":"choose a stone to see it on the map",
+"найди второй камень для перехода":"find a second waystone to travel",
+"переход":"travel",
+"вы":"you",
+"прибытие":"arrival",
+"недостаточно монет":"not enough coins",
+"перейти":"travel",
+"выбрать другой камень":"choose another stone",
+"награды за исследование":"exploration rewards",
+"осколков за все забеги":"shards across all runs",
+"атлас мира":"world atlas",
+"обелиск":"obelisk",
+"торговец и мастерская":"merchant and workshop",
+"алтарь":"altar",
+"поручение":"quest",
+"найти камень этого биома":"locate this biome’s stone",
+"где хронист":"where is the Chronicler",
+"перетащи карту или нажми":"drag the map or click",
+"чтобы поставить метку":"to place a marker",
+"масштаб":"zoom",
+"к игроку":"center on player",
+"убрать метку":"remove marker",
+"биомы":"biomes",
+"региональные награды":"regional rewards",
+"метка":"marker",
+"корни древних":"Ancient Roots",
+"склеп безымянных":"Crypt of the Nameless",
+"зал обломков":"Hall of Debris",
+"забытая кладовая":"Forgotten Storeroom",
+"топь шепотов":"Whispering Marsh",
+"ледяной разлом":"Glacial Rift",
+"пепельная кузня":"Ash Forge",
+"сердце кристалла":"Crystal Heart",
+"победи всех":"defeat all",
+"стражей за":"guards in",
+"не покидая круг":"without leaving the circle",
+"открыть хранилище":"open vault",
+"хранилища":"vaults",
+"ливень":"downpour",
+"туман":"fog",
+"пыльная буря":"dust storm",
+"ядовитая дымка":"toxic haze",
+"метель":"blizzard",
+"пеплопад":"ashfall",
+"кристальный шторм":"crystal storm",
+"терновый охотник":"Thorn Hunter",
+"могильный призрак":"Grave Phantom",
+"каменный рыцарь":"Stone Knight",
+"проклятый дозорный":"Cursed Watchman",
+"болотная ведьма":"Swamp Witch",
+"морозный зверь":"Frost Beast",
+"пепельный демон":"Ash Demon",
+"кристальный оракул":"Crystal Oracle",
+"рывок":"dash",
+"кольцо снарядов":"projectile ring",
+"защитный барьер":"protective barrier",
+"тройной выстрел":"triple shot",
+"лечение союзников":"ally healing",
+"ледяная засада":"ice ambush",
+"огненное кольцо":"ring of fire",
+"двойная засада":"double ambush",
+"бестиарий":"bestiary",
+"хрупкость":"fragility",
+"бремя":"burden",
+"здоровья врагов":"enemy health",
+"вознесение":"ascension",
+"каждые":"every",
+"очков дают ранг":"points grant a rank",
+"до":"up to",
+"каждый ранг":"per rank",
+"скорости и":"speed and",
+"ранг":"rank",
+"награды бестиария":"bestiary rewards",
+"виды":"species",
+"получено":"claimed",
+"модификаторы забега":"run modifiers",
+"каждый активный модификатор даёт":"each active modifier grants",
+"очков мастерства":"mastery points",
+"мастерство и испытания":"mastery and challenges",
+"ежедневный контракт":"daily contract",
+"врагов за один забег":"enemies in one run",
+"один раз в день":"once a day",
+"обычная сложность":"Normal difficulty",
+"постоянные улучшения сохраняются":"permanent upgrades carry over",
+"награда получена":"reward claimed",
+"начать":"start",
+"ежедневный контракт выполнен":"daily contract complete",
+"уникальное пробуждение и":"unique awakening and",
+"времени перезарядки":"cooldown",
+"стартовое оружие минимум второго уровня":"starting weapon at level two or higher",
+"контракт":"contract",
+"грозовой импульс":"Storm Pulse",
+"удар по":"strike the",
+"ближайшим врагам":"nearest enemies",
+"бастион":"Bastion",
+"и защита":"and protection",
+"похищение жизни":"Life Drain",
+"врагам и лечение":"enemies and restore",
+"вечная зима":"Eternal Winter",
+"замедление на":"slow for",
+"дополнительные мины":"extra mines",
+"чумной круг":"Plague Ring",
+"длительная зона урона":"persistent damage zone",
+"залп духов":"Spirit Volley",
+"пробивающих снарядов":"piercing projectiles",
+"перемотка":"Rewind",
+"сброс рывка и перезарядок оружия":"reset dash and weapon cooldowns",
+"разворот ближайших вражеских снарядов":"reverse nearby enemy projectiles",
+"пробуждения и арсенал":"awakenings and arsenal",
+"открывает альтернативное стартовое оружие":"unlocks an alternate starting weapon",
+"уникальное пробуждение":"unique awakening",
+"запасное оружие":"alternate weapon",
+"основное оружие":"main weapon",
+"сменить":"switch",
+"грозовая зима":"Storm Winter",
+"кровавая жатва":"Blood Harvest",
+"рунный резонанс":"Rune Resonance",
+"разлом времени":"Time Rift",
+"по частоте экрана":"display refresh rate",
+"тестовый профиль временный":"test profile is temporary",
+"для экспорта выйди из него":"exit test mode to export",
+"неверная структура":"invalid structure",
+"слишком глубокие данные":"data nested too deeply",
+"неверное число":"invalid number",
+"недопустимый ключ":"disallowed key",
+"неверный журнал":"invalid log",
+"неверная громкость":"invalid volume",
+"неверная детализация":"invalid detail level",
+"файл слишком большой":"file too large",
+"неверный формат":"invalid format",
+"неверные данные":"invalid data",
+"неверный баланс":"invalid balance",
+"заменить текущее сохранение и перезапустить игру":"replace the current save and restart the game",
+"импорт не выполнен":"import failed",
+"настройки":"settings",
+"лимит отрисовки":"frame limit",
+"пауза при потере фокуса":"pause on focus loss",
+"да":"yes",
+"боевые вспышки":"combat flashes",
+"музыка":"music",
+"звук":"sound",
+"громкость и детализация":"volume and detail",
+"экспорт сохранения":"export save",
+"импорт сохранения":"import save",
+"окно потеряло фокус":"window lost focus",
+"вверх":"up",
+"влево":"left",
+"вниз":"down",
+"вправо":"right",
+"способность":"skill",
+"взаимодействие":"interact",
+"снаряжение":"equipment",
+"выбери действие и нажми новую клавишу":"choose an action and press a new key",
+"клавиши":"keys",
+"стрелки и":"arrow keys and",
+"остаются дополнительными клавишами":"remain available as secondary keys",
+"по умолчанию":"defaults",
+"нажми букву":"press a letter",
+"цифру или пробел":"number or space",
+"если клавиша занята":"if the key is in use",
+"действия поменяются местами":"the actions will swap",
+"диагностика":"diagnostics",
+"среднее время обновления":"average update time",
+"мс":"ms",
+"отрисовки":"render",
+"враги":"enemies",
+"снаряды":"projectiles",
+"эффекты":"effects",
+"ошибок":"errors",
+"не зарегистрировано":"none reported",
+"управление":"controls",
+"графика":"graphics",
+"затемнение краёв":"vignette",
+"мини-карта":"minimap",
+"детализация":"detail",
+"высокая":"high",
+"низкая":"low",
+"пик врагов":"peak enemies",
+"пик снарядов":"peak projectiles",
+"пик кристаллов":"peak crystals",
+"кэш мира":"world cache",
+"ячеек столкновений":"collision cells",
+"эффективность оружия":"weapon performance",
+"средний":"average",
+"максимальный удар":"biggest hit",
+"итоги забега":"run summary",
+"реликвии":"relics",
+"убийств в минуту":"kills per minute",
+"числа урона":"damage numbers",
+"все":"all",
+"только критические":"critical only",
+"выкл":"off",
+"история забегов":"run history",
+"по времени записи":"by date",
+"по числу убийств":"by kills",
+"пока нет завершённых забегов":"no completed runs yet",
+"герой":"hero",
+"поражение":"defeat",
+"масштаб интерфейса":"interface scale",
+"шлем":"helmet",
+"левая рука":"off hand",
+"стартовое":"starter",
+"пусто":"empty",
+"эффект откроется после покупки":"effect revealed after purchase",
+"неизвестное свойство":"unknown modifier",
+"находка":"loot",
+"найдено":"found",
+"такой предмет уже надет":"you already wear this item",
+"он не слабее находки":"it is at least as strong",
+"сменить свойство":"change modifier",
+"заменить":"replace",
+"зачарование сбросится":"enchantment will reset",
+"продать":"sell",
+"монеты за риск":"risk bonus coins",
+"специализация":"specialization",
+"активна":"active",
+"неактивна":"inactive",
+"одно уровня":"one level",
+"убийства поздней стадии":"late game kills",
+"бесконечный режим":"Endless mode",
+"рекорд вознесения":"best ascension",
+"повелитель затмения":"Eclipse Lord",
+"сердце вечной ночи":"Heart of Eternal Night",
+"короны":"crowns",
+"ранг престижа":"prestige rank",
+"каждые три короны дают":"every three crowns grant",
+"стартового":"starting",
+"короны выпадают за победу над особыми боссами каждой третьей волны бесконечного режима":"crowns drop from special bosses every third wave in Endless mode",
+"престиж":"prestige",
+"короны вечной ночи за забег":"Eternal Night crowns this run",
+"клинок затмения":"Eclipse Blade",
+"мантия вечности":"Mantle of Eternity",
+"восстанавливает":"restores",
+"корона бездны":"Abyss Crown",
+"пути престижа":"prestige paths",
+"свободные короны":"unspent crowns",
+"потраченные короны сохраняют общий ранг":"spending crowns preserves your rank",
+"за уровень":"per level",
+"скорости за уровень":"speed per level",
+"казна":"treasury",
+"стартовые монеты за уровень":"starting coins per level",
+"корон":"crowns",
+"испытание":"challenge",
+"испытания вечности":"eternal trials",
+"начиная с ранга":"starting at rank",
+"каждые три ранга":"every three ranks",
+"испытание на убийства":"a trial of kills",
+"элиту или удержание":"elites or keeping",
+"выше половины за":"above half for",
+"корона":"crown",
+"монет и":"coins and",
+"рубежи вознесения":"ascension milestones",
+"испытания вечности за забег":"eternal trials this run",
+"мастерство вечности":"eternal mastery",
+"мощь":"might",
+"урона за уровень":"damage per level",
+"воля":"will",
+"бронированный":"armored",
+"стремительный":"swift",
+"грозовой":"stormbound",
+"мутация":"mutation",
+"мутации вечности":"eternal mutations",
+"победить все три мутации":"defeat all three mutations",
+"каждая победа даёт дополнительно":"each win also grants",
+"доспех затмения":"Eclipse Armor",
+"печать вечности":"Seal of Eternity",
+"перезаряжается на":"recharges",
+"быстрее":"faster",
+"шлем караула":"Watch Helm",
+"урона при столкновении":"contact damage",
+"маска стрелка":"Marksman’s Mask",
+"урона от снарядов":"projectile damage",
+"капюшон ветра":"Wind Hood",
+"печать бури":"Storm Seal",
+"перезарядки умения":"skill cooldown",
+"печать жизни":"Life Seal",
+"при применении умения":"on skill use",
+"печать света":"Light Seal",
+"с защиты при применении умения":"s of protection on skill use",
+"жезл ученика":"Apprentice Wand",
+"посох":"Staff",
+"скипетр":"Scepter",
+"гримуар":"Grimoire",
+"веер из двух дополнительных искр по":"fan of two extra sparks at",
+"искры летят быстрее и пробивают ещё две цели":"sparks fly faster and pierce two more targets",
+"короткий меч":"Short Sword",
+"палаш":"Broadsword",
+"эсток":"Estoc",
+"щит":"Shield",
+"широкая дуга":"wide arc",
+"радиус":"radius",
+"замах чуть медленнее":"slightly slower swing",
+"выпад на":"thrust with",
+"дальности":"reach",
+"узкое лезвие и":"narrow blade and",
+"ржавая коса":"Rusty Scythe",
+"лунная коса":"Moon Scythe",
+"серп":"Sickle",
+"фонарь душ":"Soul Lantern",
+"радиус жатвы":"harvest radius",
+"удар по ближним восстанавливает до":"close hits restore up to",
+"костяной жезл":"Bone Wand",
+"тотем":"Totem",
+"костяной фокус":"Bone Focus",
+"череп":"Skull",
+"один дополнительный прислужник":"one extra minion",
+"прислужники атакуют на":"minions attack",
+"с чаще":"s faster",
+"жезл инея":"Frost Wand",
+"ледяная призма":"Ice Prism",
+"ледоруб":"Ice Pick",
+"кристалл":"Crystal",
+"два боковых осколка по":"two side shards at",
+"быстрое копьё с двумя дополнительными пробитиями":"fast lance with two extra pierces",
+"искровой ключ":"Spark Wrench",
+"рунный молот":"Rune Hammer",
+"резец":"Chisel",
+"катушка":"Coil",
+"мины взрываются в радиусе на":"mine blast radius is",
+"больше":"larger",
+"при взрыве мина выпускает":"exploding mines release",
+"колба ученика":"Apprentice Flask",
+"распылитель":"Atomizer",
+"реторта":"Retort",
+"кадило":"Censer",
+"радиус ядовитого облака":"poison cloud radius",
+"яд замедляет врагов внутри облака":"poison slows enemies inside the cloud",
+"лёгкий лук":"Light Bow",
+"длинный лук":"Longbow",
+"арбалет":"Crossbow",
+"колчан":"Quiver",
+"дополнительная стрела в третью цель":"extra arrow at a third target",
+"стрелы быстрее и пробивают ещё две цели":"faster arrows pierce two more targets",
+"маятник":"Pendulum",
+"астролябия":"Astrolabe",
+"хронометр":"Chronometer",
+"циферблат":"Dial",
+"радиус остановки":"time stop radius",
+"стазис дольше на":"extend stasis by",
+"на боссе на":"against bosses by",
+"осколок":"Shard",
+"зеркальный меч":"Mirror Sword",
+"призма":"Prism",
+"зерцало":"Looking Glass",
+"перехват снарядов на":"intercept projectiles",
+"дальше":"farther away",
+"два дополнительных луча при отсутствии снарядов":"two extra beams when there are no projectiles",
+"сумерки":"Twilight",
+"серебро":"Silver",
+"голод":"Hunger",
+"буря":"Storm",
+"гром":"Thunder",
+"вечность":"Eternity",
+"жизни":"Life",
+"света":"Light",
+"к основной атаке и дальним ударам":"to main and ranged attacks",
+"к основной атаке и стихийным ударам":"to main and elemental attacks",
+"вторая мутация":"second mutation",
+"с ранга":"from rank",
+"боссы получают две разные мутации":"bosses gain two different mutations",
+"победа приносит дополнительно":"victory also grants",
+"корона и предмет комплекта бездны":"crown and an Abyss set item",
+"разобрать на":"salvage for",
+"эссенции":"essence",
+"лечит":"heals",
+"даёт":"grants",
+"с неуязвимости":"s of invulnerability",
+"е убийство":"th kill",
+"опыта до уровня":"XP toward next level",
+"и даёт":"and grants",
+"и ускоряет рывок":"and speeds up dash",
+"перезарядки и рывок готов":"cooldown and dash ready",
+"мифический":"mythic",
+"архонт вечности":"Archon of Eternity",
+"архонт":"Archon",
+"ожидание свободной арены":"waiting for a free arena",
+"мифическое испытание":"mythic trial",
+"награда сверх обычной":"extra reward",
+"ядра":"cores",
+"индекс целей":"target index",
+"индекс толпы":"crowd index",
+"орбитальные цели":"orbital targets",
+"периодическая очистка до":"periodic cleanup to",
+"игра остановлена":"game stopped",
+"обнаружена ошибка игрового цикла":"game loop error detected",
+"забег остановлен для предотвращения повреждения состояния":"run stopped to prevent save corruption",
+"главное меню":"main menu",
+"отклонено некорректных снарядов и эффектов":"invalid projectiles and effects rejected",
+"дата неизвестна":"unknown date",
+"копии профиля":"profile backups",
+"сейчас":"now",
+"автокопии сохраняют изменения в этом браузере":"autosaves track changes in this browser",
+"ручная копия хранится отдельно":"manual backup stored separately",
+"незавершённый забег в копию не входит":"unfinished runs are excluded",
+"нет доступной копии":"no backup available",
+"восстановить":"restore",
+"перезаписать":"overwrite",
+"создать":"create",
+"заменить ручную копию текущим профилем":"replace the manual backup with your current profile",
+"не удалось записать копию":"failed to save backup",
+"проверь свободное место в браузере":"check available browser storage",
+"заменить прогресс и настройки":"replace progress and settings",
+"восстановление не выполнено":"restore failed",
+"сброс прогресса":"reset progress",
+"исчезнут герои":"you will lose heroes",
+"улучшения":"upgrades",
+"рекорды":"records",
+"открытия и все три копии в этом браузере":"discoveries and all three backups in this browser",
+"графика и клавиши сохранятся":"graphics and key bindings will be kept",
+"скачать профиль перед сбросом":"download profile before resetting",
+"удалить прогресс":"delete progress",
+"начать с нуля и удалить локальные копии":"start over and delete local backups",
+"отменить это действие нельзя":"this cannot be undone",
+"не удалось сбросить профиль":"profile reset failed",
+"резервные копии":"backups",
+"хронист переписал твою гибель":"the Chronicler rewrote your fate",
+"выбор героя":"hero selection",
+"параметры забега":"run settings",
+"прогресс и снаряжение":"progress and gear",
+"справочник и система":"reference and system",
+"энциклопедия":"encyclopedia",
+"атлас":"atlas",
+"готов":"ready",
+"умение":"skill",
+"босс":"boss",
+"фаза":"phase",
+"сундук":"chest",
+"лесной источник":"Forest Spring",
+"шёпот могил":"Whispering Graves",
+"забытый тайник":"Forgotten Cache",
+"грозовой осколок":"Storm Shard",
+"цветение болот":"Marsh Bloom",
+"ледяное сияние":"Glacial Glow",
+"пепельный клад":"Ashen Treasure",
+"кристальный резонанс":"Crystal Resonance",
+"три огня":"Three Flames",
+"осколки звезды":"Star Shards",
+"тропа курьера":"Courier’s Trail",
+"зажги огни":"light the fires",
+"убей стражей у звезды":"kill the guards by the star",
+"отнеси письмо к знамени":"deliver the letter to the banner",
+"забери письмо":"pick up the letter",
+"переброс и":"reroll and",
+"кристалл опыта":"XP crystal",
+"лесной охотник":"Forest Hunter",
+"могильный страж":"Grave Sentinel",
+"грозовой бегун":"Storm Runner",
+"болотный хищник":"Marsh Predator",
+"ледяной скиталец":"Ice Drifter",
+"пепельная гончая":"Ash Hound",
+"кристальный страж":"Crystal Sentinel",
+"передышка":"breather",
+"победи в режиме рассвет":"win in Dawn mode",
+"чтобы открыть следующий уровень":"to unlock the next level",
+"ежедневные контракты не учитываются":"daily contracts do not count",
+"покорённый уровень":"cleared level",
+"выберите героя":"choose a hero",
+"чтобы начать":"to start",
+"остальные настройки необязательны":"other settings are optional",
+"играть":"play",
+"настроить забег":"customize run",
+"развитие":"progression",
+"помощь и настройки":"help and settings",
+"выберите режим и сложность будущего забега":"choose the mode and difficulty for your run",
+"улучшения и достижения между забегами":"upgrades and achievements between runs",
+"управление и справочники":"controls and references",
+"разделы главного меню":"main menu sections",
+"движение":"move",
+"билд":"build",
+"вкл":"on",
+"качество эффектов":"effect quality",
+"высокое":"high",
+"низкое":"low",
+"лимит":"limit",
+"критические":"critical",
+"размер и положение интерфейса":"interface size and position",
+"общая громкость":"master volume",
+"громкость музыки":"music volume",
+"громкость эффектов":"effects volume",
+"назначить клавиши":"remap keys",
+"сбросить прогресс":"reset progress",
+"сохранения":"saves",
+"в главное меню":"main menu",
+"пробел":"Space",
+"джойстик слева":"left joystick",
+"кнопка":"button",
+"снаряжение и карта":"equipment and map",
+"в меню паузы":"in the pause menu",
+"или стрелки":"or arrow keys",
+"двигайтесь":"move",
+"избегайте врагов и собирайте опыт":"avoid enemies and collect XP",
+"больше не показывать перед забегом":"don’t show before runs",
+"начать забег":"start run",
+"подсказки перед забегом":"pre-run tips",
+"тест":"test",
+"тестовый арсенал":"test arsenal",
+"все предметы доступны до выхода из тестового режима":"all items available until you leave test mode",
+"сменить эволюцию":"change evolution",
+"вернуть обычный профиль":"restore regular profile",
+"продолжить игру":"resume game",
+"карта мира":"world map",
+"завершить забег":"end run",
+"текущий забег будет прерван":"the current run will end",
+"вернуться к паузе":"return to pause",
+"выйти в меню":"exit to menu",
+"убийств за забег":"kills per run",
+"залп искр по ближайшей цели":"spark volley at the nearest target",
+"взмах меча":"sword swing",
+"дополнительное здоровье":"extra health",
+"ледяное оружие":"ice weapon",
+"рунические мины":"rune mines",
+"начальный фокус":"starting focus",
+"начальный магнит":"starting magnet",
+"начальная броня":"starting armor",
+"закрыт":"locked",
+"открывается после":"unlocks after",
+"исключить усиление":"banish upgrade",
+"новое оружие":"new weapon",
+"пассивное усиление":"passive upgrade",
+"размер сенсорных кнопок":"touch button size",
+"геймпад":"gamepad",
+"левый стик":"left stick",
+"крестовина":"D-pad",
+"выбор":"select",
+"видимость сенсорных кнопок":"touch button opacity",
+"навык":"skill",
+"специализац":"specialization",
+"пробужден":"awakened",
+"стартовый арсенал":"starting arsenal",
+"ежедневн":"daily",
+"талант":"talent",
+"вознесени":"ascension",
+"живучесть":"vitality",
+"экипиров":"equip",
+"снаряж":"gear",
+"зачар":"enchant",
+"переков":"reforge",
+"ежедневный":"daily",
+"выживите":"survive",
+"минуты":"minutes",
+"новые герои":"new heroes",
+"первая победа откроет режимы и развитие героев":"your first victory unlocks modes and hero progression",
+"забег":"run",
+"летопись":"chronicles",
+"легендарная карта":"legendary card",
+"мастер кузни":"Master Smith",
+"зачаровывай и перековывай вещи через снаряжение до конца забега":"enchant and reforge from Equipment for the rest of the run",
+"услуги дешевле на":"services cost less by",
+"другие действия":"more actions",
+"эволюция":"evolution",
+"коллапс":"Collapse",
+"священная жатва":"Holy Harvest",
+"плазменный взрыв":"Plasma Burst",
+"кровавый круг":"Blood Ring",
+"костяной оберег":"Bone Ward",
+"огненный след":"Fire Trail",
+"стяжение":"Gravitational Pull",
+"ледяной удар":"Ice Strike",
+"заражение":"Infection",
+"вихрь":"Cyclone",
+"громовой заряд":"Thunder Charge",
+"скиталец":"Drifter",
+"нетопырь":"Bat",
+"латник":"Man-at-Arms",
+"заклинатель":"Spellcaster",
+"дух":"Spirit",
+"чародей":"Sorcerer",
+"подрывник":"Demolitionist",
+"стрелок":"Marksman",
+"убийство ускоряет":"a kill speeds up",
+"и заряжается быстрее":"and recharges faster",
+"усиления":"upgrades",
+"существа":"creatures",
+"эволюции":"evolutions",
+"сочетания":"combinations",
+"земли":"lands",
+"характеристики зависят от забега":"stats vary by run",
+"базовый интервал":"base interval",
+"новая форма":"new form",
+"ковка за":"craft for",
+"эссенции и":"essence and",
+"встреченные виды":"species encountered",
+"лесной крылан":"Forest Bat",
+"заблудшая душа":"Lost Soul",
+"дозорный":"Watchman",
+"ночной латник":"Night Guard",
+"трясинник":"Bog Walker",
+"снежный бродяга":"Snow Wanderer",
+"угольный панцирь":"Ember Shell",
+"оба":"both",
+"огонь":"Fire",
+"лёд":"Ice",
+"яд":"Poison",
+"кровь":"Blood",
+"молния или молот":"Lightning or Hammer",
+"предмета":"items",
+"пока нет записей":"no entries yet",
+"новые находки появятся здесь":"new discoveries will appear here",
+"для пробуждения зачаруй до":"to awaken enchant to",
+"в мастерской":"in the workshop",
+"за":"for",
+"ядро":"core",
+"вознести за":"ascend for",
+"ядра и":"cores and",
+"эссенция":"essence",
+"здесь появятся чертежи найденных артефактов":"blueprints for discovered artifacts will appear here",
+"ядро в":"core into",
+"создать ядро":"create core",
+"поражает всех врагов в радиусе":"hits all enemies within",
+"базовый урон":"base damage",
+"поднимает щит":"raises the shield",
+"с неуязвимости и восстанавливает":"s of invulnerability and restores",
+"наносит":"deals",
+"урона рядом и возвращает":"damage nearby and restores",
+"за каждую задетую цель":"for each target hit",
+"подъём мёртвых":"Raise Dead",
+"и призывает трёх помощников":"and summons three helpers",
+"всего до десяти":"up to ten total",
+"белая мгла":"Whiteout",
+"и замедляет врагов на":"and slows enemies for",
+"ставит вокруг героя восемь осколочных мин на":"places eight shrapnel mines around the hero for",
+"ядовитый венец":"Toxic Crown",
+"окружает героя шестью облаками яда на":"surrounds the hero with six poison clouds for",
+"выпускает во все стороны":"fires in all directions",
+"стрел с пробитием":"piercing arrows",
+"останавливает врагов на":"stops enemies for",
+"боссов на":"bosses for",
+"сразу возвращает рывок":"immediately resets dash",
+"зазеркалье":"Through the Mirror",
+"возвращает снаряды с четырёхкратным уроном":"returns projectiles at quadruple damage",
+"даёт защиту на":"grants protection for",
+"с и выпускает":"s and fires",
+"лучей":"beams",
+"летит в сторону ближайшей цели":"flies toward the nearest target",
+"с уровнем растёт число искр":"higher levels add sparks",
+"режет по дуге":"slashes in an arc",
+"каждый третий быстрый взмах охватывает широкий сектор":"every third quick swing covers a wide area",
+"задевает всех в радиусе взмаха":"hits everyone within reach",
+"бьёт ближайшую цель и перескакивает на соседних врагов":"hits the nearest target and jumps to nearby enemies",
+"обжигает врагов вблизи героя":"burns enemies near the hero",
+"призывает помощников":"summons helpers",
+"которые преследуют и атакуют ближайшую цель":"who chase and attack the nearest enemy",
+"наносит урон вокруг героя и притягивает врагов":"damages and pulls in nearby enemies",
+"пробивает две цели и замедляет группу у цели":"pierces two targets and slows nearby enemies",
+"ставит мину в сторону врага":"plants a mine toward an enemy",
+"взрыв при сближении или через":"explodes on approach or after",
+"выпускает веер из трёх пробивающих клинков":"fans out three piercing blades",
+"разбивает колбу и оставляет облако":"breaks a flask to create a cloud",
+"которое наносит урон каждые полсекунды":"that deals damage every half second",
+"ранит цель":"wounds a target",
+"кровотечение наносит урон ещё":"bleeding deals damage for another",
+"бьёт по земле в точке цели и замедляет группу на":"slams the target area and slows enemies for",
+"посылает четыре пробивающих диска в разные стороны":"launches four piercing discs in different directions",
+"стреляет по двум ближайшим целям в радиусе":"shoots the two nearest targets within",
+"задевает врагов рядом и даёт защиту на":"hits nearby enemies and grants protection for",
+"бьёт по отмеченной области с задержкой в полсекунды":"strikes the marked area after half a second",
+"замедляет противников вокруг героя на":"slows nearby enemies for",
+"с и наносит урон":"s and deals damage",
+"летит к ближайшей открытой цели":"flies toward the nearest exposed target",
+"при попадании тянет её к герою":"on impact pulls it toward the hero",
+"кроме боссов и стражей":"except bosses and guardians",
+"отражает вражеские снаряды":"reflects enemy projectiles",
+"если их нет":"if there are none",
+"выпускает веер лучей":"fires a fan of beams",
+"три кометы пробивают строй и взрываются при попадании":"three comets pierce enemy ranks and explode on impact",
+"к взмахам добавляются четыре вращающихся клинка":"adds four spinning blades to each swing",
+"рубит сектор и восстанавливает до":"cleaves an arc and restores up to",
+"за удар":"per hit",
+"разряд поражает всю группу у цели":"lightning strikes the whole group near the target",
+"оставляет под героем огненную зону":"leaves a fire zone under the hero",
+"призывает ещё двух помощников и усиливает их атаки":"summons two extra helpers and empowers their attacks",
+"создаёт в точке цели длительный вихрь":"creates a lingering vortex at the target",
+"пять пробивающих копий и усиленное замедление":"five piercing lances with a stronger slow",
+"увеличенные мины разбрасывают восемь осколков":"larger mines scatter eight shards",
+"двенадцать клинков летят по кругу":"twelve blades fly in a circle",
+"облако замедляет врагов и держится":"the cloud slows enemies and lasts",
+"пять кинжалов вызывают кровотечение и возвращают":"five daggers cause bleeding and restore",
+"за залп":"per volley",
+"удар по большой области замедляет врагов":"a wide impact slows enemies",
+"десять дисков и":"ten discs and",
+"с защиты":"s of protection",
+"залп по шести целям с усиленным пробитием":"a volley at six targets with extra piercing",
+"удар в радиусе":"strikes within",
+"три метеорита накрывают большие области":"three meteors cover a wide area",
+"с и остановка обычных врагов на":"s and stops regular enemies for",
+"до трёх независимых крюков с дальностью":"up to three separate hooks with a range of",
+"расширяет перехват и выпускает семь лучей":"expands interception range and fires seven beams",
+"когда отражать нечего":"when there is nothing to reflect",
+"круговой взмах":"circular slash",
+"удар щитом":"Shield Bash",
+"клинки света":"Blades of Light",
+"стойка стража":"Guardian Stance",
+"семь искр пробивают строй широким веером":"seven sparks pierce enemies in a wide fan",
+"круговой взмах лечит за каждую из первых шести целей":"a spinning slash heals for each of the first six targets",
+"замораживает группу у цели на":"freezes enemies around the target for",
+"выпускает двенадцать стрел по кругу":"fires twelve arrows in a circle",
+"свободная ячейка":"empty slot",
+"найди предмет в мире или осмотри товары у торговца":"find an item in the world or check a merchant’s stock",
+"перековок":"reforges",
+"умения героя":"hero skills",
+"активное":"active",
+"спасение от гибели":"death protection",
+"зачаровать или перековать":"enchant or reforge",
+"мастерская у торговца":"visit a merchant’s workshop",
+"самостоятельно с картой":"on your own with the card",
+"при повышении уровня":"on level up",
+"у каждого героя шесть видов оружия":"each hero has six weapon types",
+"неизвестные откроются при получении":"unknown weapons are revealed when acquired",
+"урон за забег":"damage this run",
+"копи":"copies",
+"тестовый профиль":"test profile",
+"выйти без сохранения":"exit without saving",
+"выбери героя":"choose a hero",
+"атака автоматическая":"automatic attacks",
+"остальные режимы откроются после первой победы":"other modes unlock after your first victory",
+"размер":"size",
+"размер меню":"menu size",
+"размер мини-карты":"minimap size",
+"по горизонтали":"horizontal position",
+"по вертикали":"vertical position",
+"непрозрачность":"opacity",
+"масштаб меню":"menu scale",
+"интерфейс":"interface",
+"сохраняется автоматически":"saved automatically",
+"телефон":"phone",
+"пк":"PC",
+"вернуть исходное расположение и размер":"restore default position and size",
+"выйти из полноэкранного режима":"exit full screen",
+"на весь экран":"full screen",
+"браузер запретил полный экран":"the browser blocked full screen",
+"некорректное состояние персонажа":"invalid hero state",
+"язык":"language",
+"русский":"Russian",
+"ближайшее поручение":"nearest quest",
+"задержись у каждой цели":"stay by each target briefly"
+};
+let language124='ru';
+try{if(localStorage.getItem('nightLanguage124')==='en')language124='en'}catch{}
+const russian124=/[а-яё]/i,phrases124=/[а-яё]+(?:[ -][а-яё]+)*/gi;
+const translated124=new Map(),original124=new WeakMap();
+function phrase124(raw){
+ const word=raw.toLowerCase(),en=lexicon124[word];
+ if(en){
+  if(raw===word)return en;
+  if(raw.length>1&&raw===word.toUpperCase())return en.toUpperCase();
+  return en[0].toUpperCase()+en.slice(1)
+ }
+ // Adjacent labels can come from independent interpolations, e.g. a rank and item.
+ const parts=raw.split(' '),out=[];
+ for(let i=0;i<parts.length;){
+  let j=parts.length;
+  while(j>i+1&&!lexicon124[parts.slice(i,j).join(' ').toLowerCase()])--j;
+  const part=parts.slice(i,j).join(' ');
+  out.push(lexicon124[part.toLowerCase()]?phrase124(part):part);
+  i=j
+ }
+ return out.join(' ')
+}
+function tr124(s){
+ if(language124!=='en'||typeof s!=='string'||!russian124.test(s))return s;
+ const cached=translated124.get(s);if(cached!==undefined)return cached;
+ const result=s.replace(/п\. п\./gi,'pp').replace(/([0-9]),([0-9])/g,'$1.$2')
+  .replace(/(\d+) мон\./g,(_,n)=>n+(n==='1'?' coin':' coins'))
+  .replace(/(\d+) кл\./g,'$1 tiles')
+  .replace(/Качество эффектов/g,'Effect quality')
+  .replace(/эпическая вещь с шансом (\d+)% на легендарную/g,'epic item ($1% chance of legendary)')
+  .replace(/ГОТОВО/g,'READY')
+  .replace(/включая Смотрителя/g,'including the Warden')
+  .replace(/собери три страницы и одолей Стража печати/g,'collect three pages and defeat the Seal Guardian')
+  .replace(/до (\d+) ур\./g,'max level $1')
+  .replace(/Размер HUD/g,'HUD size').replace(/Непрозрачность HUD/g,'HUD opacity')
+  .replace(/Лимит FPS/g,'FPS limit').replace(/Ошибок JavaScript не зарегистрировано/g,'No JavaScript errors')
+  .replace(/Вкл\./g,'On').replace(/Выкл\./g,'Off')
+  .replace(phrases124,phrase124)
+  .replace(/(\d+)-th kill/g,'$1th kill').replace(/(\d+)th kill/g,(_,n)=>n+(n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'))+' kill')
+  .replace(/(\d) s\b/g,'$1s').replace(/(\d+) minutes?\./g,'$1 min.')
+  .replace(/(\d+)% XP of a level/g,'$1% of a level in XP')
+  .replace(/«/g,'“').replace(/»/g,'”');
+ if(translated124.size>=1200)translated124.clear();
+ translated124.set(s,result);return result
+}
+function ask124(s){return window.confirm(tr124(s))}
+function tell124(s){window.alert(tr124(s))}
+const attrs124=['aria-label','title','placeholder','alt','aria-description','aria-valuetext'];
+function localizeNode124(node,key){
+ const value=key?node.getAttribute(key):node.data;
+ if(!value)return;
+ const known=original124.get(node),old=known?.get(key);
+ const source=old&&old.output===value?old.source:value;
+ if(!russian124.test(source))return;
+ const output=tr124(source);
+ if(output===value)return;
+ const entries=known||new Map();
+ entries.set(key,{source,output});original124.set(node,entries);
+ if(key)node.setAttribute(key,output);else node.data=output
+}
+function localize124(node){
+ if(!node)return;
+ if(node.nodeType===3){localizeNode124(node,'');return}
+ if(node.nodeType!==1||/^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT)$/.test(node.tagName))return;
+ if(node.hasAttributes())for(const k of attrs124)if(node.hasAttribute(k))localizeNode124(node,k);
+ for(let c=node.firstChild;c;c=c.nextSibling)localize124(c)
+}
+let observe124=null;
+function setLanguage124(choice,persist=true){
+ if(!['ru','en'].includes(choice))return;
+ language124=choice;
+ if(persist)try{localStorage.setItem('nightLanguage124',choice)}catch{}
+ document.documentElement.lang=choice;
+ observe124?.disconnect();
+ localize124(document.body);
+ localize124(document.querySelector('title'));
+ for(const b of document.querySelectorAll('[data-lang124]'))b.setAttribute('aria-pressed',String(b.dataset.lang124===choice));
+ if(choice==='en')observe124?.observe(document.body,{subtree:true,characterData:true,childList:true,attributes:true,attributeFilter:attrs124});
+ if(state==='pause'&&p&&typeof g.fillText==='function')draw()
+}
+function languageBar124(){
+ const h=box.querySelector('h1');if(!h||h.querySelector('.lang124'))return;
+ h.dataset.title124=h.textContent;
+ h.classList.add('heading124');
+ h.insertAdjacentHTML('beforeend','<span class="lang124" role="group" aria-label="Язык">'+
+ ['ru','en'].map((l,i)=>'<button type="button" lang="'+l+'" data-lang124="'+l+'" aria-pressed="'+(l===language124)+'" onclick="setLanguage124(this.dataset.lang124)" aria-label="'+(i?'English':'Русский')+'">'+l.toUpperCase()+'</button>').join('')+'</span>')
+}
+if(typeof MutationObserver!=='undefined'){
+ observe124=new MutationObserver(changes=>{
+  for(const m of changes){
+   if(m.type==='attributes'){if(attrs124.includes(m.attributeName))localizeNode124(m.target,m.attributeName)}
+   else if(m.type==='characterData')localizeNode124(m.target,'');
+   else for(const n of m.addedNodes)if(n.isConnected)localize124(n)
+  }
+ });
+}
+for(const method of ['fillText','strokeText','measureText']){
+ const original=g[method];if(typeof original!=='function')continue;
+ g[method]=function(label){
+  if(language124==='en'&&typeof label==='string'&&label.length>1)arguments[0]=tr124(label);
+  return original.apply(this,arguments)
+ }
+}
+const screen124=showPanel117;
+showPanel117=function(html){
+ screen124(html);
+ if(/^<h1>(ПАУЗА|НАСТРОЙКИ)<\/h1>/.test(html))languageBar124()
+};
+setLanguage124(language124,false);
+
 let last=performance.now();function frame77(now){if(p&&state==='play'&&vision117!==(p.pass[8]||0))camera117(p.pass[8]||0);let dt=Math.max(0,Math.min(.05,(now-last)/1000));metrics53.elapsed+=Math.max(0,now-last);last=now;if(metrics53.elapsed>=1000){metrics53.fps=Math.round(metrics53.frames*1000/metrics53.elapsed);metrics53.elapsed=0;metrics53.frames=0}if(state==='play'){let a=performance.now();update(dt);song();metrics53.peakE=Math.max(metrics53.peakE,E.length);metrics53.peakB=Math.max(metrics53.peakB,B.length);metrics53.peakG=Math.max(metrics53.peakG,G.length);perf51.update=perf51.update*.95+(performance.now()-a)*.05}if(!options50.fps||now-render50>=1000/options50.fps-1){render50=now;metrics53.frames++;let a=performance.now();draw();perf51.draw=perf51.draw*.95+(performance.now()-a)*.05}if(now-trim50>5000){trim50=now;if(caches.size>30000){let remove=caches.size-24000;for(const key of caches.keys()){caches.delete(key);if(--remove<=0)break}}}}function loop(now){try{if(!fault77){if(state==='play'&&(!p||![p.x,p.y,p.hp,p.max].every(Number.isFinite)||p.max<=0))throw new Error('Некорректное состояние персонажа');frame77(now)}else last=now}catch(err){try{fail77(err)}catch(inner){fault77=true;console.error(inner)}}finally{requestAnimationFrame(loop)}}menu();requestAnimationFrame(loop);
 </script></html>

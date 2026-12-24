@@ -317,12 +317,71 @@ export function checkGameplay(source) {
     assert(hunt35.guard);hit(hunt35.guard,1e6);assert(huntDone35&&p.page123);
     p.hp=0;end(false);assert(!p.page123&&p.hp>0&&state==='play');
     start(1);assert(!p.page123);assert(!hunt35);
-    const camp123=find123(npc36,9,17,29);
-    shop();assert(box.innerHTML.includes('ПИЛИГРИМ'));
-    begin36(camp123.join(','),true);resume();assert.equal(rescue36.bags.length,3);
-    for(const bag of rescue36.bags){p.x=bag.x;p.y=bag.y;update(.02)}
-    assert(!rescue36&&done36.has(camp123.join(',')));
-    start(0);assert.equal(jobs115.length,14);
+    function visit124(owner,index){
+      const group=owner<3?36:37, check=group===36?npc36:npc37;
+      const coords=find123((x,y)=>check(x,y)&&contact124(x,y,group)===contacts124[owner],...(group===36?[9,17,29]:[13,7,31]));
+      const k=coords.join(',');
+      shop();assert(box.innerHTML.includes(contacts124[owner][0].toUpperCase()));
+      (group===36?begin36:begin37)(k,index);resume();
+      const q=rescue36||encounter37;
+      assert(q&&q.job===contacts124[owner][3][index]);return q
+    }
+    const camp123=visit124(0,1);
+    assert.equal(camp123.bags.length,3);
+    for(const bag of camp123.bags){
+      p.x=bag.x;p.y=bag.y;update(.02);assert(!camp123.back);
+      for(let j=0;j<25;j++)requestTick124(camp123,.05)
+    }
+    assert(rescue36&&camp123.back);p.x=camp123.x;p.y=camp123.y;update(.02);
+    assert(!rescue36&&done36.has(camp123.k));assert.equal(coins,3);assert.equal(gearDrops30.length,0);
+    finishRequest124(camp123,true);assert.equal(coins,3);
+    start(0);assert.equal(jobs115.length,18);
+    const failed124=visit124(0,0);p.x+=300;update(.02);assert(!rescue36);
+    assert(!done36.has(failed124.k));assert.equal(coins,0);
+    for(let i=0;i<5;i++)for(let j=0;j<2;j++){
+      start(0);const q=visit124(i,j),initial=coins;
+      assert(cryptRunActive41());
+      for(let step=0;step<800&&(rescue36||encounter37);step++){
+        t+=.05;
+        const goal=q.back?q:q.bags?.[q.found]||q;
+        p.x=goal.x;p.y=goal.y;assert(!blocked(p.x,p.y));
+        if(q.id==='marks')for(const e of q.marks)e.hp=0;
+        if(q.id==='rush')p.afterDash123=q.burst+6;
+        if(q.id==='hunt')kills=q.base+20;
+        requestTick124(q,.05)
+      }
+      assert(!rescue36&&!encounter37&& (done36.has(q.k)||cleared37.has(q.k)),q.id);
+      assert.equal(coins-initial,q.job[3]);assert.equal(gearDrops30[0]?.r??-1,q.job[4]);
+      assert(!E.some(e=>e.enc123===q)&&!warnings.some(w=>w.enc123===q));
+      if(q.id==='camp'){assert.equal(q.waves,4);assert(t>=18&&coins>3)}
+    }
+    start(0);
+    const near124=nearestQuest124();assert(near124&&questButton124().includes(near124.name));
+    const u124=near124.x/40,v124=near124.y/40;
+    assert(npc36(u124,v124)||npc37(u124,v124));
+    (npc36(u124,v124)?done36:cleared37).add(u124+','+v124);
+    assert(dist(near124,nearestQuest124())>0);
+    assert(!questButton124().includes('undefined'));
+    const say124={nodeType:3,data:'Проклятый алтарь · 18 с'};
+    setLanguage124('en');localize124(say124);
+    assert.equal(say124.data,'Cursed Altar · 18s');
+    assert.equal(localStorage.nightLanguage124,'en');
+    assert.equal(document.documentElement.lang,'en');
+    assert.equal(tr124('Летопись'),'Chronicles');
+    assert.equal(tr124('ПАУЗА'),'PAUSE');
+    assert.equal(tr124('3 мон. · 15% опыта'),'3 coins · 15% XP');
+    for(const [name,,story,jobs] of contacts124){
+      assert(!russian124.test(tr124(name+' · '+story)));
+      for(const job of jobs)assert(!russian124.test(tr124(job[1]+' · '+payText124(job))));
+    }
+    for(const [label,desc] of jobs115)assert(!russian124.test(tr124(label+' · '+desc)));
+    for(let j=0;j<20;j++)assert(!russian124.test(tr124(skillText123(j))));
+    for(let j=0;j<4;j++){settingsPage92(j);assert(!russian124.test(tr124(box.innerHTML)))}
+    pause94();assert(tr124(box.innerHTML).includes('Resume game'));
+    const saved124=p;setLanguage124('ru');localize124(say124);
+    assert(p===saved124&&state==='pause');assert.equal(say124.data,'Проклятый алтарь · 18 с');
+    assert.equal(localStorage.nightLanguage124,'ru');
+    resume();
     for(let id=1;id<=3;id++){
       const point={x:p.x,y:p.y,r:0,job:id,until:t+38,count:0,progress:0,next:t,home:{x:p.x,y:p.y}};
       phenomenon86=point;
@@ -348,5 +407,5 @@ export function checkGameplay(source) {
     awaken67(0);awaken67(0);assert(mythic69(0));
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
-  console.log('Movement, targeting, combat, progression, merchant, crafting, class gear, hooks, landmarks, quests and sandbox tests passed.');
+  console.log('Movement, targeting, combat, progression, merchant, crafting, class gear, hooks, landmarks, quests, Russian/English and sandbox tests passed.');
 }

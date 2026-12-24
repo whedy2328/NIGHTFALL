@@ -21,6 +21,8 @@ The browser version updates through GitHub Pages. No installation required.
 - Desktop, touch and gamepad controls
 - Local saves and save export/import
 
+Switch between Russian and English with **RU / EN** in the main menu, pause screen or settings. The choice is saved locally, independently of your run and profile.
+
 ## Controls
 
 Move with WASD or the arrow keys. Combine two directions to move diagonally. Touch and gamepad sticks use the same eight facing directions. Weapons aim independently of movement and wait until a target is inside the camera view.
@@ -41,7 +43,7 @@ Remap keys in Settings. **Ctrl + Shift + F8** toggles the temporary sandbox in t
 
 Find a merchant marked **T** and press **E** to open the workshop. You can enchant worn gear, reforge a property or remove a curse even after all items have sold out. Reforging resets enchantments, including awakening.
 
-Each level-up has a 1% chance to offer **Мастер кузни**. Choose this legendary card to use the workshop from Equipment (**I**) for the rest of the run and pay two fewer coins per service. Rerolling the same level gives no extra chance.
+Each level-up has a 1% chance to offer **Master Smith** (Мастер кузни). Choose this legendary card to use the workshop from Equipment (**I**) for the rest of the run and pay two fewer coins per service. Rerolling the same level gives no extra chance.
 
 Merchant reforging costs 10, 16, 24 and 34 coins for the first four attempts on the same item. The price continues to rise. Removing a curse adds 4 coins. Reforging excludes the current property and rolls a tier first. Common, rare, epic and legendary properties have probabilities of 72%, 22%, 5% and 1%. Enchanting costs at least 28, 50 and 80 coins at the workshop. Item rank and property tier raise these prices.
 
@@ -54,10 +56,19 @@ Select one of five slots around the hero in Equipment. Each class has a starting
 - The Chronicler lives in the starting biome. His three-part quest grants a single rescue from death during the current run.
 - Obelisks require defeating every wave before the timer expires. The final keeper guards 24 coins, a level of experience and an epic or legendary item.
 
+## Requests
+
+On the map, **Nearest quest** marks an unfinished request within 170 tiles. The marker shows the character and distance without revealing the terrain. Look for an exclamation mark above a character and interact to choose a job. Completed contacts turn gray.
+
+- The Pilgrim offers 3 coins and 15% of a level for collecting supplies and bringing them back. Stay close to each bundle until the meter fills. Defending the camp for 18 seconds earns 8 coins, 30% of a level and a rare item.
+- The Herbalist asks you to purify roots or avoid damage. The Lamplighter needs a beacon relay or help surviving a siege.
+- The Star Keeper offers a timed hunt or a moving barrage inside the star circle. The Ranger asks for marked leaders or kills after a dash.
+- There are also 18 rotating field objectives. The newest ones reward movement, ambushes, double kills and collecting crystals after a dash.
+
 ## Development
 
-Current build: **12.3 — Сталь и печати**.
+Current build: **12.4 — Зов странников / Call of the Wanderers**.
 
-Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing, hook collision, class equipment, travel, encounters, quests and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
+Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing, hook collision, class equipment, travel, encounters, quests, language switching and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
 - [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
