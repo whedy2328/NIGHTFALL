@@ -186,19 +186,19 @@ export function checkGameplay(source) {
     assert(box.innerHTML.includes('20 мон.'));
     trade34(k122,0);trade34(k122,4);assert.equal(coins,100,'Do not sell wasted heals or resets');
     trade34(k122,1);trade34(k122,1);assert.equal(coins,88,'Buy an item once');
-    click122('workshop122(');click122('order122(');assert.equal(coins,78);assert.equal(enchant33[0],1);
-    order122(k122,0,1);assert.equal(coins,78,'Wait for confirmation');
-    click122('workshop122(');assert.equal(enchant33[0],1);assert.equal(coins,78);
+    click122('workshop122(');click122('order122(');assert.equal(coins,57);assert.equal(enchant33[0],1);
+    order122(k122,0,1);assert.equal(coins,57,'Wait for confirmation');
+    click122('workshop122(');assert.equal(enchant33[0],1);assert.equal(coins,57);
     order122(k122,0,1);
     const confirm122=document.getElementById('accept122');
     box.contains=el=>el===confirm122;
     confirm122.onclick();confirm122.onclick();
-    assert.equal(coins,68);assert.equal(enchant33[0],0);assert.notEqual(aff33[0],0);
+    assert.equal(coins,47);assert.equal(enchant33[0],0);assert.notEqual(aff33[0],0);
     box.contains=()=>false;
     stock34.get(k122).used=[0,1,2,3,4];aff33[0]=5;
     trader34(k122);order122(k122,0,1);
-    assert.equal(coins,55);assert(aff33[0]>=0&&aff33[0]<4);
-    resume();order122(k122,0,0);assert.equal(coins,55);
+    assert.equal(coins,27);assert(aff33[0]>=0&&!cursed123(aff33[0]));
+    resume();order122(k122,0,0);assert.equal(coins,27);
     const rare122=findTrader122(true);trader34(rare122);
     assert.equal(wares122(stock34.get(rare122))[3][1],28);
     coins=27;click122('inspect122(');assert(box.innerHTML.includes('Не хватает 1 мон.'));
@@ -208,7 +208,7 @@ export function checkGameplay(source) {
     click122('trade34(');assert.equal(coins,0);assert.equal(state,'gear');
     resume();coins=35;occultMenu39('17,19');occultBuy39('17,19');assert.equal(coins,35);
     coins=36;click122('occultBuy39(');assert.equal(coins,0);assert.equal(state,'gear');
-    start(0);coins=20;equip33(0,0,0);
+    start(0);coins=41;equip33(0,0,0);
     let drops122=0;
     for(seed=1;seed<=100000;seed++)if(smithRoll122(2))drops122++;
     assert(drops122>800&&drops122<1200,'Legendary offer probability');
@@ -224,11 +224,121 @@ export function checkGameplay(source) {
     p.xp=p.need;level();assert(!p.smithOffer122);
     start(0);assert(!p.smith122,'No persistent crafting unlock');
   `);
+  run(`
+    // A hook must visibly travel to its own target. Crossing a wall or losing
+    // the target breaks the chain before any damage is applied.
+    start(1);const solid123=blocked;blocked=()=>false;
+    p.w[18]=1;const a123=targetTest(210,0),b123=targetTest(216,15);
+    E=[a123,b123];attack(18);assert.equal(p.hooks123.length,1);
+    stepHooks123(.05);assert.equal(a123.hp,500);assert.equal(b123.hp,500);
+    a123.y+=48;stepHooks123(.05);assert(p.hooks123[0].y>0);assert.equal(a123.hp,500);
+    for(let i=0;i<8;i++)stepHooks123(.04);
+    assert(a123.hp<500);assert(a123.x<210);assert.equal(b123.hp,500);
+    const after123=a123.hp;
+    for(let i=0;i<20;i++)stepHooks123(.05);
+    assert.equal(a123.hp,after123);assert.equal(p.hooks123.length,0);
+    E=[b123];attack(18);blocked=(x,y)=>x>115&&x<145;
+    for(let j=0;j<20;j++)stepHooks123(.04);
+    assert.equal(b123.hp,500);
+    blocked=()=>false;attack(18);b123.x=W+1;stepHooks123(.05);
+    assert.equal(b123.hp,500);blocked=solid123;
+    // Statistical tiers, strict exclusion, per-item prices and ability changes.
+    const rolls123=[0,0,0,0];
+    for(let j=0;j<50000;j++){
+      const old=j%16,n=rollProperty123(old);
+      assert(n!==old&&!cursed123(n));rolls123[grade123(n)]++;
+    }
+    [.72,.22,.05,.01].forEach((n,j)=>assert(Math.abs(rolls123[j]/50000-n)<.008));
+    for(let h=0;h<10;h++){
+      start(h);equip33(0,0,6);equip33(2,0,2);equip33(4,0,7);equip33(30,0,3);equip33(33,0,1);
+      assert.equal(gearSlots30.join(','),'0,2,4,30,33');buildMenu();assert(box.innerHTML.includes(skills123[h][1]));
+      assert(box.innerHTML.includes(kits123[h][1]));
+      equip33(1,0,0);assert.equal(hand123(h),2);
+      assert(gearInfo123(1).includes(kits123[h][5]));
+    }
+    start(1);equip33(0,0,6);equip33(31,0,7);
+    E=[targetTest(100,0)];beginCut116();assert(!p.cut116.thrust);const broad123=p.cut116.r;
+    equip33(1,0,9);beginCut116();assert(p.cut116.thrust);assert(p.cut116.r>broad123);
+    p.smith122=true;buildMenu();coins=300;
+    for(const price of [8,14,22,32]){
+      assert.equal(service122(0,1,null).cost,price);
+      service122(0,1,null).apply();
+    }
+    assert.equal(service122(3,1,null).cost,8);
+    equip33(6,0,6);assert.equal(reforges123[0],0);
+    for(const price of [26,48,78]){
+      assert.equal(service122(0,0,null).cost,price);
+      order122(null,0,0);
+    }
+    assert.equal(coins,148);assert(!service122(0,0,null));
+    // World positions are fixed before discovery. Entering a new band should
+    // reveal only visited stones, and travelling must charge the previewed fare.
+    start(0);assert.equal(stoneWorld123.size,9);assert.equal(stones41.size,0);
+    assert(scribe123&&npc35(scribe123.x,scribe123.y));
+    for(const [k,s] of stoneWorld123){
+      const x=s.x/40,y=s.y/40;
+      assert.equal(k,band115(x,0)+','+band115(y,1));assert(!site123(x,y));assert(clearSite123(x,y));
+    }
+    const home123=stoneWorld123.get('0,0'),dest123=stoneWorld123.get('1,0');
+    Object.assign(p,{x:home123.x,y:home123.y});surveyTick41();assert.equal(stones41.size,1);
+    Object.assign(p,{x:dest123.x,y:dest123.y});surveyTick41();assert.equal(stones41.size,2);
+    const fareTest123=fare123(home123);assert(fareTest123>=12);
+    coins=fareTest123-1;openStones115();travel41('0,0');assert(state==='shop');
+    coins++;travel41('0,0');assert.equal(coins,0);assert.equal(p.x,home123.x);assert.equal(p.y,home123.y);
+    // Each wave requires real kills. No reward for waiting out the timer.
+    const find123=(predicate,offsetX,offsetY,step)=>{
+      for(let x=offsetX;x<2600;x+=step)for(let y=offsetY;y<2600;y+=step)if(predicate(x,y)){
+        p.x=x*40;p.y=y*40;return [x,y]
+      }
+      throw Error('Missing world landmark');
+    };
+    start(0);const siteA123=find123(obeliskAt,12,12,24);
+    press('KeyE');assert(box.innerHTML.includes('ОБЕЛИСК БЕЗДНЫ'));
+    acceptObelisk(...siteA123);t=1;obeliskTick();assert.equal(abyss123.wave,1);
+    t=20;obeliskTick();assert.equal(abyss123.wave,1);
+    const payout123=coins;
+    t=curseUntil+1;obeliskTick();assert(!abyss123);assert.equal(coins,payout123);
+    start(1);const siteB123=find123(obeliskAt,12,12,24);abyssMenu123(...siteB123);
+    acceptObelisk(...siteB123);
+    for(let w=1;w<=3;w++){
+      t+=3;obeliskTick();assert.equal(abyss123.wave,w);
+      for(const e of E.slice())if(e.enc123===abyss123)hit(e,1e6);
+    }
+    const before123=coins;obeliskTick();assert.equal(coins,before123+24);assert(!abyss123);
+    assert(gearDrops30.some(a=>a.r>=2));assert(p.xp>=p.need);
+    start(1);const siteS123=find123(sanctuaryTile,11,13,24);
+    assert(enterSanctuary());beginExpedition(...siteS123);assert(expedition);
+    p.x+=180;expeditionTick(1);assert.equal(expedition.left,18);p.x-=180;
+    for(let i=0;i<18;i++){t++;expeditionTick(1)}
+    assert(!expedition);assert.equal(coins,8);assert(gearDrops30.some(a=>a.r===1));
+    start(0);p.x=scribe123.x*40;p.y=scribe123.y*40;press('KeyE');acceptScribe123();
+    assert(hunt35);kills+=24;update(.02);
+    for(let n=0;n<3;n++){p.x=hunt35.next.x;p.y=hunt35.next.y;update(.02)}
+    assert(hunt35.guard);hit(hunt35.guard,1e6);assert(huntDone35&&p.page123);
+    p.hp=0;end(false);assert(!p.page123&&p.hp>0&&state==='play');
+    start(1);assert(!p.page123);assert(!hunt35);
+    const camp123=find123(npc36,9,17,29);
+    shop();assert(box.innerHTML.includes('ПИЛИГРИМ'));
+    begin36(camp123.join(','),true);resume();assert.equal(rescue36.bags.length,3);
+    for(const bag of rescue36.bags){p.x=bag.x;p.y=bag.y;update(.02)}
+    assert(!rescue36&&done36.has(camp123.join(',')));
+    start(0);assert.equal(jobs115.length,14);
+    for(let id=1;id<=3;id++){
+      const point={x:p.x,y:p.y,r:0,job:id,until:t+38,count:0,progress:0,next:t,home:{x:p.x,y:p.y}};
+      phenomenon86=point;
+      for(let j=0;j<4;j++){
+        p.x=point.x;p.y=point.y;fieldStep123(point,.02);
+        for(const e of E)if(e.hp>0&&e.enc123===point)hit(e,1e6);
+        t+=2;if(point.progress>=2)break
+      }
+      assert.equal(point.progress,2);
+    }
+  `);
   game(source,true)(`
     assert(sandbox119);
     start(0);assert(p.smith122);assert.equal(p.w.filter(n=>n===5).length,20);
     assert.equal(relics.length,relicNames.length);
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
-  console.log('Movement, targeting, combat, progression, merchant, crafting and sandbox tests passed.');
+  console.log('Movement, targeting, combat, progression, merchant, crafting, class gear, hooks, landmarks, quests and sandbox tests passed.');
 }

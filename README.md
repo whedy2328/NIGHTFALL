@@ -43,10 +43,21 @@ Find a merchant marked **T** and press **E** to open the workshop. You can encha
 
 Each level-up has a 1% chance to offer **Мастер кузни**. Choose this legendary card to use the workshop from Equipment (**I**) for the rest of the run and pay two fewer coins per service. Rerolling the same level gives no extra chance.
 
+Merchant reforging costs 10, 16, 24 and 34 coins for the first four attempts on the same item. The price continues to rise. Removing a curse adds 4 coins. Reforging excludes the current property and rolls a tier first. Common, rare, epic and legendary properties have probabilities of 72%, 22%, 5% and 1%. Enchanting costs at least 28, 50 and 80 coins at the workshop. Item rank and property tier raise these prices.
+
+## Equipment and exploration
+
+Select one of five slots around the hero in Equipment. Each class has a starting weapon and two styles of looted weapons with distinct attack patterns. The off-hand slot modifies the active skill. The chain hook only damages a target when the head reaches it.
+
+- Each biome area contains one waystone. Track the local stone on the map. Visit two to unlock travel for 12 coins plus 3 per 100 cells.
+- Look for merchants and requests in villages and ruins, sanctuaries in forests and glaciers, and dangerous obelisks in cemeteries, ashlands and crystal caves.
+- The Chronicler lives in the starting biome. His three-part quest grants a single rescue from death during the current run.
+- Obelisks require defeating every wave before the timer expires. The final keeper guards 24 coins, a level of experience and an epic or legendary item.
+
 ## Development
 
-Current build: **12.2 — Мастерская**.
+Current build: **12.3 — Сталь и печати**.
 
-Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
+Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing, hook collision, class equipment, travel, encounters, quests and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
 - [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
