@@ -821,8 +821,34 @@ function nearest(x,y){let a=null,d=Infinity;for(let e of E){if(!target121(e))con
 function attack(i){if(i===1){beginCut116();return}if(i>=7){newAttack(i);return}if(evolved(i)&&i!==5){evoAttack(i);return;}if(i!==5&&R()<.5)tone(180+i*65,.09,.025);let l=p.w[i],d=(i===2?20+l*6:i===0?16+l*6:10+l*7)*(evolved(i)?1.8:1),a=nearest(p.x,p.y),r=i===2?reach120(i):75+l*15; if(i===0&&a){for(let j=0;j<1+Math.floor(l/2);j++)shoot(p.x,p.y,Math.atan2(a.y-p.y,a.x-p.x)+(j-Math.floor(l/2)/2)*.15,440,d,colors[i],false,evolved(i)?5:1)}if(i===2||i===4||i===6){fx(p.x,p.y,r,colors[i],.35);for(let e of E)if((p.x-e.x)**2+(p.y-e.y)**2<r*r){hit(e,d*(i===4?.65:1));if(i===6){move(e,e.x+(p.x-e.x)*.35,e.y+(p.y-e.y)*.35)}}}if(i===3&&a){let seen=new Set(),from=p;for(let j=0;j<l+2&&a;j++){F.push({type:'bolt',ax:from.x,ay:from.y,x:a.x,y:a.y,r:190,col:colors[3],life:.22,max:.22});from=a;hit(a,d);fx(a.x,a.y,35,colors[i]);seen.add(a);let old=a;a=nearestWithin53(old,190,seen)}}if(i===5){while(allies.length<l+(evolved(i)?2:0)+(hand123(3)===1?1:0))allies.push({x:p.x,y:p.y,cd:R(),phase:R()*6.28});}}
 const evoNames=['Комета','Серафим','Жатва душ','Гроза','Инферно','Легион','Сингулярность','Вечная мерзлота','Рунный каскад','Ураган','Пандемия','Алый договор','Гнев небес','Затмение','Охота духов','Костяная крепость','Армагеддон','Остановка времени','Цепи бездны','Тысяча отражений'];
 function newAttack(i){if(i>=10){extraAttack(i);return;}let a=nearest(p.x,p.y),l=p.w[i],ev=evolved(i),d=12+l*8;if(i===7&&a){d+=4;let angle=Math.atan2(a.y-p.y,a.x-p.x);for(let j=0;j<(ev?5:1);j++)shoot(p.x,p.y,angle+(j-(ev?2:0))*.16,420,d,colors[i],false,ev?6:2);for(let e of E)if(dist(e,a)<(ev?160:65))e.slow=t+(ev?3:1.5)}if(i===8&&mines.length<30){const range=a?dist(a,p):0,reach=range>0?Math.min(1,195/range):0;let q=range?freePoint(p.x+(a.x-p.x)*reach,p.y+(a.y-p.y)*reach):freePoint(p.x,p.y);mines.push({...q,life:8,r:(ev?145:90)+(hand123(5)===1?30:0),d:d*(ev?2.2:1.5),ev:ev||hand123(5)===2})}if(i===9&&a){let angle=Math.atan2(a.y-p.y,a.x-p.x);for(let j=0;j<(ev?12:3);j++)shoot(p.x,p.y,angle+(ev?j*Math.PI/6:(j-1)*.25),340,d,colors[i],false,ev?5:2)}}function evoAttack(i){let a=nearest(p.x,p.y),d=40;if(i===0&&a){for(let j=-1;j<=1;j++){shoot(p.x,p.y,Math.atan2(a.y-p.y,a.x-p.x)+j*.24,390,d,colors[i],false,4);B[B.length-1].comet=true;}}if(i===1)return;if(i===2){let ang=a?Math.atan2(a.y-p.y,a.x-p.x):0;let healed=0;for(let e of E)if(e.hp>0&&dist(p,e)<reach120(2)&&Math.cos(Math.atan2(e.y-p.y,e.x-p.x)-ang)>.15){hit(e,d*2);if(healed++<4)p.hp=Math.min(p.max,p.hp+1)}fx(p.x,p.y,reach120(2),colors[i],.35);F[F.length-1].angle120=ang}if(i===3&&a){for(let e of E)if(dist(a,e)<180){hit(e,d*1.6);fx(e.x,e.y,22,colors[i],.3)}}if(i===4||i===6){let q=i===4?p:a||p;fields.push({x:q.x,y:q.y,i,life:3,cd:0,r:i===4?135:190,d});}}
-function specials(dt){for(let i=0;i<20;i++)if(evolved(i)&&!announced.has(i)){announced.add(i);fx(p.x,p.y,100,colors[i],1);tone(950,.5,.08)}if(evolved(1)){for(let j=0;j<4;j++){let a=t*2+j*Math.PI/2,q={x:p.x+Math.cos(a)*110,y:p.y+Math.sin(a)*110};for(let e of E)if(e.hp>0&&dist(q,e)<42&&(orbitHit.get(e)||0)<t){attributed(1,()=>hit(e,55));orbitHit.set(e,t+.35)}}}for(let e of orbitHit.keys())if(e.hp<=0)orbitHit.delete(e);for(let f of fields){f.life-=dt;f.cd-=dt;for(let e of E)if(e.hp>0&&dist(f,e)<f.r){if(f.i===6&&!e.boss)move(e,e.x+(f.x-e.x)*dt*1.8,e.y+(f.y-e.y)*dt*1.8);if(f.cd<=0)attributed(f.i,()=>hit(e,f.d*.55))}if(f.cd<=0)f.cd=.35}fields=fields.filter(f=>f.life>0);for(let w of warnings){if(w.boss125?.hp<=0){w.life=0;continue}w.life-=dt;if(w.life<=0){fx(w.x,w.y,w.r,w.ink125||'#ff526f',.45);if(dist(w,p)<w.r&&p.hurt<=0){p.hp-=Math.max(5,(w.damage??25)-p.pass[2]*2);p.damage120=t+.22;p.hurt=.65}}}warnings=warnings.filter(w=>w.life>0)}
-function updateAllies(dt){for(let a of allies){let target=nearest(a.x,a.y),ang=t*.7+a.phase,tx=p.x+Math.cos(ang)*85,ty=p.y+Math.sin(ang)*85;if(target&&dist(target,p)<360){tx=target.x;ty=target.y}let d=Math.hypot(tx-a.x,ty-a.y);if(d>20){let step=Math.min(d,(dist(a,p)>400?Math.max(350,p.speed*1.6):215)*dt);a.x+=(tx-a.x)/d*step;a.y+=(ty-a.y)/d*step}a.cd-=dt;if(target&&dist(a,target)<45&&a.cd<=0){attributed(5,()=>hit(target,(12+p.w[5]*9)*(evolved(5)?1.8:1)));fx(a.x,a.y,35,colors[5]);a.cd=hand123(3)===2?.5:.65}}}
+function specials(dt){for(let i=0;i<20;i++)if(evolved(i)&&!announced.has(i)){announced.add(i);fx(p.x,p.y,100,colors[i],1);tone(950,.5,.08)}if(!p.drill125&&evolved(1)){for(let j=0;j<4;j++){let a=t*2+j*Math.PI/2,q={x:p.x+Math.cos(a)*110,y:p.y+Math.sin(a)*110};for(let e of E)if(e.hp>0&&dist(q,e)<42&&(orbitHit.get(e)||0)<t){attributed(1,()=>hit(e,55));orbitHit.set(e,t+.35)}}}for(let e of orbitHit.keys())if(e.hp<=0)orbitHit.delete(e);for(let f of fields){f.life-=dt;f.cd-=dt;for(let e of E)if(e.hp>0&&dist(f,e)<f.r){if(f.i===6&&!e.boss)move(e,e.x+(f.x-e.x)*dt*1.8,e.y+(f.y-e.y)*dt*1.8);if(f.cd<=0)attributed(f.i,()=>hit(e,f.d*.55))}if(f.cd<=0)f.cd=.35}fields=fields.filter(f=>f.life>0);for(let w of warnings){if(w.boss125?.hp<=0){w.life=0;continue}w.life-=dt;if(w.life<=0){fx(w.x,w.y,w.r,w.ink125||'#ff526f',.45);if(dist(w,p)<w.r&&p.hurt<=0){p.hp-=Math.max(5,(w.damage??25)-p.pass[2]*2);p.damage120=t+.22;p.hurt=.65}}}warnings=warnings.filter(w=>w.life>0)}
+function updateAllies(dt){
+ if(p.drill125)return;
+ for(const [index,a] of allies.entries()){
+  const target=nearest(a.x,a.y);
+  const attack=target&&dist(target,p)<360;
+  const anchor=attack?target:p,large=attack&&target.boss;
+  // Approach different points of the perimeter instead of piling onto the sprite.
+  const radius=!attack?85:large?76:31;
+  let angle=index*Math.PI*2/allies.length+t*(attack?.32:.7);
+  if(attack){
+   const from=Math.atan2(a.y-anchor.y,a.x-anchor.x),delta=angle-from;
+   angle=from+clamp(Math.atan2(Math.sin(delta),Math.cos(delta)),-.5,.5)
+  }
+  const dx=anchor.x+radius*Math.cos(angle)-a.x,dy=anchor.y+radius*Math.sin(angle)-a.y;
+  const d=Math.hypot(dx,dy);
+  if(d>3){
+   const step=Math.min(d,(dist(a,p)>400?Math.max(350,p.speed*1.6):215)*dt);
+   a.x+=dx/d*step;a.y+=dy/d*step
+  }
+  a.cd-=dt;
+  if(attack&&dist(a,target)<(large?85:45)&&a.cd<=0){
+   attributed(5,()=>hit(target,(12+p.w[5]*9)*(evolved(5)?1.8:1)));
+   a.strike125={angle:Math.atan2(target.y-a.y,target.x-a.x),until:t+.2};
+   a.cd=hand123(3)===2?.5:.65
+  }
+ }
+}
 
 const rarity=['Обычное','Редкое','Эпическое','Легендарное'],rc=['#bbb','#79caff','#c797ff','#ffdb79'];function roll(){let r=R()*(1-p.pass[7]*.06);return r<.005?3:r<.045?2:r<.24?1:0}const schools116=[
  [0,3,4,6,7,16],[1,15,2,12,13,18],[2,11,5,9,10,18],[5,6,2,10,15,17],[7,9,3,12,13,17],
@@ -1501,7 +1527,7 @@ for(let z of extraZones){
  if(visualQuality)for(let j=0;j<4;j++){const a=t*1.6+j*1.57;text(blade116(a+1.57),m.x+Math.cos(a)*(14+u*2),m.y+Math.sin(a)*(14+u*2),'#ffe096',10)}
  }for(let a of chests)if(a.echo125)echoChest125(a,text);else text(a.cursed?'[ ! ]':'[ $ ]',a.x,a.y,a.cursed?'#c27aff':'#ffdb79',22);for(let f of fields){if(!visible52(f,f.r+180))continue;g.globalAlpha=.8;field119(f,text);g.globalAlpha=1}for(const e of E)if(e.boss&&e.hp>0)preview125(e,text);
  for(let w of warnings){if(!visible52(w,w.r+30)||w.boss125?.hp<=0)continue;
- if(w.boss125){hazardInk125(w,text,1-w.life/(w.start125+w.boss125.wind125));continue}ring111(w.x+ox,w.y+oy,w.r,'#ff526f','!');ring111(w.x+ox,w.y+oy,w.r*clamp(w.life/1.5,.05,1),'#ff8798');text('! '+Math.max(0,w.life).toFixed(1),w.x,w.y,'#ffb0b9',18)}drawEcho125(text);page123(text);drawHooks123(text);drawCut116(text);if(evolved(1))for(let j=0;j<4;j++){let a=t*2+j*Math.PI/2;
+ if(w.boss125){hazardInk125(w,text,1-w.life/(w.start125+w.boss125.wind125));continue}ring111(w.x+ox,w.y+oy,w.r,'#ff526f','!');ring111(w.x+ox,w.y+oy,w.r*clamp(w.life/1.5,.05,1),'#ff8798');text('! '+Math.max(0,w.life).toFixed(1),w.x,w.y,'#ffb0b9',18)}drawEcho125(text);page123(text);drawHooks123(text);drawCut116(text);if(!p.drill125&&evolved(1))for(let j=0;j<4;j++){let a=t*2+j*Math.PI/2;
  for(let h=0;h<5;h++){const b=a-h*.06;text(h?'.':blade116(b+1.57),p.x+Math.cos(b)*110,p.y+Math.sin(b)*110,h?'#b89959':'#fff3c8',h?10:21)}}for(let a of blood)text('.,:',a.x,a.y,'#482331',13);for(let a of G){if(Math.abs(a.x-p.x)>W/2+30||Math.abs(a.y-p.y)>H/2+30)continue;let pulse=Math.sin(t*5+a.x*.03);text('*',a.x,a.y,'#8bdcbd',12+pulse*2);}for(let f of F)if(visible52(f,f.r+30))effect112(f,text);for(let e of E){if(Math.abs(e.x-p.x)>W/2+100||Math.abs(e.y-p.y)>H/2+100)continue;if(e.guardian)text(["","ЛЕСНОЙ ЗВЕРЬ","МОГИЛЬЩИК","СТРАЖ РУИН","ПАЛАЧ","БОЛОТНЫЙ УЖАС","ЛЕДЯНОЙ ОРАКУЛ","ПЕПЕЛЬНЫЙ ГОНЧИЙ","КРИСТАЛЬНЫЙ ГОЛЕМ"][e.guardian],e.x,e.y-42,"#ffad65",13);if(e.elite&&e.spec45===undefined)text('*',e.x,e.y-25,'#ffdb79',16);if(e.stasis120>t)text('[||]',e.x,e.y-28,colors[17],12);if(!e.boss)enemy112(e,text);else if(e.boss<=8)bossArt125(e,text);else {let art=newBoss[e.boss][2];let col=e.flash>0?'white':(newBoss[e.boss]?.[1]||'#ff526f');let ready=e.cd<.65,wing=ready?26:Math.sin(t*5)*8;
  if(visualQuality){
  text(crowns119[(e.boss-1)%8],e.x,e.y-35+Math.sin(t*4)*2,'#ffd595',14);
@@ -1513,8 +1539,15 @@ for(let z of extraZones){
  for(let j=0;j<n;j++){let a=angle+j*6.28/n;
  for(let i=1;i<=3;i++)text(i===3?'!':'.',e.x+Math.cos(a)*(48+i*16),e.y+Math.sin(a)*(48+i*16),'#ff7182',12)
  }
-}}for(let a of allies){
+}}if(!p.drill125)for(let a of allies){
  const u=Math.sin(t*7+a.phase);
+ if(a.strike125?.until>t){
+  const angle=a.strike125.angle,reach=Math.sin((a.strike125.until-t)*Math.PI*5)*17;
+  for(let n=0;n<3;n++){
+   const r=10+reach*n/2;
+   text(n===2?'+':blade116(angle),a.x+Math.cos(angle)*r,a.y+Math.sin(angle)*r,n===2?'#fff5b9':'#8deabb',10)
+  }
+ }
  text('(o)',a.x,a.y-8+u*2,'#b1efbe',10);text('/|\\',a.x,a.y+1,'#85d99a',11);
  text(u>0?' /|':'|\\ ',a.x,a.y+10,'#76b59a',10)
  }for(let b of B){

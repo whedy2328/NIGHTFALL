@@ -455,6 +455,16 @@ export function checkGameplay(source) {
     assert(!inLine125(ray,{x:108,y:0},18));
     assert(!inLine125(ray,{x:32,y:20},18));
     blocked=()=>false;
+    // Companions flank a large target without piling on its face.
+    start(3);spawn=500;enemy(1);const anchor125=E[0];
+    Object.assign(anchor125,{x:185,y:0,hp:1e6,max:1e6});
+    allies=Array.from({length:8},(_,phase)=>({x:0,y:0,cd:0,phase}));
+    for(let i=0;i<180;i++){t+=.02;updateAllies(.02)}
+    assert(anchor125.hp<anchor125.max);
+    for(const a of allies){
+      assert(dist(a,anchor125)>60&&dist(a,anchor125)<85);
+      for(const b of allies)if(a!==b)assert(dist(a,b)>30);
+    }
     // The full dash may cross several projectiles. Only the first gives a counter.
     for(const hz of [20,60,144]){
       start(0);spawn=500;skill=6;p.w.fill(0);
@@ -534,6 +544,7 @@ export function checkGameplay(source) {
     blocked=()=>false;
     beginDrill125(4);
     const drill=p.drill125,foe=drill.enemy;
+    allies=[{x:0,y:0,cd:0,phase:0}];updateAllies(.05);assert.equal(allies[0].x,0);
     hit(foe,1e9);assert.equal(foe.hp,foe.max);
     assert.equal(state,'play');
     const seenPhases=[];
