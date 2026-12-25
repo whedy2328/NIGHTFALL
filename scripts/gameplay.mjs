@@ -393,9 +393,164 @@ export function checkGameplay(source) {
       assert.equal(point.progress,2);
     }
   `);
+  game(source)(`
+    start(1);pause94();beginDrill125(1);assert(!p.drill125);
+    // Run each attack on the same open patch and move after the wind-up starts.
+    const input125 = code => onkeydown({code, key: code==='Space'?' ':'й', preventDefault(){}});
+    const names125 = new Set(), art125 = new Set(), attacks125 = new Set();
+    start(1); t=1; spawn=500;
+    const floor125=blocked;
+    const curve=bossOrder.map(bossVitality125);
+    assert(curve.every((hp,i)=>!i||curve[i-1]<hp));
+    difficulty=0;assert(bossVitality125(4)<curve.at(-1));difficulty=1;
+    mode=3;assert(bossVitality125(4)<curve.at(-1));mode=0;
+    blocked=()=>false;
+    for(const id of bossOrder){
+      enemy(id);const boss=E.find(e=>e.boss===id);
+      Object.assign(boss,{x:-145,y:0,cd:0});
+      names125.add(newBoss[id][0]);art125.add(newBoss[id][2].join(''));
+      for(let phase=1;phase<=(id===4?3:2);phase++){
+        boss.hp=boss.max*[1,1,.48,.21][phase];
+        for(let turn=0;turn<2;turn++){
+          E=[boss];B=[];warnings=[];p.x=p.y=0;p.hp=p.max;p.hurt=0;
+          Object.assign(boss,{x:-145,y:0,cd:0,run125:null,rest125:0,beams125:null});
+          assert(bossStep125(boss,145,.01));
+          const q=boss.plan125;
+          assert.equal(q.phase,phase);attacks125.add(q.title);
+          assert(q.total>=.75);
+          const emitted=[];
+          const print=(s,x,y)=>{assert(Number.isFinite(x+y));emitted.push(s)};
+          preview125(boss,print);assert(emitted.length>0);
+          bossArt125(boss,print);
+          const frozen=JSON.stringify([q.shots,q.rays,q.marks,q.charge]);
+          p.y=140;bossStep125(boss,200,q.total-.02);
+          assert.equal(JSON.stringify([q.shots,q.rays,q.marks,q.charge]),frozen);
+          assert(!B.length&&!warnings.length);assert.equal(p.hp,p.max);
+          bossStep125(boss,200,.03);
+          assert(!boss.plan125);assert.equal(B.length,q.shots.length);
+          for(let j=0;j<B.length;j++){
+            const b=B[j],spec=q.shots[j];
+            assert.equal(b.boss125,boss);assert.equal(b.x,spec.x);
+            assert(Math.abs(b.vx-spec.speed*Math.cos(spec.a))<1e-6);
+            assert(Math.abs(b.vy-spec.speed*Math.sin(spec.a))<1e-6);
+          }
+          assert.equal(warnings.length,q.marks.length);
+          for(let j=0;j<q.marks.length;j++){
+            const m=q.marks[j],w=warnings[j];
+            assert(w.x===m.x&&w.y===m.y&&w.r===m.r&&w.boss125===boss);
+          }
+          if(q.charge){
+            for(let j=0;j<30&&boss.run125;j++)bossStep125(boss,150,.025);
+            assert(!boss.run125&&boss.rest125>t);assert.equal(p.hp,p.max);
+            assert.equal(boss.x,q.charge.x+q.charge.length*q.charge.dx);
+          }
+          if(id===1&&turn===1)assert.equal(B.length,9+phase*3-2);
+        }
+      }
+    }
+    assert.equal(names125.size,8);assert.equal(art125.size,8);assert.equal(attacks125.size,16);
+    blocked=(x,y)=>x>=60&&x<100;
+    const ray=line125(0,0,0,250);
+    assert(ray.length<60&&inLine125(ray,{x:40,y:8},18));
+    assert(!inLine125(ray,{x:108,y:0},18));
+    assert(!inLine125(ray,{x:32,y:20},18));
+    blocked=()=>false;
+    // The full dash may cross several projectiles. Only the first gives a counter.
+    for(const hz of [20,60,144]){
+      start(0);spawn=500;skill=6;p.w.fill(0);
+      enemy(1);Object.assign(E[0],{x:210,y:0,cd:8});
+      input125('Space');
+      for(const x of [51,60,81])shoot(x,0,Math.PI,180,13,'red',true);
+      for(let j=0;j<Math.ceil(.19*hz);j++)update(1/hz);
+      assert.equal(p.counters125,1);assert.equal(p.hp,p.max);
+      assert.equal(B.filter(b=>b.counter125).length,1);
+      assert(!B.some(b=>b.hostile));assert(skill>4.7&&skill<4.82);
+    }
+    blocked=floor125;
+    start(1);spawn=500;skill=.4;enemy(1);
+    const stray={boss125:E[0],life:.5,d:10};E[0].x=p.x+W;dashBlock125(stray);
+    assert.equal(stray.life,0);assert.equal(B.length,0);assert.equal(skill,0);
+    // An event gets to finish before a scheduled boss can join.
+    start(1);spawn=500;trial={until:172,left:8};t=121;
+    update(.02);assert(!E.some(e=>e.boss));trial=null;
+    update(.02);assert(E.some(e=>e.boss===1));
+    const first125=E.find(e=>e.boss);
+    Object.assign(first125,{x:p.x,y:p.y});
+    assert(dist(gearPoint125(first125),first125)>=45);
+    const attack125=planBoss125(first125);
+    releaseBoss125(first125,attack125);
+    hit(first125,1e8);assert(chests.some(c=>c.echo125===1));
+    assert(!lore111.y1);assert(lore111.b1);
+    assert(!pages111()[4].rows.some(row=>row.includes(echoes125[1][1])));
+    update(.02);assert.equal(p.echo125,1);
+    assert(pages111()[4].rows.some(row=>row.includes(echoes125[1][1])));
+    assert(lore111.y1&&!lore111.y2);assert(!B.some(b=>b.boss125===first125));
+    gainEcho125(1);assert.equal(p.echoes125.length,1);
+    gainEcho125(2);assert.equal(p.echo125,1);
+    buildMenu();assert(box.innerHTML.includes('selectEcho125(2)'));
+    selectEcho125(7);assert.equal(p.echo125,1);
+    selectEcho125(2);assert.equal(p.echo125,2);resume();
+    triggerEcho125(true);assert(p.ward125>t);
+    buildMenu();selectEcho125(1);assert(!p.ward125);
+    start(0);assert(!p.echo125&&!p.echoes125&&lore111.y1);
+    // Exercise every echo with live objects, including the endless-only final drop.
+    for(const id of bossOrder){
+      start(1);p.w.fill(0);spawn=500;t=2;
+      enemy();const enemy125=E[0];
+      Object.assign(enemy125,{x:p.x+70,y:p.y,hp:500,max:500,speed:0});
+      gainEcho125(id);p.hp-=25;
+      const hp=p.hp;
+      if(id===4)shoot(p.x+40,p.y,Math.PI,100,10,'red',true);
+      if(id===1)input125('KeyQ');
+      else triggerEcho125([2,3,5,8].includes(id));
+      drawEcho125((s,x,y)=>assert(Number.isFinite(x+y)));
+      stepEcho125();
+      if(id===1)assert(B.some(b=>b.echo125));
+      if(id===2){
+        shoot(p.x,p.y,0,0,10,'red',true);
+        update(.01);assert(!p.ward125);assert.equal(p.hp,hp);
+        shoot(p.x,p.y,0,0,10,'red',true);update(.01);assert(p.hp<hp);
+      }
+      if(id===3){assert.equal(B.length,0);t+=.71;stepEcho125();stepEcho125();assert.equal(B.filter(b=>b.echo125).length,3)}
+      if(id===4)assert(B[0].life===0&&p.hurt>=2);
+      if(id===5)assert(enemy125.slow>t);
+      if(id===6)assert(enemy125.stasis120>t&&enemy125.hp<500);
+      if(id===7)assert(p.hp===hp+2&&enemy125.hp<500);
+      if(id===8){assert.equal(enemy125.hp,500);t+=.81;stepEcho125();assert(enemy125.hp<500)}
+    }
+    setLanguage124('en');
+    for(const id of bossOrder){
+      gainEcho125(id);
+      for(const piece of [...bosses125[id].slice(0,6),...echoes125[id]])assert(!russian124.test(tr124(piece)),piece);
+    }
+    assert(!russian124.test(tr124(echoPanel125())));
+  `);
   game(source,true)(`
     assert(sandbox119);
-    start(0);assert(p.smith122);assert.equal(p.w.filter(n=>n===5).length,20);
+    start(1);pause94();drillMenu125();
+    assert(box.innerHTML.includes('beginDrill125(4)'));
+    assert.equal(p.w.filter(n=>n===5).length,20);
+    const originalFloor=blocked;
+    blocked=()=>false;
+    beginDrill125(4);
+    const drill=p.drill125,foe=drill.enemy;
+    hit(foe,1e9);assert.equal(foe.hp,foe.max);
+    assert.equal(state,'play');
+    const seenPhases=[];
+    for(let i=0;i<720&&p.drill125;i++){
+      update(.05);
+      if(foe.plan125&&seenPhases.length<foe.turn125)seenPhases.push(foe.plan125.phase);
+    }
+    blocked=originalFloor;
+    assert.equal(seenPhases.join(','),'1,1,2,2,3,3');
+    assert.equal(p.drill125,null);
+    assert(!E.includes(foe)&&!B.some(b=>b.boss125===foe)&&!warnings.some(w=>w.boss125===foe));
+    assert(!chests.length&&!bosses.length);
+    assert(p.log115[0].includes('Парирования'));
+    pause94();beginDrill125(5);assert(p.drill125);
+    pause94();finishDrill125();assert(!p.drill125);
+    assert.equal(p.w.filter(n=>n===5).length,20);
+    start(0);assert.equal(p.echoes125.length,8);assert(p.smith122);assert.equal(p.w.filter(n=>n===5).length,20);
     assert.equal(relics.length,relicNames.length);
     assert(!aff33.some(cursed123));
     buildMenu();order122(null,0,1);
@@ -407,5 +562,5 @@ export function checkGameplay(source) {
     awaken67(0);awaken67(0);assert(mythic69(0));
     assert.equal(localStorage.nightCoins,'17');assert(!localStorage.nightLore111);
   `);
-  console.log('Movement, targeting, combat, progression, merchant, crafting, class gear, hooks, landmarks, quests, Russian/English and sandbox tests passed.');
+  console.log('Movement, targeting, combat, bosses, parries, echoes, progression, merchant, crafting, class gear, hooks, landmarks, quests, Russian/English and sandbox tests passed.');
 }

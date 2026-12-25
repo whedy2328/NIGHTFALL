@@ -39,6 +39,14 @@ Move with WASD or the arrow keys. Combine two directions to move diagonally. Tou
 
 Remap keys in Settings. **Ctrl + Shift + F8** toggles the temporary sandbox in this tab. Changing profiles reloads the game and ends the current run. Sandbox unlocks are separate from regular progress.
 
+## Boss fights
+
+Each of the eight main bosses has two attacks. Red lines and marks lock in before impact. Move out of them, take cover from shots or dash through a volley. The first projectile parried during a dash cuts one second off your skill cooldown and fires a countershot if there is a visible target with a clear path. Further projectiles intercepted by that dash are also destroyed.
+
+Pick up the star chest after a boss fight to collect its **echo**. The first echo equips automatically. You can switch between collected echoes in **Equipment**. One echo can be active at a time, and it modifies either your dash or your skill. The powers expire at the end of the run. The bestiary remembers discoveries. Eternal Night's echo is available in Endless and in the sandbox.
+
+To practise, enable the sandbox from the main menu with **Ctrl + Shift + F8**. Start a run, pause and select **Boss practice**. The boss demonstrates both attacks of every phase while auto attacks are paused. The drill ends automatically, or you can stop it from the pause menu. It does not consume a wave or grant boss loot.
+
 ## Blacksmithing
 
 Find a merchant marked **T** and press **E** to open the workshop. You can enchant worn gear, reforge a property or remove a curse even after all items have sold out. Reforging resets enchantments, including awakening.
@@ -67,8 +75,8 @@ On the map, **Nearest quest** marks an unfinished request within 170 tiles. The 
 
 ## Development
 
-Current build: **12.4 — Зов странников / Call of the Wanderers**.
+Current build: **12.5 — Эхо короны / Crown’s Echo**.
 
-Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, combat, progression, merchant transactions, smithing, hook collision, class equipment, travel, encounters, quests, language switching and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
+Run `node scripts/check.mjs` with Node.js 22 to validate HTML structure, static IDs and JavaScript syntax, then simulate movement, dash timing, boss patterns, parries, echoes, practice battles, progression, merchant transactions, smithing, hook collision, class equipment, travel, encounters, quests, language switching and sandbox isolation in memory. GitHub Actions runs the same checks on pushes and pull requests. These checks do not replace browser or device testing.
 
 - [Report a bug](https://github.com/whedy2328/NIGHTFALL/issues/new/choose)
